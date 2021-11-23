@@ -47,3 +47,4 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
 * [[QSO Statistics]]
 * [[Autobackup]]
 * [[Shortcuts]]
+* [[Debug Log Level]]
