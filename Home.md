@@ -33,3 +33,4 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
 * Additional Windows
     * [[Band Map]]
     * [[Clock]]
+    * [[DX Cluster]]
