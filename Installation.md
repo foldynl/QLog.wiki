@@ -3,15 +3,15 @@
 * CPU and memory: minimum requirements the same as for your OS
 * Serial connection if radio control is used
 
-### Supported OS:
+### Supported OS
 * Windows 10 (64bit) - tested
 * Linux - tested
 * MacOS – theoretical, not tested
 
-### Supported Rigs:
+### Supported Rigs
 * all supported by Hamlib (https://hamlib.github.io/)
 
-### Supported Rotators:
+### Supported Rotators
 * all supported by Hamlib (https://hamlib.github.io/)
 
 ### Third-party software
