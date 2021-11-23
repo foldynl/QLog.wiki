@@ -16,7 +16,7 @@ The context menu contains actions:
 - **Filter Calsign** – show all QSOs for selection Calsign in the log
 - **Lookup on QRZ** - show QRZ’s homepage for selected Calsign
 - **Column Visibility** – detailed setting which columns should be visible
-- **Uploaded Cloudlog** – upload selected QSO to ClubLog
+- **Upload to Cloudlog** – upload selected QSO to ClubLog
 - **Delete** – delete selected QSO.
 
 QSO Table implements full set of ADIF fields and one additional field “Additional Fields”. The Additional Field contains all non-ADIF field in JSON form. Usually, the column contains an application specific tag defined in  ADIF specification - such as “app_cqrlog_dxcc”, “app_cqrlog_profile” etc. For more details about the non-ADIF fields, please, refer ADIF specification. it is up to the user to decide what to store here, but the user is limited by the fact that the field must be in JSON format.
