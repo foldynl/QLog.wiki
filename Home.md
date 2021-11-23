@@ -1,1 +1,23 @@
-Welcome to the QLog wiki!
+# QLog - Hamradio Logbook
+
+QLog is an Amateur Radio logging application for Linux, Windows and Mac OS. It is based on the Qt 5 framework and uses SQLite as database backend.
+
+QLogs aims to be as simple as possible, but to provide everything the operator expects from the log. This log is not currently focused on contests.
+
+## Features
+
+* ADIF import/export 
+* Rig and rotator control via Hamlib 
+* HamQTH callbook integration 
+* DX cluster integration 
+* **LotW**, **eQSL** and **Clublog** integration (**eQSL includes QSL pictures download**) 
+* **Secure Password Storage** for all services with password 
+* **Online** and **Offline** map 
+* Bandmap 
+* WSJT-X integration 
+* Station Location Profile support 
+* Various station statistics 
+* Basic Awards support 
+* Custom QSO Filters 
+* Basic Satellite support 
+* **NO** ads, **NO** user tracking, **NO** hidden telemetry - simply free and open-source 
