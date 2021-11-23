@@ -34,3 +34,4 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
     * [[Band Map]]
     * [[Clock]]
     * [[DX Cluster]]
+    * [[Online/Offline Maps]]
