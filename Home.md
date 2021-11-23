@@ -6,7 +6,7 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
 
 ## Features
 
-* ADIF import/export 
+* Full ADIF import/export 
 * Rig and rotator control via Hamlib 
 * HamQTH callbook integration 
 * DX cluster integration 
