@@ -49,7 +49,7 @@ Password is stored in a secure store. The secure store depends on an operation s
 ## Sync
 ![Screenshot](https://foldynl.github.io/QLog/screens/sync.png)
 
-Using this tab, it is possible to set serivce such as LoTW, ClubLog, eQSL.
+Using this tab, it is possible to set services such as LoTW, ClubLog, eQSL.
 
 Password is stored in a secure store. No plain text password is stored in configuration file:
 
