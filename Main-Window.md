@@ -79,3 +79,5 @@ Qlog contains additional Windows
 * **Rig**
 * **Rotator**
 * **WSJT-X**
+
+All Windows can be docked inside the Main Application Window or floated as a top-level window on the desktop. The windows layour is saved automatically.,
