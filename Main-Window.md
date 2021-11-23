@@ -76,9 +76,9 @@ Qlog contains additional Windows
 * [[Clock]]
 * [[DX Cluster]]
 * [[Online/Offline Maps]]
-* **Rig**
-* **Rotator**
-* **WSJT-X**
+* [[Rig]]
+* [[Rotator]]
+* [[WSJTX]]
 
 All Windows can be docked inside the Main Application Window or floated as a top-level window on the desktop. The windows layouy is saved automatically.
 
