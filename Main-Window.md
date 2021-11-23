@@ -73,7 +73,7 @@ If a new QSO is saved then additional information are stored or computed:
 
 Qlog contains additional Windows
 * [[Band Map]]
-* **Clock**
+* [[Clock]]
 * **DX Clusters**
 * **Online/Offline Map**
 * **Rig**
