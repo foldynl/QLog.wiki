@@ -75,7 +75,7 @@ Qlog contains additional Windows
 * [[Band Map]]
 * [[Clock]]
 * [[DX Cluster]]
-* [[Online/Offline Maps]]
+* [[Online / Offline Maps]]
 * **Rig**
 * **Rotator**
 * **WSJT-X**
