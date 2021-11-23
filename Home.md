@@ -25,4 +25,5 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
 ### Table of Content
 
 [[Installation]]
+
 [[The Initial Setup]]
