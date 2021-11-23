@@ -42,7 +42,7 @@ Qlog automatically change the setting layout based on the device type which is d
 ## Callbook
 ![Screenshot](https://foldynl.github.io/QLog/screens/callbook.png)
 
-Qlog uses [HamQTH](https://www.hamqth.com/] server to obtain information about the Callsign like name, QTH, Locator, email, homepage URL, IOTA information etc. The information retried only in case when you have [HamQTH](https://www.hamqth.com/] account. Your account parameters can be defined via this Tab.
+Qlog uses [HamQTH](https://www.hamqth.com/) server to obtain information about the Callsign like name, QTH, Locator, email, homepage URL, IOTA information etc. The information retried only in case when you have [HamQTH](https://www.hamqth.com/) account. Your account parameters can be defined via this Tab.
 
 Password is stored in a secure store. The secure store depends on an operation system. No plain text password is stored in configuration file.
 
