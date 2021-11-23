@@ -38,4 +38,12 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
     * [[Rig]]
     * [[Rotator]]
     * [[WSJTX]]
+* QSL Services
+    * [[LoTW]]
+    * [[eQSL]]
+    * [[Clublog]]
+* [[Rig/Rotator Connection]]
+* [[Awards]]
+* [[QSO Statistics]]
+* [[Autobackup]]
 * [[Shortcuts]]
