@@ -19,7 +19,7 @@ The context menu contains actions:
 - **Upload to Cloudlog** – upload selected QSO to ClubLog
 - **Delete** – delete selected QSO.
 
-QSO Table implements full set of ADIF fields and one additional field “Additional Fields”. The Additional Field contains all non-ADIF field in JSON form. Usually, the column contains an application specific tag defined in  ADIF specification - such as “app_cqrlog_dxcc”, “app_cqrlog_profile” etc. For more details about the non-ADIF fields, please, refer ADIF specification. it is up to the user to decide what to store here, but the user is limited by the fact that the field must be in JSON format.
+QSO Table implements full set of [ADIF](https://www.adif.org/312/ADIF_312.htm) fields and one additional field ``Additional Fields``. The ``Additional Field`` contains all non-ADIF field or [ADIF Application-Defined](https://www.adif.org/312/ADIF_312.htm#Application_defined_Fields) fields in [JSON](https://www.json.org/json-en.html) form. It is up to the user to decide what to store here, but the field is limited by the fact that it must be in [JSON](https://www.json.org/json-en.html) format.
 
 Example of the Additional Fields format
 ``
