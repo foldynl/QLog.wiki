@@ -9,13 +9,13 @@
 * MacOS – theoretical, not tested
 
 ### Supported Rigs
-* all supported by Hamlib (https://hamlib.github.io/)
+* all supported by [Hamlib](https://hamlib.github.io/)
 
 ### Supported Rotators
-* all supported by Hamlib (https://hamlib.github.io/)
+* all supported by [Hamlib](https://hamlib.github.io/)
 
 ### Third-party software
-* TQSL – optional, needed for LoTW support (http://www.arrl.org/tqsl-download)
+* [TQSL](http://www.arrl.org/tqsl-download) – optional, needed for LoTW support
 
 
 
@@ -24,14 +24,14 @@
 ### Linux
 **Prerequisites**
 
-- Installed Trusted QSL (Optional)
+- Installed Trusted QSL (Optional) - ``apt install trustedqsl``
 
 Ubuntu's PPA repository will be available soon. RPM package are planned in a next version. Snap or Flatpak are not planned at this moment.
 
 ### Windows
 **Prerequisites**
 
-- Installed Trusted QSL (Optional)
+- Installed [TQSL](http://www.arrl.org/tqsl-download) (Optional)
 
 Installation .exe package will be available for every release - only 64bit version.
 
@@ -40,6 +40,10 @@ Installation .exe package will be available for every release - only 64bit versi
 ### Linux
 
 `sudo apt-get -y install qtbase5-dev libsqlite3-dev libhamlib++-dev libqt5charts5-dev qt5-default qttools5-dev-tools libqt5keychain1 qt5keychain-dev qtwebengine5-dev `
+
+`git clone --recurse-submodules https://github.com/foldynl/QLog.git`
+
+`cd  QLog`
 
 `qmake QLog.pro`
 
@@ -50,10 +54,10 @@ Installation .exe package will be available for every release - only 64bit versi
 **Prerequisites**
 
 * Visual Studio 2015
-* Installed Qt 5.12 for Windows
-* Installed qtkeychain-devel library and headers (https://github.com/frankosterfeld/qtkeychain)
-* Installed OpenSSL-devel libraries and headers (https://wiki.openssl.org/index.php/Binaries)
-* Installed HamLib-devel libraries and headers (https://github.com/Hamlib/Hamlib/releases/latest)
+* Installed [Qt 5.12](https://www.qt.io/offline-installers) for Windows
+* Installed [qtkeychain-devel](https://github.com/frankosterfeld/qtkeychain) library and headers 
+* Installed [OpenSSL-devel](https://wiki.openssl.org/index.php/Binaries) libraries and headers
+* Installed [HamLib-devel](https://github.com/Hamlib/Hamlib/releases/latest) libraries and headers 
 * All integrated in QT Creator
 
 To be honest, It is not easy to compile it under Windows but it is possible.
