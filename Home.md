@@ -38,3 +38,4 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
     * [[Rig]]
     * [[Rotator]]
     * [[WSJTX]]
+* [[Shortcuts]]
