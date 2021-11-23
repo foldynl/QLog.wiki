@@ -17,15 +17,25 @@
 ### Third-party software
 * TQSL – optional, needed for LoTW support (http://www.arrl.org/tqsl-download)
 
-## Installation Steps - Developers
 
-### Linux
-TBD
-
-### Windows
-TBD
 
 ## Installation Steps - Users
+
+### Linux
+**Prerequisites**
+
+- Installed Trusted QSL (Optional)
+
+Ubuntu's PPA repository will be available soon. RPM package are planned in a next version. Snap or Flatpak are not planned at this moment.
+
+### Windows
+**Prerequisites**
+
+- Installed Trusted QSL (Optional)
+
+Installation .exe package will be available for every release - only 64bit version.
+
+## Installation Steps - Developers
 
 ### Linux
 
@@ -36,4 +46,14 @@ TBD
 `make`
 
 ### Windows
-TBD
+
+**Prerequisites**
+
+* Visual Studio 2015
+* Installed Qt 5.12 for Windows
+* Installed qtkeychain-devel library and headers (https://github.com/frankosterfeld/qtkeychain)
+* Installed OpenSSL-devel libraries and headers (https://wiki.openssl.org/index.php/Binaries)
+* Installed HamLib-devel libraries and headers (https://github.com/Hamlib/Hamlib/releases/latest)
+* All integrated in QT Creator
+
+To be honest, It is not easy to compile it under Windows but it is possible.
