@@ -35,3 +35,6 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
     * [[Clock]]
     * [[DX Cluster]]
     * [[Online/Offline Maps]]
+    * [[Rig]]
+    * [[Rotator]]
+    * [[WSJTX]]
