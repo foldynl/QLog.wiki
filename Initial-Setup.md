@@ -42,14 +42,14 @@ Qlog automatically change the setting layout based on the device type which is d
 ## Callbook
 ![Screenshot](https://foldynl.github.io/QLog/screens/callbook.png)
 
-Qlog uses HamQTH server to obtain information about the Callsign like name, QTH, Locator, email, homepage URL, IOTA information etc. The information retried only in case when you have HamQTH account. Your account parameters can be defined via this Tab.
+Qlog uses [HamQTH](https://www.hamqth.com/] server to obtain information about the Callsign like name, QTH, Locator, email, homepage URL, IOTA information etc. The information retried only in case when you have [HamQTH](https://www.hamqth.com/] account. Your account parameters can be defined via this Tab.
 
 Password is stored in a secure store. The secure store depends on an operation system. No plain text password is stored in configuration file.
 
 ## Sync
 ![Screenshot](https://foldynl.github.io/QLog/screens/sync.png)
 
-Using this tab, it is possible to set services such as LoTW, ClubLog, eQSL.
+Using this tab, it is possible to set services such as [LoTW](https://lotw.arrl.org/lotwuser/default), [ClubLog](https://clublog.org/loginform.php), [eQSL](https://www.eqsl.cc/QSLCard/Home4G.cfm).
 
 Password is stored in a secure store. No plain text password is stored in configuration file:
 
@@ -66,4 +66,4 @@ Tab show all supported modes. The same way as in case of Band, the Modes can be 
 ## DXCC
 ![Screenshot](https://foldynl.github.io/QLog/screens/dxcc.png)
 
-Used in case of LoTW. Starting date of your operator’s career. Unchecking the box means that there is not date limit.
+Used in case of [LoTW](https://lotw.arrl.org/lotwuser/default). Starting date of your operator’s career. Unchecking the box means that there is not date limit.
