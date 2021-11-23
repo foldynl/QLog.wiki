@@ -24,8 +24,11 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
 
 ### Contents
 
-[[Installation]]
+* [[Installation]]
 
-[[Initial Setup]]
+* [[Initial Setup]]
 
-[[Main Window]]
+* [[Main Window]]
+
+* Additional Windows
+    * [[Band Map]]
