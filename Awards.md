@@ -8,4 +8,6 @@ Currently following awards can be displayed:
 * WAZ
 * IOTA
 
+Green color means Confirmed record, Yellow means Worked record.
+
 ![Screenshot](https://foldynl.github.io/QLog/screens/awards.png)
