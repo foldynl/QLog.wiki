@@ -15,17 +15,17 @@ Format of the debug output:
 `14:35:17.363 [DEBUG   ][qlog.logformat.adiformat.function.entered]	=> OUTPUT [void AdiFormat::writeField(QString, QString, QString):../QLog/logformat/AdiFormat.cpp:201]`
 
 where 
-* 14:35:17.363 - a timestamp
-* [DEBUG   ] - a severity
-* [qlog.logformat.adiformat.function.entered] - logging category
-* OUTPUT - debug message
-* [void AdiFormat::writeField(QString, QString, QString):../QLog/logformat/AdiFormat.cpp:201] - source code entry
+* `14:35:17.363` - a timestamp
+* `[DEBUG   ]` - a severity
+* `[qlog.logformat.adiformat.function.entered]` - logging category
+* `OUTPUT` - debug message
+* `[void AdiFormat::writeField(QString, QString, QString):../QLog/logformat/AdiFormat.cpp:201]` - source code entry
 
 **Severity levels** can be :
-* Critical
-* Debug
-* Info
-* Warning
+* `Critical`
+* `Debug`
+* `Info`
+* `Warning`
 
 The **Logging Category** specifies in which part of the program the debug report was called.
 
