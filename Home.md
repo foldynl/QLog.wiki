@@ -22,7 +22,12 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
 * Basic Satellite support 
 * **NO** ads, **NO** user tracking, **NO** hidden telemetry - simply free and open-source
 
-### Contents
+## Supported Languages
+* English
+* Czech
+* German (partial)
+
+## Content
 
 * [[Installation]]
 
