@@ -6,5 +6,5 @@ The user can defined a spot aging period - the spots are removed from the Bandma
 
 The spot's colors depend on DXCC status (Worked, New Band, New Country)
 
-![Screenshot](https://foldynl.github.io/QLog/screens/bandmap.png)
+<img src="https://foldynl.github.io/QLog/screens/bandmap.png" width="25%" height="25%">
 
