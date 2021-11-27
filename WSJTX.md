@@ -1,0 +1,1 @@
+![Screenshot](https://foldynl.github.io/QLog/screens/wsjtx.png)
