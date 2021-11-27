@@ -82,4 +82,4 @@ Qlog contains additional Windows
 
 All Windows can be docked inside the Main Application Window or floated as a top-level window on the desktop. The windows layouy is saved automatically.
 
-<img src="https://github.com/foldynl/foldynl.github.io/blob/67ff45df05322a93b86b034428ad7578c40117d0/QLog/screens/dock.gif" width="40%" height="40%">
+<img src="https://github.com/foldynl/foldynl.github.io/blob/67ff45df05322a93b86b034428ad7578c40117d0/QLog/screens/dock.gif" width="60%" height="60%">
