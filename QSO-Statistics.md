@@ -1,3 +1,3 @@
-Various data from the log can be displayed via the `Statistics` window. 
+Various data from the log can be displayed via the `Statistics` window.
 
-![Screenshot](https://foldynl.github.io/QLog/screens/statistics.png)
+<img src="https://foldynl.github.io/QLog/screens/statistics.png" width="40%" height="40%">
