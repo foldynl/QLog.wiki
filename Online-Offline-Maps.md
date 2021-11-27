@@ -7,6 +7,6 @@ The user can choose from two possible maps
 
 Both maps display the same information, only the online map is more accurate, interactive and shows gridsquares.
 
-<img src="https://foldynl.github.io/QLog/screens/onlinemap.png" width="25%" height="25%">
+<img src="https://foldynl.github.io/QLog/screens/onlinemap.png" width="40%" height="40%">
 
-<img src="https://foldynl.github.io/QLog/screens/offlinemap.png" width="25%" height="25%">
+<img src="https://foldynl.github.io/QLog/screens/offlinemap.png" width="40%" height="40%">
