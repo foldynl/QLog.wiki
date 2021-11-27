@@ -1,1 +1,1 @@
-<img src="https://foldynl.github.io/QLog/screens/lotw.png" width="25%" height="25%">
+<img src="https://foldynl.github.io/QLog/screens/lotw.png" width="50%" height="50%">
