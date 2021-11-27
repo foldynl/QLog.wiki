@@ -10,4 +10,4 @@ Currently following awards can be displayed:
 
 Green color means Confirmed record, Yellow means Worked record.
 
-![Screenshot](https://foldynl.github.io/QLog/screens/awards.png)
+<img src="https://foldynl.github.io/QLog/screens/awards.png" width="40%" height="40%">
