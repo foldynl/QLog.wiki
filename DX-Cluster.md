@@ -1,1 +1,1 @@
-![Screenshot](https://foldynl.github.io/QLog/screens/dxc.png)
+<img src="https://foldynl.github.io/QLog/screens/dxc.png" width="25%" height="25%">
