@@ -1,6 +1,7 @@
 ## Minimum Hardware Requirements
 * The recommended graphical resolution: 1920x1080
 * CPU and memory: minimum requirements the same as for your OS
+* Graphic Card with OpenGL support
 * Serial connection if radio control is used
 
 ### Supported OS
@@ -26,7 +27,16 @@
 
 - Installed Trusted QSL (Optional) - ``apt install trustedqsl``
 
-Ubuntu's PPA repository will be available soon. RPM package are planned in a next version. Snap or Flatpak are not planned at this moment.
+Repos for Ubuntu (**.deb**) are available for amd64, arm64 and armhf platforms via [Ubuntu PPA](https://launchpad.net/~foldyna/+archive/ubuntu/qlog). Ubuntu 20.04 users can use following commands:
+
+`sudo add-apt-repository ppa:foldyna/qlog`
+
+`sudo apt update`
+
+`sudo apt install qlog`
+
+**RPM package** is planned in a future version. **Snap or Flatpak** are not planned at this moment.
+
 
 ### Windows
 **Prerequisites**
