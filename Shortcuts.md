@@ -7,4 +7,4 @@ Currently, QLog supports listed shortcuts
 | CTRL + S, F10      | Save Current QSO      |
 | CTRL + Q      | Quit    |
 | Tab           | Move between QSO Fields   |
-| F9            | Reset Time
+| F9            | Stop Contact Timer
