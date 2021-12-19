@@ -4,6 +4,7 @@ Currently, QLog supports listed shortcuts
 | ------------- |:-------------------:|
 | CTRL + E, F2  | Edit QSO Field      |
 | CTRL + N, Esc, Alt-N      | Clear Current QSO Fields      |
+| CTRL + M  | Add mark to Bandmap      |
 | CTRL + S, F10      | Save Current QSO      |
 | CTRL + Q      | Quit    |
 | Tab           | Move between QSO Fields   |
