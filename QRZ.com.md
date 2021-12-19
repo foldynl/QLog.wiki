@@ -4,4 +4,4 @@ Qlog uploads all QSO for selected callsign and locator that have not yet been up
 
 **Note**: QRZ.com does not support to upload QSOs as a one package (ADIF file). Therefore Qlog uploads the QSOs one by one.
 
-<img src="https://foldynl.github.io/QLog/screens/clublog.png" width="40%" height="40%">
+<img src="https://foldynl.github.io/QLog/screens/qrzcom.png" width="40%" height="40%">
