@@ -27,7 +27,7 @@
 
 - Installed Trusted QSL (Optional) - ``apt install trustedqsl``
 
-Repos for Ubuntu (**.deb**) are available for amd64, arm64 and armhf platforms via [Ubuntu PPA](https://launchpad.net/~foldyna/+archive/ubuntu/qlog). Ubuntu 20.04 users can use following commands:
+**DEB packages**  are available for amd64, arm64 and armhf platforms via [Ubuntu PPA](https://launchpad.net/~foldyna/+archive/ubuntu/qlog). Ubuntu 20.04 users can use following commands:
 
 `sudo add-apt-repository ppa:foldyna/qlog`
 
@@ -35,7 +35,9 @@ Repos for Ubuntu (**.deb**) are available for amd64, arm64 and armhf platforms v
 
 `sudo apt install qlog`
 
-**RPM package** is planned in a future version. **Snap or Flatpak** are not planned at this moment.
+**RPM packages** are available via GitHub [Releases](https://github.com/foldynl/QLog/releases/latest)
+
+**Snap or Flatpak** are not planned at this moment.
 
 
 ### Windows
@@ -43,7 +45,7 @@ Repos for Ubuntu (**.deb**) are available for amd64, arm64 and armhf platforms v
 
 - Installed [TQSL](http://www.arrl.org/tqsl-download) (Optional)
 
-Installation .exe package will be available for every release - only 64bit version.
+**WIN64** Installation .exe packages are available via GitHub [Releases](https://github.com/foldynl/QLog/releases/latest).
 
 ## Installation Steps - Developers
 
