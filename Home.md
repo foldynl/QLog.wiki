@@ -43,10 +43,12 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
     * [[Rig]]
     * [[Rotator]]
     * [[WSJTX]]
-* QSL Services
-    * [[LoTW]]
-    * [[eQSL]]
+* Services
     * [[Clublog]]
+    * [[eQSL]]
+    * [[LoTW]]
+    * [[QRZ.com]]
+
 * [[Rig/Rotator Connection]]
 * [[Awards]]
 * [[QSO Statistics]]
