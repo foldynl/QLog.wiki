@@ -4,7 +4,7 @@ If the program is started for the first time, the user is automatically redirect
 * fill in the **Profile Name**
 * fill in the **Callsign**
 * fill in **Gridsquare**
-* **Operator name** and **QTH** are not mandatory.
+* the rest of fields are optional
 * Press the **Add** button to enter your first profile.
 
 Defining the first station profile meets the prerequisites of the first setting, which can be saved with the Save dialog button. 
@@ -42,16 +42,20 @@ Qlog automatically change the setting layout based on the device type which is d
 ## Callbook
 <img src="https://foldynl.github.io/QLog/screens/callbook.png" width="40%" height="40%">
 
-Qlog uses [HamQTH](https://www.hamqth.com/) server to obtain information about the Callsign like name, QTH, Locator, email, homepage URL, IOTA information etc. The information retried only in case when you have [HamQTH](https://www.hamqth.com/) account. Your account parameters can be defined via this Tab.
+Qlog can use [HamQTH](https://www.hamqth.com/) and [QRZ.com](https://www.qrz.com) servers to obtain information about the entered Callsign like Opearator Name, QTH, Locator, email, homepage URL, IOTA information etc.
 
-Password is stored in a secure store. The secure store depends on an operation system. No plain text password is stored in configuration file.
+Both callbooks can be active at the same time. If both servers are active at the same time, then it is possible to define the query order. If Qlog is unable to find callsign information on the primary server, then Qlog sends a query to the secondary server. 
 
+Passwords for particular callbook are stored in a secure store. The secure store depends on an operation system. No plain text password is stored in configuration file.
+
+**Notes** - [QRZ.com](https://shop.qrz.com/) needs a paid subscriptions to send callbook queries. [HamQTH.com](https://www.hamqth.com/) needs just a registration.
+ 
 ## Sync
 <img src="https://foldynl.github.io/QLog/screens/sync.png" width="40%" height="40%">
 
 Using this tab, it is possible to set services such as [LoTW](https://lotw.arrl.org/lotwuser/default), [ClubLog](https://clublog.org/loginform.php), [eQSL](https://www.eqsl.cc/QSLCard/Home4G.cfm).
 
-Password is stored in a secure store. No plain text password is stored in configuration file:
+Passwords and QRZ.com LogBook API are stored in a secure store. No plain text password is stored in configuration file:
 
 ## Bands
 <img src="https://foldynl.github.io/QLog/screens/bands.png" width="40%" height="40%">
