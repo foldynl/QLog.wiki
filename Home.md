@@ -51,6 +51,7 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
     * [[QRZ.com]]
 
 * [[Rig/Rotator Connection]]
+* [[Fldigi Integration]]
 * [[Awards]]
 * [[QSO Statistics]]
 * [[Autobackup]]
