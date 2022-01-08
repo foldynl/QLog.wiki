@@ -62,7 +62,7 @@ An user can also defined which Rig and Antenna are currently used. Power informa
 
 Rig Frequency Offset defined frequency offset used by user’s rigs – support for transverters. the resulting frequency value that is stored in the QSO Table is then calculated as
 
-``main Frequency + Rig Frequency Offset.``
+``main Frequency + Rig (RX/TX) Frequency Offset.``
 
 If a new QSO is saved then additional information are stored or computed:
 * Distance (when Locator is present)
