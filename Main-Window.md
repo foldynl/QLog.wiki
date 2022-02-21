@@ -33,6 +33,8 @@ The additional field is exported to the file but it is not send to the external 
 
 The user can show received QSL card from eQSL by double-clicking on column eQSL Rcvd. QSL Image is downloaded from eQSL service and show in default image viewer. The image is locally store for future usage.
 
+The QSO information can be displayed as a tooltip assigned to Callsign column.
+
 ## QSO Filters
 The QSO Table can be filtered via callsign match, pre-defined or user-defined filters.
 
