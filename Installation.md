@@ -80,8 +80,8 @@ for all:
 
 **Prerequisites**
 
-* Visual Studio 2015
-* Installed [Qt 5.12](https://www.qt.io/offline-installers) for Windows
+* Visual Studio 2019
+* Installed [Qt 5.15.2] for Windows
 * Installed [qtkeychain-devel](https://github.com/frankosterfeld/qtkeychain) library and headers 
 * Installed [OpenSSL-devel](https://wiki.openssl.org/index.php/Binaries) libraries and headers
 * Installed [HamLib-devel](https://github.com/Hamlib/Hamlib/releases/latest) libraries and headers 
