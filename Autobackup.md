@@ -1,4 +1,4 @@
-QLog automatically exports the full log to ADIF file before each run. The ADIF file is exported to directories:
+QLog automatically exports the full log to ADX file before each run. The ADX file is exported to directories:
 
 * **Linux** - `$HOME/.local/share/hamradio/QLog`
 * **Windows** - `C:/Users/<USER>/AppData/Roaming/hamradio/QLog`
