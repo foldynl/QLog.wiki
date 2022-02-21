@@ -60,6 +60,8 @@ The ``SAT`` Tab is active only in case when Propagation mode is set to “SATELL
 
 ``My Station`` Tab contains information related to my own station. The important parameter is Station Profile. The station profile defined own callsign, own gridsquare, own QTH and operator name. 
 
+``My Note`` Tab is used to store your own general notes about the QSO. 
+
 An user can also defined which Rig and Antenna are currently used. Power information is retrieved from RIG or user can defined it manually.
 
 Rig Frequency Offset defined frequency offset used by user’s rigs – support for transverters. the resulting frequency value that is stored in the QSO Table is then calculated as
