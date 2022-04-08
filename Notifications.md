@@ -5,12 +5,14 @@ Message Format
 The notification message is sent via UDP packets in JSON format.
 A basic message structure is shown below
 
-`{`
-   `"appid":"QLog",`
-   `"msgtype":"QSO",`
-   `"time":1647197319251,`
-   `"data":{}`
-`}`
+```
+{
+   "appid":"QLog",
+   "msgtype":"QSO",
+   "time":1647197319251,
+   "data":{}
+}
+```
 
 | Field Identifier |    Type     | Description                                                  |
 | ---------------- | :---------: | ------------------------------------------------------------ |
@@ -39,18 +41,20 @@ QSO Notification
 
 **An example:**
 
-`{`
-   `"appid":"QLog",`
-   `"data":{`
-      `"logid":"{2046e323-b340-4634-8d52-4e70a4231978}",`
-      `"operation":"insert",`
-      `"rowid":355,`
-      `"type":"adif",`
-      `"value":"<call:7>OK1TEST<qso_date:8:D>20220320<time_on:6:T>183536<qso_date_off:8:D>20220320<time_off:6:T>183557<rst_rcvd:3>599<rst_sent:3>599<name:12>Testing Name<qth:6>Prague<gridsquare:6>JO70GB<cqz:2>15<ituz:2>28<freq:8:N>10.12649<band:3>30m<mode:2>CW<cont:2>EU<dxcc:3>503<country:14>Czech Republic<qsl_rcvd:1>N<qsl_sent:1>N<lotw_qsl_rcvd:1>N<lotw_qsl_sent:1>N<a_index:1>5<band_rx:3>30m<distance:17>9.266243887046823<eqsl_qsl_rcvd:1>N<eqsl_qsl_sent:1>N<freq_rx:8>10.12649<hrdlog_qso_upload_status:1>N<k_index:4>1.33<my_city:5>PRAHA<my_gridsquare:6>JO70GD<my_rig:9>moje_nove<operator:5>LADAS<sfi:2>94<station_callsign:6>OK1MLG<eor>"`
-   `},`
-   `"msgtype":"qso",`
-   `"time":1647801358067`
-`}`
+```
+{
+   "appid":"QLog",
+   "data":{
+      "logid":"{2046e323-b340-4634-8d52-4e70a4231978}",
+      "operation":"insert",
+      "rowid":355,
+      "type":"adif",
+      "value":"<call:7>OK1TEST<qso_date:8:D>20220320<time_on:6:T>183536<qso_date_off:8:D>20220320<time_off:6:T>183557<rst_rcvd:3>599<rst_sent:3>599<name:12>Testing Name<qth:6>Prague<gridsquare:6>JO70GB<cqz:2>15<ituz:2>28<freq:8:N>10.12649<band:3>30m<mode:2>CW<cont:2>EU<dxcc:3>503<country:14>Czech Republic<qsl_rcvd:1>N<qsl_sent:1>N<lotw_qsl_rcvd:1>N<lotw_qsl_sent:1>N<a_index:1>5<band_rx:3>30m<distance:17>9.266243887046823<eqsl_qsl_rcvd:1>N<eqsl_qsl_sent:1>N<freq_rx:8>10.12649<hrdlog_qso_upload_status:1>N<k_index:4>1.33<my_city:5>PRAHA<my_gridsquare:6>JO70GD<my_rig:9>moje_nove<operator:5>LADAS<sfi:2>94<station_callsign:6>OK1MLG<eor>"
+   },
+   "msgtype":"qso",
+   "time":1647801358067
+}
+```
 
 DX Spot Notification
 --------------------
@@ -85,39 +89,41 @@ DX Spot Notification
 
 **An example:** 
 
-`{`
-    `"appid": "QLog",`
-    `"data": {`
-        `"band": "40m",`
-        `"comment": "tnx qso",`
-        `"dx": {`
-            `"call": "YB0AR",`
-            `"cont": "OC",`
-            `"country": "Indonesia",`
-            `"cqz": 28,`
-            `"dxcc": 327,`
-            `"ituz": 54,`
-            `"pfx": "YB",`
-            `"utcoffset": -7`
-        `},`
-        `"freq": "7.1880",`
-        `"mode": "PHONE",`
-        `"rcvtime": "20220316 20:04:30",`
-        `"spotter": {`
-            `"call": "G0DEF",`
-            `"cont": "EU",`
-            `"country": "England",`
-            `"cqz": 14,`
-            `"dxcc": 223,`
-            `"ituz": 27,`
-            `"pfx": "G",`
-            `"utcoffset": 0`
-        `},`
-        `"status": "newentity"`
-    `},`
-    `"msgtype": "dxspot",`
-    `"time": 1647461070837`
-`}`
+```
+{
+    "appid": "QLog",
+    "data": {
+        "band": "40m",
+        "comment": "tnx qso",
+        "dx": {
+            "call": "YB0AR",
+            "cont": "OC",
+            "country": "Indonesia",
+            "cqz": 28,
+            "dxcc": 327,
+            "ituz": 54,
+            "pfx": "YB",
+            "utcoffset": -7
+        },
+        "freq": "7.1880",
+        "mode": "PHONE",
+        "rcvtime": "20220316 20:04:30",
+        "spotter": {
+            "call": "G0DEF",
+            "cont": "EU",
+            "country": "England",
+            "cqz": 14,
+            "dxcc": 223,
+            "ituz": 27,
+            "pfx": "G",
+            "utcoffset": 0
+        },
+        "status": "newentity"
+    },
+    "msgtype": "dxspot",
+    "time": 1647461070837
+}
+```
 
 WSJTX CQ Spot Notification
 --------------------
@@ -151,27 +157,29 @@ Description: WSJTX CQ Spot Notification message is sent when QLog receives the C
 
 **An example:** 
 
-`{`
-   `"appid":"QLog",`
-   `"data":{`
-      `"band":"80m",`
-      `"comment":"CQ RZ0SW OO13",`
-      `"dx":{`
-         `"call":"RZ0SW",`
-         `"cont":"AS",`
-         `"country":"Asiatic Russia",`
-         `"cqz":17,`
-         `"dxcc":15,`
-         `"grid":"OO13",`
-         `"ituz":30,`
-         `"pfx":"UA9",`
-         `"utcoffset":-7`
-      `},`
-      `"freq":"3.5730",`
-      `"mode":"FT8",`
-      `"rcvtime":"20220318 17:04:29",`
-      `"status":"newband"`
-   `},`
-   `"msgtype":"wsjtxcqspot",`
-   `"time":1647623069705`
-`}`
+```
+{
+   "appid":"QLog",
+   "data":{
+      "band":"80m",
+      "comment":"CQ OK1MLG JO70",
+      "dx":{
+         "call":"OK1MLG",
+         "cont":"EU",
+         "country":"Europe",
+         "cqz":15,
+         "dxcc":503,
+         "grid":"JO70",
+         "ituz":28,
+         "pfx":"OK",
+         "utcoffset":-2
+      },
+      "freq":"3.5730",
+      "mode":"FT8",
+      "rcvtime":"20220318 17:04:29",
+      "status":"newband"
+   },
+   "msgtype":"wsjtxcqspot",
+   "time":1647623069705
+}
+```
