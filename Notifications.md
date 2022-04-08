@@ -1,0 +1,177 @@
+QLog can notify a third-party application(s) via UDP messages. Exchanged information include QSO operation (insert/update/delete), DX Cluster Spots, WSJTX Spots etc.
+
+Message Format
+--------------
+The notification message is sent via UDP packets in JSON format.
+A basic message structure is shown below
+
+`{`
+   `"appid":"QLog",`
+   `"msgtype":"QSO",`
+   `"time":1647197319251,`
+   `"data":{}`
+`}`
+
+| Field Identifier |    Type     | Description                                                  |
+| ---------------- | :---------: | ------------------------------------------------------------ |
+| `appid`          |   String    | an application ID of the sender. Always "QLog"               |
+| `msgtype`        |   String    | the Message Type.<br>Values:<br>`QSO` - the message is sent when QSO (Contact) is created/updated/deleted<br>`dxspot` - the message is sent when QLog receives a new DX Spot from DX Cluster<br>`wsjtxcqspot` - the message is sent when QLog receives a new WSJTX Spot with the CQ messages |
+| `time`           |   Number    | time when the message was sent from QLog. The field contains a number of milliseconds from 1.1.1970. |
+| `data`           | JSON Object | specific data depends on the Message Type.See chapter below for detailed description of                     the field structure. |
+
+QSO Notification
+-----------------
+**Message Type** : "QSO"
+**Description:** QSO Notification message is sent in following cases:
+
+   1) when a new QSO is inserted to the log
+   2) when QSO is updated by the operator
+   3) when QSO is deleted by the operator
+
+**"Data" Field Structure:**
+| Field Identifier |  Type  | Description                                                  |
+| ---------------- | :----: | ------------------------------------------------------------ |
+| `logid`          | String | UUID of the log database. The Unique number for the log file |
+| `operation`      | String | QSO operation description. <br>The following operations are emitted: <br>`insert` - when a new QSO is inserted to the log <br>`update` - when QSO is updated by the operator <br>`delete` - when QSO is deleted by the operator |
+| rowid            | Number | a unique ID of the record in the log file                    |
+| type             | String | the type of the "value" field.  Currently, only `adif` type is supported. |
+| value            | String | a contact record in the format defined by "type" format. <br>if operator = `insert` then  the field contains a new record <br>if operation = `update` then the field contains an updated record. <br>if operation = `delete` then the field contains an old(deleted) record.<br><br> If a contact record is updated and multiple contact fields are updated then QLog generates 1 Notification message to 1 updated contact field. It means that if an operator updates 2 contact's             fields (or 1 field on which another field depends) then 2 Notifications messages are generated |
+
+**An example:**
+
+`{`
+   `"appid":"QLog",`
+   `"data":{`
+      `"logid":"{2046e323-b340-4634-8d52-4e70a4231978}",`
+      `"operation":"insert",`
+      `"rowid":355,`
+      `"type":"adif",`
+      `"value":"<call:7>OK1TEST<qso_date:8:D>20220320<time_on:6:T>183536<qso_date_off:8:D>20220320<time_off:6:T>183557<rst_rcvd:3>599<rst_sent:3>599<name:12>Testing Name<qth:6>Prague<gridsquare:6>JO70GB<cqz:2>15<ituz:2>28<freq:8:N>10.12649<band:3>30m<mode:2>CW<cont:2>EU<dxcc:3>503<country:14>Czech Republic<qsl_rcvd:1>N<qsl_sent:1>N<lotw_qsl_rcvd:1>N<lotw_qsl_sent:1>N<a_index:1>5<band_rx:3>30m<distance:17>9.266243887046823<eqsl_qsl_rcvd:1>N<eqsl_qsl_sent:1>N<freq_rx:8>10.12649<hrdlog_qso_upload_status:1>N<k_index:4>1.33<my_city:5>PRAHA<my_gridsquare:6>JO70GD<my_rig:9>moje_nove<operator:5>LADAS<sfi:2>94<station_callsign:6>OK1MLG<eor>"`
+   `},`
+   `"msgtype":"qso",`
+   `"time":1647801358067`
+`}`
+
+DX Spot Notification
+--------------------
+**Message Type** :"dxspot"
+**Description**: DX Spot Notification message is sent when QLog is connected to DX Cluster and DX Spot is received from the server.  Log resends all received messages - user filter has no impact on the notification messages.
+
+**"Data" Field Structure:**
+
+| Field Identifier |    Type     | Description                                                  |
+| ---------------- | :---------: | ------------------------------------------------------------ |
+| `band`           |   String    | Spot Band                                                    |
+| `comment`        |   String    | The comment from the spot                                    |
+| `dx`             | JSON Object | JSON object contains details about the reported DX. Details below. |
+| `freq`           |   Number    | The post frequency                                           |
+| `mode`           |   String    | The spot modes <br>Values:<br>`PHONE`<br>`DIGI`<br>`CW`<br>`FT8` |
+| `rcvtime`        |   String    | time when spot was received in format `YYYYMMDD HH:MI:SS`    |
+| `spotter`        | JSON Object | JSON object contains details about the spotter. Details below |
+| `status`         |   String    | DX Spot status based on the record in the log.<br>Following statuses can be emitted:<br>`newentity` - totaly new DXCC in the log<br>`newbandmode` - DXCC worked but a totally new band and totally new mode.<br>`newband` - DXCC worked with particular mode but a new band<br>`newmode` - DXCC worked on the band but a new mode in the log<br>`newslot` - DXCC worked on the band but a new mode not the band<br>`worked`  - already worked<br>`unknown` - an internal query error |
+
+**DX/Spotter Fields Structure:**
+
+| Field Identifier |  Type  | Description                          |
+| ---------------- | :----: | ------------------------------------ |
+| `call`           | String | the DX/Spotter callsign              |
+| `cont`           | String | the DX/Spotter continent             |
+| `country`        | String | the DX/Spotter country               |
+| `cqz`            | Number | the DX/Spotter CQ Zone               |
+| `dxcc`           | Number | the DX/Spotter DXCC Entity number    |
+| `ituz`           | Number | the DX/Spotter ITU Zone              |
+| `pfx`            | String | the DX/Spotter prefix                |
+| `utcoffset`      | Number | the DX/Spotter Timezone (UTC offset) |
+
+**An example:** 
+
+`{`
+    `"appid": "QLog",`
+    `"data": {`
+        `"band": "40m",`
+        `"comment": "tnx qso",`
+        `"dx": {`
+            `"call": "YB0AR",`
+            `"cont": "OC",`
+            `"country": "Indonesia",`
+            `"cqz": 28,`
+            `"dxcc": 327,`
+            `"ituz": 54,`
+            `"pfx": "YB",`
+            `"utcoffset": -7`
+        `},`
+        `"freq": "7.1880",`
+        `"mode": "PHONE",`
+        `"rcvtime": "20220316 20:04:30",`
+        `"spotter": {`
+            `"call": "G0DEF",`
+            `"cont": "EU",`
+            `"country": "England",`
+            `"cqz": 14,`
+            `"dxcc": 223,`
+            `"ituz": 27,`
+            `"pfx": "G",`
+            `"utcoffset": 0`
+        `},`
+        `"status": "newentity"`
+    `},`
+    `"msgtype": "dxspot",`
+    `"time": 1647461070837`
+`}`
+
+WSJTX CQ Spot Notification
+--------------------
+**Message Type** : "wsjtxcqspot"
+Description: WSJTX CQ Spot Notification message is sent when QLog receives the CQ Spot from WSJT-X application. QLog sends only CQ Spot, the rest of WSJT-X information are not resent. Please, use WSJTX Forward option to obtain a full set of raw             WSJTX messages.
+
+**"Data" Field Structure:**
+
+| Field Identifier |    Type     | Description                                                  |
+| ---------------- | :---------: | ------------------------------------------------------------ |
+| `band`           |   String    | Spot Band                                                    |
+| `comment`        |   String    | The comment from the spot                                    |
+| `dx`             | JSON Object | JSON object contains details about the reported DX. Details below. |
+| `freq`           |   Number    | The post frequency                                           |
+| `mode`           |   String    | Mode string from WSJTX                                       |
+| `rcvtime`        |   String    | time when spot was received in format `YYYYMMDD HH:MI:SS`    |
+| `status`         |   String    | DX Spot status based on the record in the log.<br>Following statuses can be emitted:<br>`newentity` - totaly new DXCC in the log<br>`newbandmode` - DXCC worked but a totally new band and totally new mode.<br>`newband` - DXCC worked with particular mode but a new band<br>`newmode` - DXCC worked on the band but a new mode in the log<br>`newslot` - DXCC worked on the band but a new mode not the band<br>`worked`  - already worked<br>`unknown` - an internal query error |
+
+**"dx" Fields Structure:**
+
+| Field Identifier |  Type  | Description                  |
+| ---------------- | :----: | ---------------------------- |
+| `call`           | String | the DX callsign              |
+| `cont`           | String | the DX continent             |
+| `country`        | String | the DX country               |
+| `cqz`            | Number | the DX CQ Zone               |
+| `dxcc`           | Number | the DX DXCC Entity number    |
+| `ituz`           | Number | the DX ITU Zone              |
+| `pfx`            | String | the DX prefix                |
+| `utcoffset`      | Number | the DX Timezone (UTC offset) |
+
+**An example:** 
+
+`{`
+   `"appid":"QLog",`
+   `"data":{`
+      `"band":"80m",`
+      `"comment":"CQ RZ0SW OO13",`
+      `"dx":{`
+         `"call":"RZ0SW",`
+         `"cont":"AS",`
+         `"country":"Asiatic Russia",`
+         `"cqz":17,`
+         `"dxcc":15,`
+         `"grid":"OO13",`
+         `"ituz":30,`
+         `"pfx":"UA9",`
+         `"utcoffset":-7`
+      `},`
+      `"freq":"3.5730",`
+      `"mode":"FT8",`
+      `"rcvtime":"20220318 17:04:29",`
+      `"status":"newband"`
+   `},`
+   `"msgtype":"wsjtxcqspot",`
+   `"time":1647623069705`
+`}`

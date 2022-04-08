@@ -1,4 +1,4 @@
-QSOs can be uploaded to QRZ.com service via `QSL` → `QRZ.com`.
+QSOs can be uploaded to QRZ.com service via `Service` → `QRZ.com`.
 
 Qlog uploads all QSO for selected callsign and locator that have not yet been uploaded and all QSOs that have been modified since the last upload.
 

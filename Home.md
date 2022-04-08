@@ -31,11 +31,8 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
 ## Content
 
 * [[Installation]]
-
 * [[Initial Setup]]
-
 * [[Main Window]]
-
 * Additional Windows
     * [[Band Map]]
     * [[Clock]]
@@ -49,9 +46,9 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
     * [[eQSL]]
     * [[LoTW]]
     * [[QRZ.com]]
-
-* [[Rig/Rotator Connection]]
-* [[Fldigi Integration]]
+* [[Rig]]
+* [[Rotator]]
+* [[Fldigi]]
 * [[Awards]]
 * [[QSO Statistics]]
 * [[Autobackup]]
@@ -59,3 +56,4 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
 * [[Opened Ports]]
 * [[Debug Log Level]]
 * [[Multi-language Support]]
+* [[Notifications]]

@@ -1,4 +1,4 @@
-eQSL reports can be sent/received to/from eQSL service via `QSL` → `eQSL`.
+eQSL reports can be sent/received to/from eQSL service via `Service` → `eQSL`.
 
 <img src="https://foldynl.github.io/QLog/screens/eqsl.png" width="40%" height="40%">
 

@@ -1,6 +1,6 @@
 <img src="https://foldynl.github.io/QLog/screens/setup.png" width="40%" height="40%">
 
-If the program is started for the first time, the user is automatically redirected to the Settings dialog where at least one Station Location profile must be filled. This is done in the next steps:
+If the program is started for the first time, an user is automatically redirected to the `Settings` dialog where at least one Station profile must be filled. This is done in the next steps:
 * fill in the **Profile Name**
 * fill in the **Callsign**
 * fill in **Gridsquare**
@@ -12,32 +12,47 @@ Defining the first station profile meets the prerequisites of the first setting,
 Other settings are not required to run the Qlog but it is recommended to go through the whole setting in the first step. The configuration include following Tabs and possible settings
 
 ## Station Tab
-The Tab contains all things related to setting of own station. It is possible to define a list of transceivers and antennas. From these lists, it is possible to select the appropriate equipment that is used for particular QSO.
+The Tab contains all things related to setting of own station.
 
-## Hamlib Tab
-<img src="https://foldynl.github.io/QLog/screens/hamlib.png" width="40%" height="40%">
+## Equipment Tab
+<img src="https://foldynl.github.io/QLog/screens/equipment.png" width="40%" height="40%">
 
-Rig and Rotator connection parameters can be defined in this Tab. 
-The desired model can be selected using the Model selection box. It can be defined two types of devices
+Antennas Rigs and Rotators profiles can be defined the same way as the Station profile.
 
-1) **Serial/USB attached device**.
-2) **Network attached device**.
+### Antennas
 
-The both variants are supported by Qlog. 
+The Antennas Profile contains two basic parameters
+
+1. **Profile Name**
+
+2. **User's antenna description** - free text
+
+### Rigs
+
+The Rigs Profile contains many parameters depend on a rig type (Serial/USB attached or Network attached)
 
 **Serial/USB attached devices** are defined by:
-* **Communication port** – Port definition depends on platform. For Windows, there is expected string in format COMx, where x is the number of the COM port (ex. COM1, COM2 etc.). For Linux, the full path to device must be defined (ex. /dev/ttyUSB0)
+
+* **TX Range** – TX Range of the rig. This range is used in [[Rig]] widget.
+* **Port** – Port definition depends on platform. For Windows, there is expected string in format COMx, where x is the number of the COM port (ex. COM1, COM2 etc.). For Linux, the full path to device must be defined (ex. /dev/ttyUSB0)
 * **Baudrate** – supported values are 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200
 * **Data Bits** – supported values are 5, 6, 7, 8
 * **Stop Bits** – supported values are 1, 1.5, 2
 * **Flow Control** – supported values are None, Hardware, Software
 * **Parity** – supported values are No, Even, Odd, Space and Mark
+* **Poll Interval** – a poll interval used by QLog to query a hamlib back-end.
+* Additional, it can be defined which information are retrieved from the rig or RX/TX offset for particular profile (used mainly for transverters)
 
 **Network attached devices** are defined by:
+
 * **Host name** – a host name of the devices.
 * **Port** – number of port. Currently, Hamlib does not support to change a port number therefore it is not possible to change the default 4532.
 
 Qlog automatically change the setting layout based on the device type which is defined inside the HamLib. 
+
+### Rotators
+
+The Rotators Profile contains many parameters depend on a rotator type (Serial/USB attached or Network attached). The same way is in cases of Rig, the Rotator profile is defined.
 
 ## Callbook
 <img src="https://foldynl.github.io/QLog/screens/callbook.png" width="40%" height="40%">
@@ -49,7 +64,7 @@ Both callbooks can be active at the same time. If both servers are active at the
 Passwords for particular callbook are stored in a secure store. The secure store depends on an operation system. No plain text password is stored in configuration file.
 
 **Notes** - [QRZ.com](https://shop.qrz.com/) needs a paid subscriptions to send callbook queries. [HamQTH.com](https://www.hamqth.com/) needs just a registration.
- 
+
 ## Sync
 <img src="https://foldynl.github.io/QLog/screens/sync.png" width="40%" height="40%">
 
@@ -71,3 +86,11 @@ Tab show all supported modes. The same way as in case of Band, the Modes can be 
 <img src="https://foldynl.github.io/QLog/screens/dxcc.png" width="40%" height="40%">
 
 Used in case of [LoTW](https://lotw.arrl.org/lotwuser/default). Starting date of your operator’s career. Unchecking the box means that there is not date limit.
+
+## Network
+
+<img src="https://foldynl.github.io/QLog/screens/network.png" width="40%" height="40%">
+
+Tab allows to defined a listen Port for WSJTX incoming messages or whether QLog should forward a raw UDP messages received from WSJTX to another IP.
+
+An user can also define a list of IP addresses to which the QLog's Notification will be sent. More about the QLog's Notification in section [[Notifications]].

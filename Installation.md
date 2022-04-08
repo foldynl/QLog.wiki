@@ -2,7 +2,7 @@
 * The recommended graphical resolution: 1920x1080
 * CPU and memory: minimum requirements the same as for your OS
 * Graphic Card with OpenGL support
-* Serial connection if radio control is used
+* Serial/USB or network connection if radio control is used
 
 ### Supported OS
 * Windows 10 (64bit) - tested
