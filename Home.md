@@ -54,6 +54,7 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
 * [[Autobackup]]
 * [[Shortcuts]]
 * [[Opened Ports]]
+* [[External Sources]]
 * [[Debug Log Level]]
 * [[Multi-language Support]]
 * [[Notifications]]
