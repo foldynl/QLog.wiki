@@ -34,6 +34,9 @@ The Rigs Profile contains many parameters depend on a rig type (Serial/USB attac
 **Serial/USB attached devices** are defined by:
 
 * **TX Range** – TX Range of the rig. This range is used in [[Rig]] widget.
+* **RX Offset** – Manually entered RX offset for the rig or transverter.
+* **TX Offset** – Manually entered TX offset for the rig or transverter.
+* **Default PWR** – Manually entered a rig PWR value. Used in cased when a rig is disconnected or does not support "GET PWR" function
 * **Port** – Port definition depends on platform. For Windows, there is expected string in format COMx, where x is the number of the COM port (ex. COM1, COM2 etc.). For Linux, the full path to device must be defined (ex. /dev/ttyUSB0)
 * **Baudrate** – supported values are 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200
 * **Data Bits** – supported values are 5, 6, 7, 8
