@@ -35,9 +35,9 @@ QSO Notification
 | ---------------- | :----: | ------------------------------------------------------------ |
 | `logid`          | String | UUID of the log database. The Unique number for the log file |
 | `operation`      | String | QSO operation description. <br>The following operations are emitted: <br>`insert` - when a new QSO is inserted to the log <br>`update` - when QSO is updated by the operator <br>`delete` - when QSO is deleted by the operator |
-| rowid            | Number | a unique ID of the record in the log file                    |
-| type             | String | the type of the "value" field.  Currently, only `adif` type is supported. |
-| value            | String | a contact record in the format defined by "type" format. <br>if operator = `insert` then  the field contains a new record <br>if operation = `update` then the field contains an updated record. <br>if operation = `delete` then the field contains an old(deleted) record.<br><br> If a contact record is updated and multiple contact fields are updated then QLog generates 1 Notification message to 1 updated contact field. It means that if an operator updates 2 contact's             fields (or 1 field on which another field depends) then 2 Notifications messages are generated |
+| `rowid`            | Number | a unique ID of the record in the log file                    |
+| `type`             | String | the type of the "value" field.  Currently, only `adif` type is supported. |
+| `value`            | String | a contact record in the format defined by "type" format. <br>if operator = `insert` then  the field contains a new record <br>if operation = `update` then the field contains an updated record. <br>if operation = `delete` then the field contains an old(deleted) record.<br><br> If a contact record is updated and multiple contact fields are updated then QLog generates 1 Notification message to 1 updated contact field. It means that if an operator updates 2 contact's             fields (or 1 field on which another field depends) then 2 Notifications messages are generated |
 
 **An example:**
 
