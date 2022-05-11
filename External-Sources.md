@@ -1,4 +1,4 @@
-QLog uses following external sources
+QLog uses following external online sources
 
 
 | Service            |                       URL                        | Description           |

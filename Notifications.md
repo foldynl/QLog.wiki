@@ -72,7 +72,7 @@ DX Spot Notification
 | `dx`             | JSON Object | JSON object contains details about the reported DX. Details below. |
 | `freq`           |   Number    | The post frequency                                           |
 | `mode`           |   String    | The spot modes <br>Values:<br>`PHONE`<br>`DIGI`<br>`CW`<br>`FT8` |
-| `rcvtime`        |   String    | time when spot was received in format `YYYYMMDD HH:MI:SS`    |
+| `rcvtime`        |   String    | time when spot was received in format `YYYYMMDD HH:MI:SS` (in UTC) |
 | `spotter`        | JSON Object | JSON object contains details about the spotter. Details below |
 | `status`         |   String    | DX Spot status based on the record in the log.<br>Following statuses can be emitted:<br>`newentity` - totaly new DXCC in the log<br>`newbandmode` - DXCC worked but a totally new band and totally new mode.<br>`newband` - DXCC worked with particular mode but a new band<br>`newmode` - DXCC worked on the band but a new mode in the log<br>`newslot` - DXCC worked on the band but a new mode not the band<br>`worked`  - already worked<br>`unknown` - an internal query error |
 
@@ -143,9 +143,9 @@ Spot Alert Notification
 | `dx`             | JSON Object | JSON object contains details about the reported DX. Details below. |
 | `freq`           |   Number    | The post frequency                                           |
 | `mode`           |   String    | The spot modes <br>Values:<br>`PHONE`<br>`DIGI`<br>`CW`<br>`FT8` |
-| `rcvtime`        |   String    | time when spot was received in format `YYYYMMDD HH:MI:SS`    |
+| `rcvtime`        |   String    | time when spot was received in format `YYYYMMDD HH:MI:SS` (in UTC) |
 | `rules`          | JSON Array  | JSON Array contains the names of all the rules for which the match was evaluated. |
-| `spotter`        | JSON Object | JSON object contains details about the spotter. Details below |
+| `spotter`        | JSON Object | JSON object contains details about the spotter. Details below.<br>In case of of spots from `WSJTX` source, the field contains information about your own station. |
 | `status`         |   String    | DX Spot status based on the record in the log.<br>Following statuses can be emitted:<br>`newentity` - totaly new DXCC in the log<br>`newbandmode` - DXCC worked but a totally new band and totally new mode.<br>`newband` - DXCC worked with particular mode but a new band<br>`newmode` - DXCC worked on the band but a new mode in the log<br>`newslot` - DXCC worked on the band but a new mode not the band<br>`worked`  - already worked<br>`unknown` - an internal query error |
 
 **DX/Spotter Fields Structure:**
@@ -222,7 +222,7 @@ Description: WSJTX CQ Spot Notification message is sent when QLog receives the C
 | `dx`             | JSON Object | JSON object contains details about the reported DX. Details below. |
 | `freq`           |   Number    | The post frequency                                           |
 | `mode`           |   String    | Mode string from WSJTX                                       |
-| `rcvtime`        |   String    | time when spot was received in format `YYYYMMDD HH:MI:SS`    |
+| `rcvtime`        |   String    | time when spot was received in format `YYYYMMDD HH:MI:SS` (in UTC) |
 | `status`         |   String    | DX Spot status based on the record in the log.<br>Following statuses can be emitted:<br>`newentity` - totaly new DXCC in the log<br>`newbandmode` - DXCC worked but a totally new band and totally new mode.<br>`newband` - DXCC worked with particular mode but a new band<br>`newmode` - DXCC worked on the band but a new mode in the log<br>`newslot` - DXCC worked on the band but a new mode not the band<br>`worked`  - already worked<br>`unknown` - an internal query error |
 
 **"dx" Fields Structure:**
