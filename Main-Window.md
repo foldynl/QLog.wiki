@@ -25,14 +25,14 @@ The additional fields are exported to the files but they are not sent to the ext
 
 The QSO summary information can be displayed as a tooltip of the Callsign column.
 
-**Context menu:**
-
-- **Edit Value** – already mentioned
-- **Export Selected** – export only selected QSO(s)
-- **Filter Calsign** – show all QSOs for selection Callsign in the log
-- **Lookup on QRZ** - show QRZ’s homepage for selected Callsign
-- **Column Visibility** – detailed setting which columns should be visible
-- **Delete** – delete selected QSO(s).
+| Context Menu Field | Description                                                  |
+| ------------------ | ------------------------------------------------------------ |
+| Edit Value         | Editing of the currently selected logbook field.<br>If more than one row is selected, these row are changed so that the value of the edited item is used for all selected records |
+| Export Selected    | Export currently selected logbook record                     |
+| Filter Callsign    | uses currently selected callsign as a callsign filter        |
+| Lookup on QRZ      | search callsign on QRZ                                       |
+| Column Visibility  | Logbook column visibility setting                            |
+| Delete             | deletes currently selected logbook record                    |
 
 ### QSL Cards Management
 
