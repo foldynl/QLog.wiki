@@ -2,9 +2,9 @@ Currently, QLog supports listed shortcuts
 
 | Shortcut      | Function            |
 | ------------- |:-------------------:|
-| CTRL + E  | Edit QSO Field      |
 | CTRL + F | Find Callsign in the local log |
 | CTRL + N, Esc, Alt + N, Alt + W | Clear Current QSO Fields      |
+| CTRL + E, F2  | Edit QSO Field      |
 | CTRL + M  | Add mark to Bandmap      |
 | CTRL + S      | Save Current QSO      |
 | CTRL + Q      | Quit    |
