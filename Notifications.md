@@ -46,7 +46,6 @@ QSO Notification
 {
    "appid":"QLog",
    "data":{
-      "logid":"{2046e323-b340-4634-8d52-4e70a4231978}",
       "operation":"insert",
       "rowid":355,
       "type":"adif",
