@@ -8,6 +8,7 @@ Currently, QLog supports listed shortcuts
 | CTRL + M  | Add mark to Bandmap      |
 | CTRL + S      | Save Current QSO      |
 | CTRL + Q      | Quit    |
+| ALT + \ | PTT (must be enabled `Get From Rig`: `PTT State`) |
 | Tab           | Move between QSO Fields   |
 | F2 | Edit QSO Field |
 | F8 | (Re)start Contact Timer |

@@ -16,7 +16,10 @@ Qlog can add a mark to current Bandmap. Enter mark text into Callsign text field
 
 
 
-| Context Menu Field | Description                       |
-| ------------------ | --------------------------------- |
-| Show Band          | the displayed band can be changed |
+Currently tunned RX frequency is marked with a green triangle, the TX frequency is marked with a red triangle. 
+
+| Context Menu Field | Description                                 |
+| ------------------ | ------------------------------------------- |
+| Show Band          | the displayed band can be changed           |
+| Center RX          | the banmap  is centered on the RX frequency |
 
