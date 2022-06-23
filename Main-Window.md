@@ -9,7 +9,7 @@ The main windows is divided into the following sections:
 ## QSO Table
 QSO table is a core component of the main windows where all user’s QSO are shown. The default setting of the table shows only selected QSO information such as Time, Call, RST, Frequency etc. 
 
-The QSO information can be edited when use press CTRL+E (or F2) on the selected value. It is also possible to start Edit mod via windows Context Menu (Right-click)
+The QSO information can be edited when user presses CTRL+E (or F2) on the selected value. It is also possible to start Field Edit mode via window Context Menu (Right-click). It is also possible to double-click on the QSO record, that will launch the [QSO Detail]] dialog.
 
 QSO Table implements full set of [ADIF](https://www.adif.org/312/ADIF_312.htm) fields and one additional field ``Additional Fields``. The ``Additional Field`` contains all non-ADIF field or [ADIF Application-Defined](https://www.adif.org/312/ADIF_312.htm#Application_defined_Fields) fields in [JSON](https://www.json.org/json-en.html) form. It is up to the user to decide what to store here, but the field is limited by the fact that it must be in [JSON](https://www.json.org/json-en.html) format and the fields have to have format described as [ADIF's Application-Defined](https://www.adif.org/312/ADIF_312.htm#Application_defined_Fields) Fields .
 
