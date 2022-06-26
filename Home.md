@@ -59,3 +59,15 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
 * [[Debug Log Level]]
 * [[Multi-language Support]]
 * [[Notifications]]
+
+
+
+## Wiki Changelog
+
+This page summarizes all changes in QLog wiki.
+
+| Date      | Description                                                  |
+| --------- | ------------------------------------------------------------ |
+| 26/6/2022 | **QLog v0.11.0 Release**<br>- Added [[QSO Detail]]<br>- Updated [[External Sources]] - Updated Online services, added build-in sources, added external API  links |
+| 24/6/2022 | **Initial commit**                                           |
+

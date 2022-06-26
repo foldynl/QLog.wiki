@@ -1,8 +1,6 @@
-## QSO Detail /Edit
-
 QSO Detail / Edit dialog can be invoke by double-clicking on QSO record.
 
-<img src="https://foldynl.github.io/QLog/screens/qsodetail.png" width="70%" height="70%">
+<img src="https://foldynl.github.io/QLog/screens/qsodetailraw.png" width="70%" height="70%">
 
 The dialog have two modes:
 
@@ -15,6 +13,8 @@ The dialog have two modes:
 An operator can only browse QSO fields in the Display mode. All fields are read-only, no changes are possible except adding paper QSL cards via QSL Manager and show eQSL QSL Images.
 
 ### Edit Mode
+
+<img src="https://foldynl.github.io/QLog/screens/qsodetail.png" width="70%" height="70%">
 
 The dialog can be used for editing the QSO fields when `Edit` button is pressed. There are a few things to keep in mind when Edit mode is active
 
