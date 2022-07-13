@@ -9,7 +9,7 @@ The main windows is divided into the following sections:
 ## QSO Table
 QSO table is a core component of the main windows where all user’s QSO are shown. The default setting of the table shows only selected QSO information such as Time, Call, RST, Frequency etc. 
 
-The QSO information can be edited when user presses CTRL+E (or F2) on the selected value. It is also possible to start Field Edit mode via window Context Menu (Right-click). It is also possible to double-click on the QSO record, that will launch the [QSO Detail]] dialog.
+The QSO information can be edited when user presses CTRL+E on the selected value. It is also possible to start Field Edit mode via window Context Menu (Right-click). It is also possible to double-click on the QSO record, that will launch the [QSO Detail]] dialog.
 
 QSO Table implements full set of [ADIF](https://www.adif.org/312/ADIF_312.htm) fields and one additional field ``Additional Fields``. The ``Additional Field`` contains all non-ADIF field or [ADIF Application-Defined](https://www.adif.org/312/ADIF_312.htm#Application_defined_Fields) fields in [JSON](https://www.json.org/json-en.html) form. It is up to the user to decide what to store here, but the field is limited by the fact that it must be in [JSON](https://www.json.org/json-en.html) format and the fields have to have format described as [ADIF's Application-Defined](https://www.adif.org/312/ADIF_312.htm#Application_defined_Fields) Fields .
 
@@ -61,6 +61,8 @@ All filters, callsign match, pre-defined and user-defined filters can be used in
 
 An user can insert many QSO parameters (``Details`` Tab). Some of them are computed automatically (`Continent, ITU, CQZ etc`), some of them have an auto-completion feature (`IOTA, SOTA`), some of them have a free text format.
 
+QSO time can be manually started by pressing ![](https://foldynl.github.io/QLog/screens/play.svg) or stopped by pressing ![](https://foldynl.github.io/QLog/screens/stop.svg). Time is automatically started when `RSTs` is focused. The time can be restarted by pressing `F8` (or stopped by `F9`).
+
 The ``SAT`` Tab is active only in case when Propagation mode is set to “SATELLITE”. An user can define the name of SAT and used mode.
 
 ``DXCC`` Tab shows DXCC information related to the current callsign.
@@ -75,6 +77,14 @@ If a new QSO is saved then additional information are stored or computed:
 * Distance (when Locator is present)
 * value of SFI, k-index, a-index
 * etc.
+
+## QT Style and Dark Mode
+
+QLog supports changing the QT style via the `-style` input parameter. However, there are some limitations. 
+
+1) If the input parameter is not specified, the default style is `Fusion` style;
+2) `Dark mode` is only supported for `Fusion` style. If another style is selected, the `Dark Mode` is disabled;
+3) The QLog layout is optimized and tuned for the default style (`Fusion`).
 
 ## Additional Windows
 
