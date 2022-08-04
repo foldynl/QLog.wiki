@@ -5,10 +5,12 @@ Currently, QLog supports listed shortcuts
 | CTRL + F | Find Callsign in the local log |
 | CTRL + N, Esc, Alt + N, Alt + W | Clear Current QSO Fields      |
 | CTRL + E  | Edit QSO Field      |
-| CTRL + M  | Add mark to Bandmap      |
+| CTRL + M  | Add mark to `Bandmap`    |
 | CTRL + S      | Save Current QSO      |
 | CTRL + Q      | Quit    |
-| ALT + \ | PTT (must be enabled `Get From Rig`: `PTT State`) |
+| CTRL + Mouse Wheel | Only  `Bandmap`: Zooming |
+| ALT + \ | PTT (must be enabled `Rig Features`: `PTT State`) |
+| ALT + Return | Use callsign from the Callsign Whisperer |
 | Tab           | Move between QSO Fields   |
 | F8 | (Re)start Contact Timer |
 | F9            | Stop Contact Timer|

@@ -9,7 +9,7 @@ If the program is started for the first time, an user is automatically redirecte
 
 Defining the first station profile meets the prerequisites of the first setting, which can be saved with the Save dialog button. 
 
-Other settings are not required to run the Qlog but it is recommended to go through the whole setting in the first step. The configuration include following Tabs and possible settings
+Other settings are not required to run the QLog but it is recommended to go through the whole setting in the first step. The configuration include following Tabs and possible settings
 
 ## Station Tab
 The Tab contains all things related to setting of own station.
@@ -51,7 +51,18 @@ The Rigs Profile contains many parameters depend on a rig type (Serial/USB attac
 * **Host name** – a host name of the devices.
 * **Port** – number of port. Currently, Hamlib does not support to change a port number therefore it is not possible to change the default 4532.
 
-Qlog automatically change the setting layout based on the device type which is defined inside the HamLib. 
+The operator can defined which **Rig features** can be use by QLog if the rig is online. The currently support features are:
+
+- **Mode** - QLog gets currently used mode
+- **VFO** - QLog gets currently used VFO 
+- **Freq** - QLog gets currently a tuned frequency
+- **QSY Wiping** - Enable/Disable QSY Contact Wiping
+- **Power** - QLog gets current a power
+- **PTT State** - QLog gets current PTT State
+- **XIT** - QLog gets TX Offset (XIT)
+- **RIT** - QLog gets RX Offset (RIT)
+
+QLog automatically change the setting layout based on the device type which is defined inside the HamLib. 
 
 ### Rotators
 
@@ -60,9 +71,9 @@ The Rotators Profile contains many parameters depend on a rotator type (Serial/U
 ## Callbook
 <img src="https://foldynl.github.io/QLog/screens/callbook.png" width="40%" height="40%">
 
-Qlog can use [HamQTH](https://www.hamqth.com/) and [QRZ.com](https://www.qrz.com) servers to obtain information about the entered Callsign like Opearator Name, QTH, Locator, email, homepage URL, IOTA information etc.
+QLog can use [HamQTH](https://www.hamqth.com/) and [QRZ.com](https://www.qrz.com) servers to obtain information about the entered Callsign like Operator Name, QTH, Locator, email, homepage URL, IOTA information etc.
 
-Both callbooks can be active at the same time. If both servers are active at the same time, then it is possible to define the query order. If Qlog is unable to find callsign information on the primary server, then Qlog sends a query to the secondary server. 
+Both callbooks can be active at the same time. If both servers are active at the same time, then it is possible to define the query order. If QLog is unable to find callsign information on the primary server, then QLog sends a query to the secondary server. 
 
 Passwords for particular callbook are stored in a secure store. The secure store depends on an operation system. No plain text password is stored in configuration file.
 
@@ -88,7 +99,7 @@ Tab show all supported modes. The same way as in case of Band, the Modes can be 
 ## DXCC
 <img src="https://foldynl.github.io/QLog/screens/dxcc.png" width="40%" height="40%">
 
-Used in case of [LoTW](https://lotw.arrl.org/lotwuser/default). Starting date of your operator’s career. Unchecking the box means that there is not date limit.
+Used in case of [LoTW](https://lotw.arrl.org/lotwuser/default). Starting date of your operator’s career. Unchecked the box means that there is not date limit.
 
 ## Network
 

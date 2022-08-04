@@ -1,8 +1,8 @@
 # QLog - Hamradio Logbook
 
-QLog is an Amateur Radio logging application for Linux, Windows and Mac OS. It is based on the Qt 5 framework and uses SQLite as database backend.
+QLog is an Amateur Radio logging application for Linux, Windows and Mac OS. It is based on the Qt 5 framework and uses SQLite as database back-end.
 
-QLogs aims to be as simple as possible, but to provide everything the operator expects from the log. This log is not currently focused on contests.
+QLog aims to be as simple as possible, but to provide everything the operator expects from the log. This log is not currently focused on contests.
 
 ## Features
 
@@ -21,7 +21,7 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
 * Custom QSO Filters 
 * Basic Satellite support 
 * **NO** ads, **NO** user tracking, **NO** hidden telemetry - simply free and open-source
-* SQLite backend.
+* SQLite back-end.
 
 ## Supported Languages
 * English
@@ -64,10 +64,11 @@ QLogs aims to be as simple as possible, but to provide everything the operator e
 
 ## Wiki Changelog
 
-This page summarizes all changes in QLog wiki.
+This table summarizes all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| 6/8/2022  | **QLog v0.13.0 Release**<br>- Updated [[Installation]] - Added MacOS Notes for developer<br/>- Updated [[Installation]] - Removed notes about supported versions of Ubuntu<br/>- Updated [[Main Window]] - Newly QSO timer is flashing when QSO is started<br>- Updated [[Main Window]] - Added QSY Wiping chapter<br>- Updated [[Main Window]] - Added Callsign Whisperer chapter<br>- Updated [[Band Map]] - Added Callsign's ToolTips - comments from DX Cluster<br>- Updated [[Shortcuts]] - Added `ALT + Return`, `CTRL` + `Mouse Wheel`<br>- Fixed typos |
 | 12/7/2022 | **QLog v0.12.0 Release**<br>- Updated [[Main Window]] - New QSO time start/stop description; added Automatic QSO Time start when RSTs is focused; Added QT Style and Dark Mode chapter.<br>- Updated [[QSO Statistics]] - Listed all stats; added new `Show on Map` - `ODX` option.<br/>- Updated [[Shortcuts]] - Remove F2 shortcut. |
 | 26/6/2022 | **QLog v0.11.0 Release**<br>- Added [[QSO Detail]]<br>- Updated [[External Sources]] - Updated Online services, added build-in sources, added external API  links |
 | 24/6/2022 | **Initial commit**                                           |

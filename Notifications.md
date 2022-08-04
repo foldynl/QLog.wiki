@@ -18,7 +18,7 @@ A basic message structure is shown below
 | Field Identifier |    Type     | Description                                                  |
 | ---------------- | :---------: | ------------------------------------------------------------ |
 | `appid`          |   String    | an application ID of the sender. Always "QLog"               |
-| `msgtype`        |   String    | the Message Type.<br>Values:<br>`QSO` - the message is sent when QSO (Contact) is created/updated/deleted<br>`dxspot` - the message is sent when QLog receives a new DX Spot from DX Cluster<br>`wsjtxcqspot` - the message is sent when QLog receives a new WSJTX Spot with the CQ messages<br>`spotalert` - the message is sent when an incomming spot matches an user-defined Alert rule(s). |
+| `msgtype`        |   String    | the Message Type.<br>Values:<br>`QSO` - the message is sent when QSO (Contact) is created/updated/deleted<br>`dxspot` - the message is sent when QLog receives a new DX Spot from DX Cluster<br>`wsjtxcqspot` - the message is sent when QLog receives a new WSJTX Spot with the CQ messages<br>`spotalert` - the message is sent when an incoming spot matches an user-defined Alert rule(s). |
 | `time`           |   Number    | time when the message was sent from QLog. The field contains a number of milliseconds from 1.1.1970. |
 | `data`           | JSON Object | specific data depends on the Message Type.See chapter below for detailed description of                     the field structure. |
 | `logid`          |   String    | UUID of the log database. The Unique number for the log file |
@@ -73,7 +73,7 @@ DX Spot Notification
 | `mode`           |   String    | The spot modes <br>Values:<br>`PHONE`<br>`DIGI`<br>`CW`<br>`FT8` |
 | `rcvtime`        |   String    | time when spot was received in format `YYYYMMDD HH:MI:SS` (in UTC) |
 | `spotter`        | JSON Object | JSON object contains details about the spotter. Details below |
-| `status`         |   String    | DX Spot status based on the record in the log.<br>Following statuses can be emitted:<br>`newentity` - totaly new DXCC in the log<br>`newbandmode` - DXCC worked but a totally new band and totally new mode.<br>`newband` - DXCC worked with particular mode but a new band<br>`newmode` - DXCC worked on the band but a new mode in the log<br>`newslot` - DXCC worked on the band but a new mode not the band<br>`worked`  - already worked<br>`unknown` - an internal query error |
+| `status`         |   String    | DX Spot status based on the record in the log.<br>Following statuses can be emitted:<br>`newentity` - totally new DXCC in the log<br>`newbandmode` - DXCC worked but a totally new band and totally new mode.<br>`newband` - DXCC worked with particular mode but a new band<br>`newmode` - DXCC worked on the band but a new mode in the log<br>`newslot` - DXCC worked on the band but a new mode not the band<br>`worked`  - already worked<br>`unknown` - an internal query error |
 
 **DX/Spotter Fields Structure:**
 
@@ -131,7 +131,7 @@ Spot Alert Notification
 --------------------
 
 **Message Type** :"spotalert"
-**Description**: Spot Alert Notification message is sent when incomming spot (WSJTX or DXC) matches user-defined Alert rules.
+**Description**: Spot Alert Notification message is sent when incoming spot (WSJTX or DXC) matches user-defined Alert rules.
 
 **"Data" Field Structure:**
 
@@ -145,7 +145,7 @@ Spot Alert Notification
 | `rcvtime`        |   String    | time when spot was received in format `YYYYMMDD HH:MI:SS` (in UTC) |
 | `rules`          | JSON Array  | JSON Array contains the names of all the rules for which the match was evaluated. |
 | `spotter`        | JSON Object | JSON object contains details about the spotter. Details below.<br>In case of of spots from `WSJTX` source, the field contains information about your own station. |
-| `status`         |   String    | DX Spot status based on the record in the log.<br>Following statuses can be emitted:<br>`newentity` - totaly new DXCC in the log<br>`newbandmode` - DXCC worked but a totally new band and totally new mode.<br>`newband` - DXCC worked with particular mode but a new band<br>`newmode` - DXCC worked on the band but a new mode in the log<br>`newslot` - DXCC worked on the band but a new mode not the band<br>`worked`  - already worked<br>`unknown` - an internal query error |
+| `status`         |   String    | DX Spot status based on the record in the log.<br>Following statuses can be emitted:<br>`newentity` - totally new DXCC in the log<br>`newbandmode` - DXCC worked but a totally new band and totally new mode.<br>`newband` - DXCC worked with particular mode but a new band<br>`newmode` - DXCC worked on the band but a new mode in the log<br>`newslot` - DXCC worked on the band but a new mode not the band<br>`worked`  - already worked<br>`unknown` - an internal query error |
 
 **DX/Spotter Fields Structure:**
 
@@ -222,7 +222,7 @@ Description: WSJTX CQ Spot Notification message is sent when QLog receives the C
 | `freq`           |   Number    | The post frequency                                           |
 | `mode`           |   String    | Mode string from WSJTX                                       |
 | `rcvtime`        |   String    | time when spot was received in format `YYYYMMDD HH:MI:SS` (in UTC) |
-| `status`         |   String    | DX Spot status based on the record in the log.<br>Following statuses can be emitted:<br>`newentity` - totaly new DXCC in the log<br>`newbandmode` - DXCC worked but a totally new band and totally new mode.<br>`newband` - DXCC worked with particular mode but a new band<br>`newmode` - DXCC worked on the band but a new mode in the log<br>`newslot` - DXCC worked on the band but a new mode not the band<br>`worked`  - already worked<br>`unknown` - an internal query error |
+| `status`         |   String    | DX Spot status based on the record in the log.<br>Following statuses can be emitted:<br>`newentity` - totally new DXCC in the log<br>`newbandmode` - DXCC worked but a totally new band and totally new mode.<br>`newband` - DXCC worked with particular mode but a new band<br>`newmode` - DXCC worked on the band but a new mode in the log<br>`newslot` - DXCC worked on the band but a new mode not the band<br>`worked`  - already worked<br>`unknown` - an internal query error |
 
 **"dx" Fields Structure:**
 

@@ -45,7 +45,7 @@ In both cases the field must have the value 'Y'
 ## QSO Filters
 The QSO Table can be filtered via callsign, pre-defined or user-defined filters.
 
-Qlog has 3 pre-defined filters
+QLog has 3 pre-defined filters
 
 * **Band Filter** – only enabled bands are shown
 * **Mode Filter** – only enabled modes are shown
@@ -61,7 +61,7 @@ All filters, callsign match, pre-defined and user-defined filters can be used in
 
 An user can insert many QSO parameters (``Details`` Tab). Some of them are computed automatically (`Continent, ITU, CQZ etc`), some of them have an auto-completion feature (`IOTA, SOTA`), some of them have a free text format.
 
-QSO time can be manually started by pressing ![](https://foldynl.github.io/QLog/screens/play.svg) or stopped by pressing ![](https://foldynl.github.io/QLog/screens/stop.svg). Time is automatically started when `RSTs` is focused. The time can be restarted by pressing `F8` (or stopped by `F9`).
+QSO time can be manually started by pressing ![](https://foldynl.github.io/QLog/screens/play.svg) or stopped by pressing ![](https://foldynl.github.io/QLog/screens/stop.svg). Time is automatically started when `RSTs` is focused. The time can be restarted by pressing `F8` (or stopped by `F9`). Time-off is flashing green when QSO Time is running.
 
 The ``SAT`` Tab is active only in case when Propagation mode is set to “SATELLITE”. An user can define the name of SAT and used mode.
 
@@ -78,6 +78,26 @@ If a new QSO is saved then additional information are stored or computed:
 * value of SFI, k-index, a-index
 * etc.
 
+### QSY Wiping
+
+QSO fields are automatically cleared when the frequency changes. This QSY-Wiping can be enabled or disabled via`Setting`→ `Equipment`→`Rig`  Rig Feature: `QSY Wiping`. QSO fields are delete when all conditions below are met:
+
+1) `QSY Wiping` setting is enabled
+2) Rig is online (connected)
+3) At least one QSO field has been filled/modified
+4) QSO has not been started (QSO Time is not running)
+5) The difference between the QSO Frequency and the current frequency is greater than the Rig filter bandwidth for the given mode (CW, SSB etc). If it is possible, the Rig filter bandwidth is taken from the rig. If it is not possible, QLog contain pre-defined bandwidths. 
+
+This feature is not available for rigs that do not provide an information about the current frequency - Rig Feature `Freq` is not active or it is disabled by user.
+
+### Callsign Whisperer
+
+Callsign Whisperer is a little thing that can make the operator's work more pleasant.
+
+If the operator tunes and his/her rig is tuned to the frequency where a station is being announced (via DX Cluster), then the Callsign of spotted station is shown next to the Callsign label. If the operator wants to begin QSO with the spotted station, he/she does not need  to write anything in the Callsign field, just needs to move the focus to the RSTs field. Callsign will be filled automatically . The callsign will be filled without starting QSO - by pressing `ALT + Return` (the main `Enter` button - no numlock's `Enter` button)
+
+<img src="https://raw.githubusercontent.com/foldynl/foldynl.github.io/b765187dd9f6c0af1ab925c4b6c27ad4c2c6c904/QLog/screens/whisperer.gif" width="40%" height="40%">
+
 ## QT Style and Dark Mode
 
 QLog supports changing the QT style via the `-style` input parameter. However, there are some limitations. 
@@ -88,7 +108,7 @@ QLog supports changing the QT style via the `-style` input parameter. However, t
 
 ## Additional Windows
 
-Qlog contains additional Windows
+QLog contains additional Windows
 * [[Band Map]]
 * [[Clock]]
 * [[DX Cluster]]
@@ -97,6 +117,6 @@ Qlog contains additional Windows
 * [[Rotator]]
 * [[WSJTX]]
 
-All Windows can be docked inside the Main Application Window or floated as a top-level window on the desktop. The windows layouy is saved automatically.
+All Windows can be docked inside the Main Application Window or floated as a top-level window on the desktop. The windows layout is saved automatically.
 
-<img src="https://github.com/foldynl/foldynl.github.io/blob/67ff45df05322a93b86b034428ad7578c40117d0/QLog/screens/dock.gif" width="60%" height="60%">
+<img src="https://raw.githubusercontent.com/foldynl/foldynl.github.io/67ff45df05322a93b86b034428ad7578c40117d0/QLog/screens/dock.gif" width="60%" height="60%">
