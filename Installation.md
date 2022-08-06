@@ -7,7 +7,7 @@
 ### Supported OS
 * Windows 10 (64bit) - tested
 * Linux - tested
-* MacOS – tested
+* MacOS – tested (from v0.13)
 
 ### Supported Rigs
 * all supported by [Hamlib](https://hamlib.github.io/)
@@ -120,5 +120,5 @@ brew install --ignore-dependencies qtkeychain
 ```
 
 As soon as the steps above are finished, QLog source can be opened in QtCreator, configured, built and run.
- QLog app (qlog.app) from the build artifacts folder can be later copied (`installed`) to `~/Applications` and
- accessed via Spotlight search bar.
+QLog app (qlog.app) from the build artifacts folder can be later copied (`installed`) to `~/Applications` and
+accessed via Spotlight search bar.

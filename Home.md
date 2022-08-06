@@ -69,7 +69,8 @@ This table summarizes all changes in QLog wiki.
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
 | 6/8/2022  | **QLog v0.13.0 Release**<br>- Updated [[Installation]] - Added MacOS Notes for developer<br/>- Updated [[Installation]] - Removed notes about supported versions of Ubuntu<br/>- Updated [[Main Window]] - Newly QSO timer is flashing when QSO is started<br>- Updated [[Main Window]] - Added QSY Wiping chapter<br>- Updated [[Main Window]] - Added Callsign Whisperer chapter<br>- Updated [[Band Map]] - Added Callsign's ToolTips - comments from DX Cluster<br>- Updated [[Shortcuts]] - Added `ALT + Return`, `CTRL` + `Mouse Wheel`<br>- Fixed typos |
-| 12/7/2022 | **QLog v0.12.0 Release**<br>- Updated [[Main Window]] - New QSO time start/stop description; added Automatic QSO Time start when RSTs is focused; Added QT Style and Dark Mode chapter.<br>- Updated [[QSO Statistics]] - Listed all stats; added new `Show on Map` - `ODX` option.<br/>- Updated [[Shortcuts]] - Remove F2 shortcut. |
+| 18/7/2022 | [[Installation]] - Added MacOS compilation section           |
+| 15/7/2022 | **QLog v0.12.0 Release**<br>- Updated [[Main Window]] - New QSO time start/stop description; added Automatic QSO Time start when RSTs is focused; Added QT Style and Dark Mode chapter.<br>- Updated [[QSO Statistics]] - Listed all stats; added new `Show on Map` - `ODX` option.<br/>- Updated [[Shortcuts]] - Remove F2 shortcut. |
 | 26/6/2022 | **QLog v0.11.0 Release**<br>- Added [[QSO Detail]]<br>- Updated [[External Sources]] - Updated Online services, added build-in sources, added external API  links |
 | 24/6/2022 | **Initial commit**                                           |
 
