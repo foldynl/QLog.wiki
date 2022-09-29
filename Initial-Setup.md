@@ -27,6 +27,57 @@ The Antennas Profile contains two basic parameters
 
 2. **User's antenna description** - free text
 
+### CW Keys
+
+The CW Keys Profile contains parameters to define a connected Key and its type
+
+* **Model**
+
+1) Dummy - only for testing - CW text is sent to console
+2) Morse over CAT - Hamlib supports to send CW text over CAT. Only selected rig supports this feature. CW parameters are defined via your RIG. Please, refer your rig (and hamlib), how the rig has to be set to accept the morse over CAT (example: IC7300 has to be switched to CW mode).
+3) WinKey v2 - all keys that support WinKey2 protocol (Original WInkey, K3NG emulator etc.)
+
+* **Key Mode** - currently supported key modes are: Single Paddle, Iambic A/B, Ultimate. The Key Mode is reflected only in case of Winkey model. 
+* **Default Speed** - the speed that is set when key is connected.
+* **Port** - Port definition depends on platform. For Windows, there is expected string in format COMx, where x is the number of the COM port (ex. COM1, COM2 etc.). For Linux, the full path to device must be defined (ex. /dev/ttyUSB0)
+* **Baudrate** – supported values are 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200. Winkey default baudrate is set to 1200 but it can be redefined.
+
+### CW Shortcut Profiles
+
+It can be defined profiles that define CW macros for function keys F1 - F7.
+
+It can be defined:
+
+* **Key Short Description**
+* **Key Macro**
+
+Key Macro can contain a plain text that is send when function key is pressed but it can also contain build-in tags that which represent current QSO data.
+
+| Tag           | Description                                                  |
+| ------------- | ------------------------------------------------------------ |
+| `<DXCALL>`    | DX Callsign from `Main` window                               |
+| `<NAME>`      | DX Operator Name from `Main` window                          |
+| `<RST>`       | Report from `Main` window (RSTs)                             |
+| `<RSTN>`      | Report from `Main` window (RSTs), 9 is mapped to N (ex. 5NN) |
+| `<GREETING>`  | Greeting based on DX local hour (`GM`/`GA`/`GE`)             |
+| `<MYCALL>`    | My callsign from the current station profile                 |
+| `<MYNAME`     | My name from the current station profile                     |
+| `<MYQTH>`     | My QTH from the current station profile                      |
+| `<MYLOCATOR>` | My Locator from the current station profile                  |
+| `<MYSIG>`     | My SIG from the current station profile                      |
+| `<MYSIGINFO>` | My SIG Info from the current station profile                 |
+| `<MYIOTA>`    | My IOTA from the current station profile                     |
+| `<MYSOTA>`    | My SOTA from the current station profile                     |
+| `<MYWWFT>`    | My WWFT from the current station profile                     |
+| `<MYWVUCC>`   | My VUCC  from the current station profile                    |
+| `<MYPWR>`     | My current Power in Watts - from `Main` window               |
+
+Key macro example:
+
+`CQ CQ CQ DE <MYCALL> <MYCALL> <MYCALL> K`
+
+**Notes**: Prosigns are not supported now.
+
 ### Rigs
 
 The Rigs Profile contains many parameters depend on a rig type (Serial/USB attached or Network attached)
@@ -37,6 +88,7 @@ The Rigs Profile contains many parameters depend on a rig type (Serial/USB attac
 * **RX Offset** – Manually entered RX offset for the rig or transverter.
 * **TX Offset** – Manually entered TX offset for the rig or transverter.
 * **Default PWR** – Manually entered a rig PWR value. Used in cased when a rig is disconnected or does not support "GET PWR" function
+* **Assigned CW Key** - the key profile that will be automatically connected when the rig will be connected. Keep in mind that there will be present only CW Key profiles that can be handled by selected rig model. Example: in case when rig does not support Morse over CAT then the profiles with such key model will be omitted. 
 * **Port** – Port definition depends on platform. For Windows, there is expected string in format COMx, where x is the number of the COM port (ex. COM1, COM2 etc.). For Linux, the full path to device must be defined (ex. /dev/ttyUSB0)
 * **Baudrate** – supported values are 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200
 * **Data Bits** – supported values are 5, 6, 7, 8
@@ -59,10 +111,11 @@ The operator can defined which **Rig features** can be use by QLog if the rig is
 - **QSY Wiping** - Enable/Disable QSY Contact Wiping
 - **Power** - QLog gets current a power
 - **PTT State** - QLog gets current PTT State
-- **XIT** - QLog gets TX Offset (XIT)
-- **RIT** - QLog gets RX Offset (RIT)
+- **TX Offset (XIT)** - QLog gets TX Offset (XIT)
+- **RX Offset (RIT)** - QLog gets RX Offset (RIT)
+- **CW Key Speed** - QLog gets an Internal Rig CW Key speed from the rig - it is used when Morse Over CAT is used as a keyer.
 
-QLog automatically change the setting layout based on the device type which is defined inside the HamLib. 
+QLog automatically change the setting capabilities based on the device type which is defined inside the HamLib. 
 
 ### Rotators
 

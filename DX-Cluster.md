@@ -2,6 +2,24 @@ The `DX Cluster` window displays spots reported by the DXC server. The user can 
 
 <img src="https://foldynl.github.io/QLog/screens/dxc.png" width="25%" height="25%">
 
+DX Cluster views that are supported:
+
+* **Spot** - shows DX Spots
+* **WCY**  - shows received WCY Messages
+* **WWV** - shows received WWV messages
+* **To ALL** - shows received messages that were sent to DX Cluster via ALL group.
+
+Supported pre-defined commands that can be sent to DX Cluster servers:
+
+* **Spot Last QSO** - sends last saved spot to DX Cluster (remark can be added)
+* **Show HF Stats** - shows HF statistics collected by server
+* **Show VHF Stats** - shows VHF statistics collected by server
+* **Show WCY** - shows WCY messages collected by server
+* **Show WWV ** - shows WWV messages collected by server
+
+All mentioned commands are available only in case when connected DX Cluster is DXSpider.
+
 | Context Menu Field | Description                                             |
 | ------------------ | ------------------------------------------------------- |
 | Filter             | Sport Filtering - Modes, Bands, Continent, Spotter etc. |
+

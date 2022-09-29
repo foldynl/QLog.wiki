@@ -15,6 +15,7 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * **Online** and **Offline** map 
 * Bandmap 
 * WSJT-X integration 
+* CW Console
 * Station Location Profile support 
 * Various station statistics 
 * Basic Awards support 
@@ -36,6 +37,7 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * Additional Windows
     * [[Band Map]]
     * [[Clock]]
+    * [[CW Console]]
     * [[DX Cluster]]
     * [[Online/Offline Maps]]
     * [[Rig]]
@@ -68,6 +70,7 @@ This table summarizes all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| x/9/2022  | **QLog v0.14.0 Release**<br/>- Added [[CW Console]]<br/>- Updated [[DX Cluster]] - Send commands, Switch views<br/>- Updated [[Initial Setup]] - Added CW Key Profiles, Added CW Shortcuts Profiles, Added "Assigned" Key to Rig Profile, Added CW Key Speed to Rig Profile. <br/>- Updated [[Notifications]] - Added message types `wcyspot`, `wwvspot` and `toallspot`<br/>- Updated [[Shortcuts]] - Added `ALT + LEFT/RIGH ARROW`, `ALT + UP/DOWN ARROW`, `ALT + C`<br>-Updated [[Installation]] - Added QT SerialPort module |
 | 6/8/2022  | **QLog v0.13.0 Release**<br>- Updated [[Installation]] - Added MacOS Notes for developer<br/>- Updated [[Installation]] - Removed notes about supported versions of Ubuntu<br/>- Updated [[Main Window]] - Newly QSO timer is flashing when QSO is started<br>- Updated [[Main Window]] - Added QSY Wiping chapter<br>- Updated [[Main Window]] - Added Callsign Whisperer chapter<br>- Updated [[Band Map]] - Added Callsign's ToolTips - comments from DX Cluster<br>- Updated [[Shortcuts]] - Added `ALT + Return`, `CTRL` + `Mouse Wheel`<br>- Fixed typos |
 | 18/7/2022 | [[Installation]] - Added MacOS compilation section           |
 | 15/7/2022 | **QLog v0.12.0 Release**<br>- Updated [[Main Window]] - New QSO time start/stop description; added Automatic QSO Time start when RSTs is focused; Added QT Style and Dark Mode chapter.<br>- Updated [[QSO Statistics]] - Listed all stats; added new `Show on Map` - `ODX` option.<br/>- Updated [[Shortcuts]] - Remove F2 shortcut. |

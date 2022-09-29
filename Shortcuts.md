@@ -11,6 +11,9 @@ Currently, QLog supports listed shortcuts
 | CTRL + Mouse Wheel | Only  `Bandmap`: Zooming |
 | ALT + \ | PTT (must be enabled `Rig Features`: `PTT State`) |
 | ALT + Return | Use callsign from the Callsign Whisperer |
+| ALT + LEFT/RIGHT ARROW | Change CW Pre-defined shortcuts profile |
+| ALT + UP/DOWN ARROW | Change CW Speed (+/- 2 WPM) |
+| ALT + C | Move focus to CW Send Field |
 | Tab           | Move between QSO Fields   |
 | F8 | (Re)start Contact Timer |
 | F9            | Stop Contact Timer|
