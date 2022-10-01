@@ -7,7 +7,7 @@ The main window contains two sub-windows:
 1) The window where **the sent CW text** is show
 2) The window where **the echoed CW text** is show. This window is active only in case when a connected key support "Echo" chars (currently only WinKey)
 
-The operator can define CW Key profiles that can be switched via a combo box in the upper left corner. The combo box in the right bottom corner is used to select currently used shortcuts profile. Both profiles can be defined via `Settings` → `Equipment` →`CW Keys`.
+The operator can define CW Key profiles that can be switched via a combo box in the upper left corner. Next to this combo box is a combo box used to select currently used shortcuts profile. Both profiles can be defined via `Settings` → `Equipment` →`CW Keys`.
 
 In addition to shortcuts F1 to F7, shortcuts are also defined for quickly switching the shortcuts profiles and adjusting the CW speed. Detailed description in the section [[Shortcuts]].
 
