@@ -11,7 +11,7 @@ The operator can define CW Key profiles that can be switched via a combo box in 
 
 In addition to shortcuts F1 to F7, shortcuts are also defined for quickly switching the shortcuts profiles and adjusting the CW speed. Detailed description in the section [[Shortcuts]].
 
-Button `Halt` immediately stops CW sending (if it is supported by the connected key firmware). 
+Button `Halt` immediately stops CW sending (if it is supported by the connected key firmware or in case of Morse over CAT, HAMLib is 4.x and newer). 
 
 Button `Clear` clears both (send/echoed) consoles.
 
