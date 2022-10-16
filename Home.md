@@ -1,6 +1,6 @@
 # QLog - Hamradio Logbook
 
-QLog is an Amateur Radio logging application for Linux, Windows and Mac OS. It is based on the Qt 5 framework and uses SQLite as database back-end.
+QLog is an Amateur Radio logging application for Linux, Windows and Mac OS. It is based on the Qt framework and uses SQLite as database back-end.
 
 QLog aims to be as simple as possible, but to provide everything the operator expects from the log. This log is not currently focused on contests.
 
@@ -70,7 +70,8 @@ This table summarizes all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
-| 2/10/2022  | **QLog v0.14.1 Release**<br/>- Updated [[CW Console]] - Halt button added Hamlib 4.x notes|
+| 16/10/2022 | **QLog v0.15.0 Release**<br/>- Updated [[Home]] - Changed Qt5 to the generic Qt<br/>- Updated [[Installation]] - Changed Qt5 to the generic Qt |
+| 2/10/2022 | **QLog v0.14.1 Release**<br/>- Updated [[CW Console]] - Halt button added Hamlib 4.x notes|
 | 29/9/2022  | **QLog v0.14.0 Release**<br/>- Added [[CW Console]]<br/>- Updated [[DX Cluster]] - Send commands, Switch views<br/>- Updated [[Initial Setup]] - Added CW Key Profiles, Added CW Shortcuts Profiles, Added "Assigned" Key to Rig Profile, Added CW Key Speed to Rig Profile. <br/>- Updated [[Notifications]] - Added message types `wcyspot`, `wwvspot` and `toallspot`<br/>- Updated [[Shortcuts]] - Added `ALT + LEFT/RIGH ARROW`, `ALT + UP/DOWN ARROW`, `ALT + C`<br>-Updated [[Installation]] - Added QT SerialPort module |
 | 6/8/2022  | **QLog v0.13.0 Release**<br>- Updated [[Installation]] - Added MacOS Notes for developer<br/>- Updated [[Installation]] - Removed notes about supported versions of Ubuntu<br/>- Updated [[Main Window]] - Newly QSO timer is flashing when QSO is started<br>- Updated [[Main Window]] - Added QSY Wiping chapter<br>- Updated [[Main Window]] - Added Callsign Whisperer chapter<br>- Updated [[Band Map]] - Added Callsign's ToolTips - comments from DX Cluster<br>- Updated [[Shortcuts]] - Added `ALT + Return`, `CTRL` + `Mouse Wheel`<br>- Fixed typos |
 | 18/7/2022 | [[Installation]] - Added MacOS compilation section           |
