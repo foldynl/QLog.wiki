@@ -25,6 +25,8 @@ The additional fields are exported to the files but they are not sent to the ext
 
 The QSO summary information can be displayed as a tooltip of the Callsign column.
 
+Each column can be moved by the operator to the order based on preferences. This column layout is saved for future use. Operator only needs to drag the column and move it to the desired position.
+
 | Context Menu Field | Description                                                  |
 | ------------------ | ------------------------------------------------------------ |
 | Edit Value         | Editing of the currently selected logbook field.<br>If more than one row is selected, these row are changed so that the value of the edited item is used for all selected records |
@@ -59,7 +61,7 @@ All filters, callsign match, pre-defined and user-defined filters can be used in
 
 ## New QSO
 
-An user can insert many QSO parameters (``Details`` Tab). Some of them are computed automatically (`Continent, ITU, CQZ etc`), some of them have an auto-completion feature (`IOTA, SOTA`), some of them have a free text format.
+An user can insert many QSO parameters (``Details`` Tab). Some of them are computed automatically (`Continent, ITU, CQZ etc`), some of them have an auto-completion feature (`IOTA, SOTA, WWFF`), some of them have a free text format.
 
 QSO time can be manually started by pressing ![](https://foldynl.github.io/QLog/screens/play.svg) or stopped by pressing ![](https://foldynl.github.io/QLog/screens/stop.svg). Time is automatically started when `RSTs` is focused. The time can be restarted by pressing `F8` (or stopped by `F9`). Time-off is flashing green when QSO Time is running.
 
@@ -97,6 +99,14 @@ Callsign Whisperer is a little thing that can make the operator's work more plea
 If the operator tunes and his/her rig is tuned to the frequency where a station is being announced (via DX Cluster), then the Callsign of spotted station is shown next to the Callsign label. If the operator wants to begin QSO with the spotted station, he/she does not need  to write anything in the Callsign field, just needs to move the focus to the RSTs field. Callsign will be filled automatically . The callsign will be filled without starting QSO - by pressing `ALT + Return` (the main `Enter` button - no numlock's `Enter` button)
 
 <img src="https://raw.githubusercontent.com/foldynl/foldynl.github.io/b765187dd9f6c0af1ab925c4b6c27ad4c2c6c904/QLog/screens/whisperer.gif" width="40%" height="40%">
+
+### Manual Entry Mode
+
+The New Contact Entry dialog can be switched to the Manual Entry mode (`Logbook`→ `Manual Entry`). The new contact can be added as usually however time, frequecy, profiles value are not taken from their common sources. An operator can freely enter these fields without affecting the rest of QLog, and on the other hand QLog does not affect these fields. 
+
+The entered QSO is isolated from fields sources. This mod is useful, for example, in the case when an operator wants to insert QSOs from the past, written down on paper.
+
+All fields whose normal functionality is affected by this mode are highlighted in orange.
 
 ## QT Style and Dark Mode
 

@@ -19,7 +19,10 @@ Supported pre-defined commands that can be sent to DX Cluster servers:
 
 All mentioned commands are available only in case when connected DX Cluster is DXSpider.
 
+Each column can be moved by the operator to the order based on preferences. This column layout is saved for future use. Operator only needs to drag the column and move it to the desired position.
+
 | Context Menu Field | Description                                             |
 | ------------------ | ------------------------------------------------------- |
 | Filter             | Sport Filtering - Modes, Bands, Continent, Spotter etc. |
+| Column Visibility  | Logbook column visibility setting                       |
 

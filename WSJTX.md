@@ -2,8 +2,15 @@
 
 <img src="https://foldynl.github.io/QLog/screens/wsjtx.png" width="50%" height="50%">
 
-The windows shows only stations which are calling CQ  and then show their activities.
+The windows shows only stations which are calling CQ and then show their activities.
 
-Stations in gray are the stations which were received in previous period.
+Stations in grey are the stations which were received in previous period.
 
 The operator can double-click the station and QLog will tune the station with WSJTX interface (must be enabled WSJTX `File` → `Settings` → `Reporting` → `Accept UDP Requests`)
+
+Each column can be moved by the operator to the order based on preferences. This column layout is saved for future use. Operator only needs to drag the column and move it to the desired position.
+
+| Context Menu Field | Description                       |
+| ------------------ | --------------------------------- |
+| Column Visibility  | Logbook column visibility setting |
+

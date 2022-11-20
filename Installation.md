@@ -5,9 +5,9 @@
 * Serial/USB or network connection if radio control is used
 
 ### Supported OS
-* Windows 10 (64bit) - tested
-* Linux - tested
-* MacOS – tested (from v0.13)
+* Windows 10 (64bit)
+* Linux
+* MacOS
 
 ### Supported Rigs
 * all supported by [Hamlib](https://hamlib.github.io/)
@@ -46,6 +46,14 @@
 - Installed [TQSL](http://www.arrl.org/tqsl-download) (Optional)
 
 **WIN64** Installation .exe packages are available via GitHub [Releases](https://github.com/foldynl/QLog/releases/latest).
+
+### MacOS
+
+**Prerequisites**
+
+- Installed [TQSL](http://www.arrl.org/tqsl-download) (Optional)
+
+**DMG package** is available via GitHub [Releases](https://github.com/foldynl/QLog/releases/latest)
 
 ## Installation Steps - Developers
 
@@ -112,11 +120,17 @@ xcode-select --install
 
 ##### MacOS build
 
-Last dependencies before building QLog are `hamlib` and `qtkeychain`:
+Dependencies before building QLog are:
 
 ```
-brew install hamlib
-brew install --ignore-dependencies qtkeychain
+ brew install qt6
+ brew link qt6 --force
+ brew install hamlib
+ brew link hamlib --force
+ brew install qtkeychain
+ brew install dbus-glib
+ brew install brotli
+ brew install icu4c
 ```
 
 As soon as the steps above are finished, QLog source can be opened in QtCreator, configured, built and run.

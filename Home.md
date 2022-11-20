@@ -70,6 +70,7 @@ This table summarizes all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| 20/11/2022 | **QLog v0.16.0 Release**<br/>- Updated [[Main Window]] - Added Manual Entry Mode<br/>- Updated [[Main Window]] - Logbook columns are movable and column layout is saved<br/>- Updated [[DX Cluster]] - Added Context Menu entry -  Column Visibility <br/>- Updated [[DX Cluster]] - Columns are movable and column layout is saved<br/>- Updated [[WSJTX]] - Added Context Menu entry -  Column Visibility <br/>- Updated [[WSJTX]] -  Columns are movable and column layout is saved<br/>- Updated [[Installation]] - Added information for MacOS Users |
 | 16/10/2022 | **QLog v0.15.0 Release**<br/>- Updated [[Home]] - Changed Qt5 to the generic Qt<br/>- Updated [[Installation]] - Changed Qt5 to the generic Qt |
 | 2/10/2022 | **QLog v0.14.1 Release**<br/>- Updated [[CW Console]] - Halt button added Hamlib 4.x notes|
 | 29/9/2022  | **QLog v0.14.0 Release**<br/>- Added [[CW Console]]<br/>- Updated [[DX Cluster]] - Send commands, Switch views<br/>- Updated [[Initial Setup]] - Added CW Key Profiles, Added CW Shortcuts Profiles, Added "Assigned" Key to Rig Profile, Added CW Key Speed to Rig Profile. <br/>- Updated [[Notifications]] - Added message types `wcyspot`, `wwvspot` and `toallspot`<br/>- Updated [[Shortcuts]] - Added `ALT + LEFT/RIGH ARROW`, `ALT + UP/DOWN ARROW`, `ALT + C`<br>-Updated [[Installation]] - Added QT SerialPort module |
