@@ -9,6 +9,7 @@ QLog uses following external online sources
 | Grayline           |     https://unpkg.com/@joergdietrich/leaflet.terminator     | Online Map Grayline   |
 | Grids              | https://foldynl.github.io/QLog/js/L.MaidenheadConfWorked.js | Online Map Grids      |
 | HamQTH             |                http://www.hamqth.com/xml.php                | Online Callbook       |
+| IOTA               |        https://foldynl.github.io/QLog/data/iota.csv         | IOTA LRefs            |
 | Leafletjs          |                   https://leafletjs.com/                    | Online Maps Framework |
 | LoTW               |        https://lotw.arrl.org/lotwuser/lotwreport.adi        | Online QSL / Log      |
 | OpenStreetMap      |                https://www.openstreetmap.org                | Online Maps           |
@@ -16,16 +17,15 @@ QLog uses following external online sources
 | QRZ                |            https://xmldata.qrz.com/xml/current/             | Online Callbook       |
 | Sat Info           |      https://foldynl.github.io/QLog/data/satslist.csv       | Satellite Data        |
 | Solar conditionals |             https://www.hamqsl.com/solarxml.php             | SFI, K-Index, A-Index |
+| SOTA               |         https://mapping.sota.org.uk/summitslist.csv         | SOTA Summits          |
+| WWFF               |        https://wwff.co/wwff-data/wwff_directory.csv         | WWFF Directory        |
 
 QLog uses following sources for build-in functionality
 
-| Service   |                           URL                           | Description                             |
-| --------- | :-----------------------------------------------------: | --------------------------------------- |
-| HamLib    |  http://hamlib.sourceforge.net/manuals/4.3/index.html   | HamLib Specificaiton                    |
-| IOTA      |               https://www.iota-world.org/               | List of IOTA Refs                       |
-| Sat Names |   http://www.ne.jp/asahi/hamradio/je9pel/satslist.csv   | Not fully used, only reduced sat names. |
-| SOTA      |                https://www.sota.org.uk/                 | List of SOTA Refs                       |
-| Timezones | https://github.com/evansiroky/timezone-boundary-builder | List of Timezones                       |
+| Service   |                           URL                           | Description          |
+| --------- | :-----------------------------------------------------: | -------------------- |
+| HamLib    |  http://hamlib.sourceforge.net/manuals/4.3/index.html   | HamLib Specification |
+| Timezones | https://github.com/evansiroky/timezone-boundary-builder | List of Timezones    |
 
 External API Specifications
 

@@ -70,6 +70,7 @@ This table summarizes all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| 18/12/2022 | **QLog v0.17.0 Release**<br/>- Updated [[CW Console]] - Added Sync CW Speed<br/>- Updated [[Initial Setup]] - Port setting is available for network-connected Rigs<br/>- Updated [[Initial Setup]] - Rig Poll Interval also for network-connected Rigs<br/>- Updated [[Initial Setup]] - Added Sync CW Speed<br/>- Updated [[External Sources]] - Updated sources for IOTA, SOTA, WWFF |
 | 20/11/2022 | **QLog v0.16.0 Release**<br/>- Updated [[Main Window]] - Added Manual Entry Mode<br/>- Updated [[Main Window]] - Logbook columns are movable and column layout is saved<br/>- Updated [[DX Cluster]] - Added Context Menu entry -  Column Visibility <br/>- Updated [[DX Cluster]] - Columns are movable and column layout is saved<br/>- Updated [[WSJTX]] - Added Context Menu entry -  Column Visibility <br/>- Updated [[WSJTX]] -  Columns are movable and column layout is saved<br/>- Updated [[Installation]] - Added information for MacOS Users |
 | 16/10/2022 | **QLog v0.15.0 Release**<br/>- Updated [[Home]] - Changed Qt5 to the generic Qt<br/>- Updated [[Installation]] - Changed Qt5 to the generic Qt |
 | 2/10/2022 | **QLog v0.14.1 Release**<br/>- Updated [[CW Console]] - Halt button added Hamlib 4.x notes|

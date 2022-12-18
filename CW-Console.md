@@ -18,3 +18,5 @@ Button `Clear` clears both (send/echoed) consoles.
 Key can be connected/disconnected the same way as a common rig via main menu `Equipment` → `Connect CW Keyer` or you can join a rig to selected keyer in `Settings` →`Rigs`. This join means a selecting and autoconnect of the assigned keyer when rig is connected.
 
 Current CW Speed is getting from the key (if its firmware supports it). In case of Morse over CAT, the key speed is getting from the rig only in case when Rig's setting `CW Key Speed` is enabled and rig support the feature.
+
+QLog can sync CW Speed with Rig. This synchronisation can be used if, for example, Winkey2 is connected to a Rig and the Rig (eg K3X) has a build-in key. Then operators can begin QSO via Winkey2 or QLog CW Console and finish it via  build-in key in the same CW Key speed. This option is not available, when CW Key is Morse over CAT or Rig does not support "Set CW Speed" function. The sync can be enabled via `Settings` →`Rig`→`CW Speed Sync`

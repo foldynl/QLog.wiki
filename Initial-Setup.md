@@ -95,13 +95,13 @@ The Rigs Profile contains many parameters depend on a rig type (Serial/USB attac
 * **Stop Bits** – supported values are 1, 1.5, 2
 * **Flow Control** – supported values are None, Hardware, Software
 * **Parity** – supported values are No, Even, Odd, Space and Mark
-* **Poll Interval** – a poll interval used by QLog to query a hamlib back-end.
+* **Poll Interval** – a poll interval used by QLog to query a hamlib back-end. The minimum poll interval is limited by the minimum poll interval of hamlib. It also depends on the type of rig model.
 * Additional, it can be defined which information are retrieved from the rig or RX/TX offset for particular profile (used mainly for transverters)
 
 **Network attached devices** are defined by:
 
 * **Host name** – a host name of the devices.
-* **Port** – number of port. Currently, Hamlib does not support to change a port number therefore it is not possible to change the default 4532.
+* **Port** – number of port. Default 4532.
 
 The operator can defined which **Rig features** can be use by QLog if the rig is online. The currently support features are:
 
@@ -114,6 +114,7 @@ The operator can defined which **Rig features** can be use by QLog if the rig is
 - **TX Offset (XIT)** - QLog gets TX Offset (XIT)
 - **RX Offset (RIT)** - QLog gets RX Offset (RIT)
 - **CW Key Speed** - QLog gets an Internal Rig CW Key speed from the rig - it is used when Morse Over CAT is used as a keyer.
+- **CW Speed Sync** - QLog syncs CW Speed with Rig. This synchronisation can be used if, for example, Winkey2 is connected to a Rig and the Rig (eg K3X) has a build-in key. Then operators can begin QSO via Winkey2 or QLog CW Console and finish it via  build-in key in the same CW Key speed. This option is not available, when CW Key is Morse over CAT or Rig does not support "Set CW Speed" function.
 
 QLog automatically change the setting capabilities based on the device type which is defined inside the HamLib. 
 
