@@ -1,11 +1,14 @@
 An operator can define a rules that will trigger an alert in QLog. The rules can be added/updated via clicking on the bell (right bottom corner of the Main Window ) and selecting `Edit Rules`. 
 
+<img src="https://foldynl.github.io/QLog/screens/alertdetail.png" width="40%" height="40%">
+
 The alerts are
 
-1) shown in the Main Window;
-2) sent as the Spot Alert Notification message (see [[Notifications]] for more details).
+1. shown in the Alert Window; Callsign order is given by this approach. If the Callsign does not exist in the list then it is added to the  first position. If it already exists, only the "Updated" count is  updated (its position is not changed).
 
-<img src="https://foldynl.github.io/QLog/screens/alertdetail.png" width="40%" height="40%">
+   <img src="https://foldynl.github.io/QLog/screens/alerts_main.png" width="40%" height="40%">
+
+2. sent as the Spot Alert Notification message (see [[Notifications]] for more details).
 
 The rule can define matching parameters for these fields from **DX Station**:
 

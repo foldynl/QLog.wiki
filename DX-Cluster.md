@@ -21,8 +21,8 @@ All mentioned commands are available only in case when connected DX Cluster is D
 
 Each column can be moved by the operator to the order based on preferences. This column layout is saved for future use. Operator only needs to drag the column and move it to the desired position.
 
-| Context Menu Field | Description                                             |
-| ------------------ | ------------------------------------------------------- |
-| Filter             | Sport Filtering - Modes, Bands, Continent, Spotter etc. |
-| Column Visibility  | Logbook column visibility setting                       |
+| Context Menu Field | Description                                            |
+| ------------------ | ------------------------------------------------------ |
+| Filter             | Spot Filtering - Modes, Bands, Continent, Spotter etc. |
+| Column Visibility  | Logbook column visibility setting                      |
 

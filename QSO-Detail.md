@@ -1,4 +1,17 @@
-QSO Detail / Edit dialog can be invoke by double-clicking on QSO record.
+There are two options to show QSO detail:
+
+1) Main Window - Callsign tooltip - it provides a limited set of information
+2) QSO Detail Dialog - it provide an extended set of information
+
+## Callsign Tooltip
+
+QSO fast detail can be invoked as a callsign tooltip (placing a mouse cursor over the callsign text).
+
+<img src="https://raw.githubusercontent.com/foldynl/foldynl.github.io/master/QLog/screens/callsigntooltip.gif" width="70%" height="70%">
+
+## QSO Detail Dialog
+
+QSO Detail / Edit dialog can be invoked by double-clicking on QSO record.
 
 <img src="https://foldynl.github.io/QLog/screens/qsodetailraw.png" width="70%" height="70%">
 

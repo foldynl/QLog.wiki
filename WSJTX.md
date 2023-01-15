@@ -12,5 +12,6 @@ Each column can be moved by the operator to the order based on preferences. This
 
 | Context Menu Field | Description                       |
 | ------------------ | --------------------------------- |
+| Filter             | CQ Spot Filtering                 |
 | Column Visibility  | Logbook column visibility setting |
 

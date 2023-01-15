@@ -65,6 +65,8 @@ An user can insert many QSO parameters (``Details`` Tab). Some of them are compu
 
 QSO time can be manually started by pressing ![](https://foldynl.github.io/QLog/screens/play.svg) or stopped by pressing ![](https://foldynl.github.io/QLog/screens/stop.svg). Time is automatically started when `RSTs` is focused. The time can be restarted by pressing `F8` (or stopped by `F9`). Time-off is flashing green when QSO Time is running.
 
+If `POTA`, `SOTA` or `WWFF` is entered then QLog fill/replace current QTH and Locator by `POTA`, `SOTA` or `WWFF `information. Focusing the given field and pressing enter, the `QTH` and `Locator` data are used from the xOTA program definition. If there is both `POTA` and `SOTA` or `WWFF` for one connection, pressing enter in the corresponding field will use the given QTH or locator. In case of `SOTA` field, QLog shows and stores an altitude (if the altitude is available).
+
 The ``SAT`` Tab is active only in case when Propagation mode is set to “SATELLITE”. An user can define the name of SAT and used mode.
 
 ``DXCC`` Tab shows DXCC information related to the current callsign.
@@ -107,6 +109,12 @@ The New Contact Entry dialog can be switched to the Manual Entry mode (`Logbook`
 The entered QSO is isolated from fields sources. This mod is useful, for example, in the case when an operator wants to insert QSOs from the past, written down on paper.
 
 All fields whose normal functionality is affected by this mode are highlighted in orange.
+
+### Propagation Data
+
+Current propagation data are shown at the bottom of the main window. Data are updated every 15 minutes. A detailed view of the source data can be obtained as a text tooltip (simply placing  mouse cursor over the text).
+
+<img src="https://raw.githubusercontent.com/foldynl/foldynl.github.io/587449b6118b736f1bfa9fbb83240288d4fc1d7e/QLog/screens/propdetail.gif" width="50%" height="50%">
 
 ## QT Style and Dark Mode
 

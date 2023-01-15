@@ -57,10 +57,40 @@
 
 ## Installation Steps - Developers
 
+### Prerequisites
+
+- Installed Qt
+- Installed [qtkeychain-devel](https://github.com/frankosterfeld/qtkeychain) library and headers
+- Installed [OpenSSL-devel](https://wiki.openssl.org/index.php/Binaries) libraries and headers
+- Installed [HamLib-devel](https://github.com/Hamlib/Hamlib/releases/latest) libraries and headers
+
+`qmake` supports listed input parameters that affect the compilation process.
+
+- `HAMLIBINCLUDEPATH` - the path to Hamlib Includes 
+- `HAMLIBLIBPATH` - the path to Hamlib Library 
+- `HAMLIBVERSION_MAJOR` - Hamlib version - major number (must be present if `pkg-config` cannot determine Hamlib version)
+- `HAMLIBVERSION_MINOR` - Hamlib version - minor number (must be present if `pkg-config` cannot determine Hamlib version)
+- `HAMLIBVERSION_PATCH` - Hamlib version - patch number (must be present if `pkg-config` cannot determine Hamlib version)
+- `QTKEYCHAININCLUDEPATH` - the path to QtKeyChain Includes 
+- `QTKEYCHAINLIBPATH`- the path to QtKeyChain Library
+
+Leave variables empty if system libraries and Hamlib version autodetect (calling `pkg-config`) should be used during compilation (for Windows, the parameter must be present)
+
+An example of use:
+
+`
+C:/Qt/6.4.1/msvc2019_64/bin/qmake.exe C:\Users\devel\development\QLog\QLog.pro -spec win32-msvc "CONFIG+=qtquickcompiler" "HAMLIBINCLUDEPATH = C:\Users\devel\development\hamlib\include" "HAMLIBLIBPATH =  C:\Users\devel\development\hamlib\lib\gcc" "HAMLIBVERSION_MAJOR = 4" "HAMLIBVERSION_MINOR = 5" "HAMLIBVERSION_PATCH = 0" "QTKEYCHAININCLUDEPATH = C:\Users\devel\development\qtkeychain_build\include" "QTKEYCHAINLIBPATH = C:\Users\devel\development\qtkeychain_build\lib" && C:/Qt/Tools/QtCreator/bin/jom/jom.exe qmake_all
+`
+
 ### Linux
+
 for Debian:
 
-`sudo apt-get -y install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools libsqlite3-dev libhamlib++-dev libqt5charts5-dev qttools5-dev-tools libqt5keychain1 qt5keychain-dev qtwebengine5-dev build-essential libqt5serialport5-dev` pkg-config
+`sudo apt-get -y install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools libsqlite3-dev libhamlib++-dev libqt5charts5-dev qttools5-dev-tools libqt5keychain1 qt5keychain-dev qtwebengine5-dev build-essential libqt5serialport5-devpkg-config`
+
+for Debian (QT6):
+
+`sudo apt-get -y install libhamlib-dev build-essential pkg-config qt6-base-dev qtkeychain-qt6-dev qt6-webengine-dev libqt6charts6-dev libqt6serialport6-dev libqt6webenginecore6-bin libqt6svg6-dev libgl-dev`
 
 for Fedora:
 
@@ -76,9 +106,15 @@ for Debian:
 
 `qmake QLog.pro`
 
+for Debian (QT6):
+
+`qmake6 QLog.pro`
+
 for Fedora:
 
 `/usr/bin/qmake-qt5`
+
+NOTE: if it is necessary then use `qmake` input parameters described above to affect compilation. The input parameter must be use in case when Hamlib or qtkeychain are compiled from their source code repos.
 
 for all:
 
@@ -89,11 +125,6 @@ for all:
 **Prerequisites**
 
 * Visual Studio 2019
-* Installed Qt for Windows
-* Installed [qtkeychain-devel](https://github.com/frankosterfeld/qtkeychain) library and headers 
-* Installed [OpenSSL-devel](https://wiki.openssl.org/index.php/Binaries) libraries and headers
-* Installed [HamLib-devel](https://github.com/Hamlib/Hamlib/releases/latest) libraries and headers 
-* All integrated in QT Creator
 
 To be honest, It is not easy to compile it under Windows but it is possible.
 
@@ -136,3 +167,5 @@ Dependencies before building QLog are:
 As soon as the steps above are finished, QLog source can be opened in QtCreator, configured, built and run.
 QLog app (qlog.app) from the build artifacts folder can be later copied (`installed`) to `~/Applications` and
 accessed via Spotlight search bar.
+
+NOTE: if it is necessary then use `qmake` input parameters described above to affect compilation. The input parameter must be use in case when Hamlib or qtkeychain are compiled from their source code repos.

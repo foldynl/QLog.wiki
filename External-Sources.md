@@ -13,6 +13,7 @@ QLog uses following external online sources
 | Leafletjs          |                   https://leafletjs.com/                    | Online Maps Framework |
 | LoTW               |        https://lotw.arrl.org/lotwuser/lotwreport.adi        | Online QSL / Log      |
 | OpenStreetMap      |                https://www.openstreetmap.org                | Online Maps           |
+| POTA               |             https://pota.app/all_parks_ext.csv              | POTA Records          |
 | QRZ                |                 https://logbook.qrz.com/api                 | Online Log            |
 | QRZ                |            https://xmldata.qrz.com/xml/current/             | Online Callbook       |
 | Sat Info           |      https://foldynl.github.io/QLog/data/satslist.csv       | Satellite Data        |
