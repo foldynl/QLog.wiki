@@ -16,7 +16,7 @@ Supported pre-defined commands that can be sent to DX Cluster servers:
 * **Show HF Stats** - shows HF statistics collected by server
 * **Show VHF Stats** - shows VHF statistics collected by server
 * **Show WCY** - shows WCY messages collected by server
-* **Show WWV ** - shows WWV messages collected by server
+* **Show WWV** - shows WWV messages collected by server
 
 All mentioned commands are available only in case when connected DX Cluster is DXSpider.
 
