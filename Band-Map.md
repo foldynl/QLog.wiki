@@ -4,7 +4,7 @@ The frequency range is selected according to information from a rig or a frequen
 
 The user can defined a spot ageing period - the spots are removed from the Bandmap after a specified time.
 
-The spot's colors depend on DXCC status (Worked, New Band, New Country - more details in [[Main Window]]) and the colors are recalculated after each QSO.
+The spot's colors depend on DXCC status (Worked, New Band, New Country - more details in [Main Window](https://github.com/foldynl/QLog/wiki/Main-Window#callsign-colors).) and the colors are recalculated after each QSO.
 
 <img src="https://foldynl.github.io/QLog/screens/bandmap.png" width="25%" height="25%">
 
