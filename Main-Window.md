@@ -88,11 +88,11 @@ QLog uses different colors to indicate status depending on the state in the log.
 
 | State Name                                      | Description                                          |
 | ----------------------------------------------- | ---------------------------------------------------- |
-| <span style="color:red;">New Entity</span>      | New DXCC in the log                                  |
-| <span style="color:green;">New Band/Mode</span> | New Band Mode                                        |
-| <span style="color:blue;">New Slot</span>       | DXCC worked on the band but a new mode not the bandC |
-| <span style="color:orange;">Worked</span>       | Already Worked                                       |
-| Confirmed                                       | Confirmed by paper QSL or LoTW                       |
+| $$\color{red}{New Entity}$$       | New DXCC in the log                                  |
+| $$\color{green}{New Band/Mode}$$    | New Band Mode                                        |
+| $$\color{blue}{New Slot}$$          | DXCC worked on the band but a new mode not the bandC |
+| $$\color{orange}{Worked}$$          | Already Worked                                       |
+| $${Confirmed}$$                                       | Confirmed by paper QSL or LoTW                       |
 
 ### QSY Wiping
 
