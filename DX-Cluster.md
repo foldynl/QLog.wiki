@@ -22,7 +22,7 @@ All mentioned commands are available only in case when connected DX Cluster is D
 
 Each column can be moved by the operator to the order based on preferences. This column layout is saved for future use. Operator only needs to drag the column and move it to the desired position.
 
-Color meaning is the same as it is described in [[Main Window]].
+Color meaning is the same as it is described in [Main Window](https://github.com/foldynl/QLog/wiki/Main-Window#callsign-colors).
 
 | Context Menu Field | Description                                            |
 | ------------------ | ------------------------------------------------------ |
