@@ -161,4 +161,6 @@ Used in case of [LoTW](https://lotw.arrl.org/lotwuser/default). Starting date of
 
 Tab allows to defined a listen Port for WSJTX incoming messages or whether QLog should forward a raw UDP messages received from WSJTX to another IP.
 
+It is also possible to enable/disable Multicast type connection. In case of enabled Multicast, it is needed to specify a valid [Mutlicast address](https://en.wikipedia.org/wiki/Multicast_address) and Time-to-Live ([TTL](https://en.wikipedia.org/wiki/Time_to_live)) value. Multicast is sent/received via all available network multicast-capable interfaces. Keep in mind that on some Linux systems it may be necessary to enable multicast on the loop-back network interface.
+
 An user can also define a list of IP addresses to which the QLog's Notification will be sent. More about the QLog's Notification in section [[Notifications]].

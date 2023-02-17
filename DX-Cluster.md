@@ -8,6 +8,7 @@ DX Cluster views that are supported:
 * **WCY**  - shows received WCY Messages
 * **WWV** - shows received WWV messages
 * **To ALL** - shows received messages that were sent to DX Cluster via ALL group.
+* **Console** - shows a raw data from DX Cluster
 
 Supported pre-defined commands that can be sent to DX Cluster servers:
 
@@ -20,6 +21,8 @@ Supported pre-defined commands that can be sent to DX Cluster servers:
 All mentioned commands are available only in case when connected DX Cluster is DXSpider.
 
 Each column can be moved by the operator to the order based on preferences. This column layout is saved for future use. Operator only needs to drag the column and move it to the desired position.
+
+Color meaning is the same as it is described in [[Main Window]].
 
 | Context Menu Field | Description                                            |
 | ------------------ | ------------------------------------------------------ |
