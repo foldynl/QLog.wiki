@@ -1,7 +1,7 @@
 QLog automatically exports the full log to the ADX file before each run. The ADX file is exported to directories:
 
 * **Linux** - `$HOME/.local/share/hamradio/QLog`
-* **Windows** - `C:/Users/<USER>/AppData/Roaming/hamradio/QLog`
+* **Windows** - `C:/Users/<USER>/AppData/Local/hamradio/QLog`
 
 Old backup files are delete automatically based on following rules:
 
