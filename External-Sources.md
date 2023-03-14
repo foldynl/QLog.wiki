@@ -15,6 +15,7 @@ QLog uses following external online sources
 | IOTA               |         https://foldynl.github.io/QLog/data/iota.csv         | IOTA LRefs                 |
 | Leafletjs          |                    https://leafletjs.com/                    | Online Maps Framework      |
 | LoTW               |        https://lotw.arrl.org/lotwuser/lotwreport.adi         | Online QSL / Log           |
+| MUF                |           https://prop.kc2g.com/api/stations.json            | Online Map MUF             |
 | OpenStreetMap      |                https://www.openstreetmap.org                 | Online Maps                |
 | POTA               |              https://pota.app/all_parks_ext.csv              | POTA Records               |
 | QRZ                |                 https://logbook.qrz.com/api                  | Online Log                 |
