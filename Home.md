@@ -6,13 +6,14 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 
 ## Features
 
-* Full ADIF import/export 
+* full ADIF import/export 
 * Rig and rotator control via Hamlib 
 * HamQTH and QRZ.com callbook integration 
 * DX cluster integration 
 * **LotW**, **eQSL**, **QRZ.com** and **Clublog** integration (**eQSL includes QSL pictures download**) 
 * **Secure Password Storage** for all services with password 
 * **Online** and **Offline** map 
+* Club Member lookup
 * Bandmap 
 * WSJT-X integration 
 * CW Console
@@ -27,7 +28,7 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 ## Supported Languages
 * English
 * Czech
-* German (partial)
+* German
 
 ## Content
 
@@ -70,6 +71,7 @@ This table summarizes all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| xx/04/2023 | **QLog v0.21.0 Release**<br/>- Updated [[Online Offline Maps]] - Added Antenna Beam<br/>- Updated [[Initial Setup]] - Added Club Tab, Rotator User-defined buttons<br/>- Updated [[Rotator]] - Added User-defined buttons<br/>- Update [[Main Window]] - Added Club Filter, Club Status color description.<br/>- Updated [[Notifications]] - Added Club member information to Alert, DXC and WSJTX messages<br/>- Updated [[Alerts]] - Added `Member` filter<br/>- Update [[External Sources]] - Added Membership sources |
 | 14/03/2023 | **QLog v0.20.0 Release**<br/>- Updated [[Online Offline Maps]] - Added MUF and IBP<br/>- Updated [[External Sources]] - Added MUF source |
 | 17/02/2023 | **QLog v0.19.0 Release**<br/>- Updated [[Awards]] - Displaying QSOs related to each cell (country or band)<br/>- Updated [[Band Map]]  - Added Callsign color description <br/>- Updated [[DX Cluster]] - Added missing Console, Added Callsign color description<br/>- Updated [[External Sources]] - Added Aurora and Heatmap sources<br/>- Updated [[Initial Setup]] - Added Multicast support for WSJTX<br/>- Updated [[Main Window]]  - Added Callsign color description <br/>- Updated [[Online Offline Maps]] - Added Online Map Layers description<br/>- Updated [[Shortcuts]] - Added missing `F1` - `F7`, Updated `CTRL` + `Mouse Wheel` |
 | 15/01/2023 | **QLog v0.18.0 Release**<br/>- Updated [[Alerts]] - Added notes about Spots sorting<br>- Updated [[Alerts]] - updated screenshot<br>- Updated [[Awards]] - Notes about changing DXCC calculation based on My DXCC Entity<br>- Updated [[External Sources]] - Added POTA Source<br>- Updated [[Installation]] - Reorganize page, Added compilation parameters description, QT6 compilation steps<br>- Updated [[Main Window]] - How SOTA/POTA/WWFF are used to fill QTH/Locator<br>- Updated [[Main Window]] - Added Propagation Detail description<br>- Updated [[Notifications]] - Added new DX Spot Status - confirmed<br>- Updated [[WSJTX]] - Added Filter to the context menu description<br>- Updated [[QSO Detail]] - Added Callsign Tooltip QSO Detail chapter |

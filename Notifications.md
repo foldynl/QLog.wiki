@@ -82,16 +82,17 @@ DX Spot Notification
 
 **DX/Spotter Fields Structure:**
 
-| Field Identifier |  Type  | Description                          |
-| ---------------- | :----: | ------------------------------------ |
-| `call`           | String | the DX/Spotter callsign              |
-| `cont`           | String | the DX/Spotter continent             |
-| `country`        | String | the DX/Spotter country               |
-| `cqz`            | Number | the DX/Spotter CQ Zone               |
-| `dxcc`           | Number | the DX/Spotter DXCC Entity number    |
-| `ituz`           | Number | the DX/Spotter ITU Zone              |
-| `pfx`            | String | the DX/Spotter prefix                |
-| `utcoffset`      | Number | the DX/Spotter Timezone (UTC offset) |
+| Field Identifier |    Type    | Description                                                  |
+| ---------------- | :--------: | ------------------------------------------------------------ |
+| `call`           |   String   | the DX/Spotter callsign                                      |
+| `cont`           |   String   | the DX/Spotter continent                                     |
+| `country`        |   String   | the DX/Spotter country                                       |
+| `cqz`            |   Number   | the DX/Spotter CQ Zone                                       |
+| `dxcc`           |   Number   | the DX/Spotter DXCC Entity number                            |
+| `ituz`           |   Number   | the DX/Spotter ITU Zone                                      |
+| `member`         | JSON Array | JSON Array contains the names of club DX is a member of. (Only for DX Field) |
+| `pfx`            |   String   | the DX/Spotter prefix                                        |
+| `utcoffset`      |   Number   | the DX/Spotter Timezone (UTC offset)                         |
 
 **An example:** 
 
@@ -108,6 +109,7 @@ DX Spot Notification
             "cqz": 28,
             "dxcc": 327,
             "ituz": 54,
+            "member": ["LoTW", "eQSLAG"]
             "pfx": "YB",
             "utcoffset": -7
         },
@@ -156,16 +158,17 @@ Spot Alert Notification
 
 **DX/Spotter Fields Structure:**
 
-| Field Identifier |  Type  | Description                          |
-| ---------------- | :----: | ------------------------------------ |
-| `call`           | String | the DX/Spotter callsign              |
-| `cont`           | String | the DX/Spotter continent             |
-| `country`        | String | the DX/Spotter country               |
-| `cqz`            | Number | the DX/Spotter CQ Zone               |
-| `dxcc`           | Number | the DX/Spotter DXCC Entity number    |
-| `ituz`           | Number | the DX/Spotter ITU Zone              |
-| `pfx`            | String | the DX/Spotter prefix                |
-| `utcoffset`      | Number | the DX/Spotter Timezone (UTC offset) |
+| Field Identifier |    Type    | Description                                                  |
+| ---------------- | :--------: | ------------------------------------------------------------ |
+| `call`           |   String   | the DX/Spotter callsign                                      |
+| `cont`           |   String   | the DX/Spotter continent                                     |
+| `country`        |   String   | the DX/Spotter country                                       |
+| `cqz`            |   Number   | the DX/Spotter CQ Zone                                       |
+| `dxcc`           |   Number   | the DX/Spotter DXCC Entity number                            |
+| `ituz`           |   Number   | the DX/Spotter ITU Zone                                      |
+| `member`         | JSON Array | JSON Array contains the names of club DX is a member of. (Only for DX Field) |
+| `pfx`            |   String   | the DX/Spotter prefix                                        |
+| `utcoffset`      |   Number   | the DX/Spotter Timezone (UTC offset)                         |
 
 **An example:** 
 
@@ -182,6 +185,7 @@ Spot Alert Notification
          "cqz":32,
          "dxcc":170,
          "ituz":60,
+         "member": ["LOTW", "eQSLAG"]
          "pfx":"ZL",
          "utcoffset":-12
       },
@@ -235,16 +239,17 @@ Description: WSJTX CQ Spot Notification message is sent when QLog receives the C
 
 **"dx" Fields Structure:**
 
-| Field Identifier |  Type  | Description                  |
-| ---------------- | :----: | ---------------------------- |
-| `call`           | String | the DX callsign              |
-| `cont`           | String | the DX continent             |
-| `country`        | String | the DX country               |
-| `cqz`            | Number | the DX CQ Zone               |
-| `dxcc`           | Number | the DX DXCC Entity number    |
-| `ituz`           | Number | the DX ITU Zone              |
-| `pfx`            | String | the DX prefix                |
-| `utcoffset`      | Number | the DX Timezone (UTC offset) |
+| Field Identifier |    Type    | Description                                                  |
+| ---------------- | :--------: | ------------------------------------------------------------ |
+| `call`           |   String   | the DX callsign                                              |
+| `cont`           |   String   | the DX continent                                             |
+| `country`        |   String   | the DX country                                               |
+| `cqz`            |   Number   | the DX CQ Zone                                               |
+| `dxcc`           |   Number   | the DX DXCC Entity number                                    |
+| `ituz`           |   Number   | the DX ITU Zone                                              |
+| `member`         | JSON Array | JSON Array contains the names of club DX is a member of. (Only for DX Field) |
+| `pfx`            |   String   | the DX prefix                                                |
+| `utcoffset`      |   Number   | the DX Timezone (UTC offset)                                 |
 
 **An example:** 
 
@@ -262,6 +267,7 @@ Description: WSJTX CQ Spot Notification message is sent when QLog receives the C
          "dxcc":503,
          "grid":"JO70",
          "ituz":28,
+         "member":["LOTW", "eQSLAG"]
          "pfx":"OK",
          "utcoffset":-2
       },

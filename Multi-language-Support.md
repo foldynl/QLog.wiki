@@ -6,6 +6,6 @@ Currently, following languages are implemented:
 * Czech
 * German (partial)
 
-The language can also be set manually via OS's locales. An example below shows, how the language can be change manually to Czech via OS environment setting (Linux):
+The language can also be set manually via OS's locales. An example below shows, how the language can be changed manually to Czech via OS environment setting (Linux):
 
 `LANGUAGE=cs.CZ.UTF-8 ./qlog`

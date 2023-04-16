@@ -1,8 +1,8 @@
-The `Bandmap` contains spots received from DX Cluster - it reflects DX Cluster filter setting.
+The `Bandmap` contains spots received from DX Cluster which reflects DX Cluster filter setting.
 
 The frequency range is selected according to information from a rig or a frequency defined in the Frequency field (`New QSO`). The band view can be switched also via a context menu of the Bandmap.
 
-The user can defined a spot ageing period - the spots are removed from the Bandmap after a specified time.
+The user can define a spot ageing period - the spots are removed from the Bandmap after a specified time.
 
 The spot's colors depend on DXCC status (Worked, New Band, New Country - more details in [Main Window](https://github.com/foldynl/QLog/wiki/Main-Window#callsign-colors).) and the colors are recalculated after each QSO.
 
@@ -20,7 +20,7 @@ QLog can add a mark to current Bandmap. Enter mark text into Callsign text field
 
 Currently tuned RX frequency is marked with a green triangle, the TX frequency is marked with a red triangle. 
 
-| Context Menu Field | Description                                 |
-| ------------------ | ------------------------------------------- |
-| Show Band          | the displayed band can be changed           |
+| Context Menu Field | Description                                  |
+| ------------------ | -------------------------------------------- |
+| Show Band          | the displayed band can be changed            |
 | Center RX          | the Bandmap  is centered on the RX frequency |

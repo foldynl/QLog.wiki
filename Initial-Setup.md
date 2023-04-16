@@ -1,6 +1,6 @@
 <img src="https://foldynl.github.io/QLog/screens/setup.png" width="40%" height="40%">
 
-If the program is started for the first time, an user is automatically redirected to the `Settings` dialog where at least one Station profile must be filled. This is done in the next steps:
+If the program is started for the first time, the user is automatically redirected to the `Settings` dialog where at least one Station profile must be filled. This is done in the next steps:
 * fill in the **Profile Name**
 * fill in the **Callsign**
 * fill in **Gridsquare**
@@ -27,18 +27,18 @@ The Antennas Profile contains two basic parameters
 
 2. **User's antenna description** - free text
 
-### CW Keys
+### CW Keyers
 
-The CW Keys Profile contains parameters to define a connected Key and its type
+The CW Keyers Profile contains parameters to define a connected Keyer and its type
 
 * **Model**
 
 1) Dummy - only for testing - CW text is sent to console
 2) Morse over CAT - Hamlib supports to send CW text over CAT. Only selected rig supports this feature. CW parameters are defined via your RIG. Please, refer your rig (and hamlib), how the rig has to be set to accept the morse over CAT (example: IC7300 has to be switched to CW mode).
-3) WinKey v2 - all keys that support WinKey2 protocol (Original WInkey, K3NG emulator etc.)
+3) WinKey v2 - all keyers that support WinKey2 protocol (Original WInkey, K3NG emulator, etc.)
 
-* **Key Mode** - currently supported key modes are: Single Paddle, Iambic A/B, Ultimate. The Key Mode is reflected only in case of Winkey model. 
-* **Default Speed** - the speed that is set when key is connected.
+* **Keyer Mode** - currently supported key modes are: Single Paddle, Iambic A/B, Ultimate. The Key Mode is reflected only in case of Winkey model. 
+* **Default Speed** - the speed that is set when keyer is connected.
 * **Port** - Port definition depends on platform. For Windows, there is expected string in format COMx, where x is the number of the COM port (ex. COM1, COM2 etc.). For Linux, the full path to device must be defined (ex. /dev/ttyUSB0)
 * **Baudrate** – supported values are 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200. Winkey default baudrate is set to 1200 but it can be redefined.
 
@@ -48,10 +48,10 @@ It can be defined profiles that define CW macros for function keys F1 - F7.
 
 It can be defined:
 
-* **Key Short Description**
-* **Key Macro**
+* **Keyer Short Description**
+* **Keyer Macro**
 
-Key Macro can contain a plain text that is send when function key is pressed but it can also contain build-in tags that which represent current QSO data.
+Keyer Macro can contain a plain text that is send when function key is pressed but it can also contain build-in tags that represent current QSO data.
 
 | Tag           | Description                                                  |
 | ------------- | ------------------------------------------------------------ |
@@ -87,7 +87,7 @@ The Rigs Profile contains many parameters depend on a rig type (Serial/USB attac
 * **TX Range** – TX Range of the rig. This range is used in [[Rig]] widget.
 * **RX Offset** – Manually entered RX offset for the rig or transverter.
 * **TX Offset** – Manually entered TX offset for the rig or transverter.
-* **Default PWR** – Manually entered a rig PWR value. Used in cased when a rig is disconnected or does not support "GET PWR" function
+* **Default PWR** – Manually entered a rig PWR value. Used in cases when a rig is disconnected or does not support "GET PWR" function
 * **Assigned CW Key** - the key profile that will be automatically connected when the rig will be connected. Keep in mind that there will be present only CW Key profiles that can be handled by selected rig model. Example: in case when rig does not support Morse over CAT then the profiles with such key model will be omitted. 
 * **Port** – Port definition depends on platform. For Windows, there is expected string in format COMx, where x is the number of the COM port (ex. COM1, COM2 etc.). For Linux, the full path to device must be defined (ex. /dev/ttyUSB0)
 * **Baudrate** – supported values are 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200
@@ -122,6 +122,8 @@ QLog automatically change the setting capabilities based on the device type whic
 
 The Rotators Profile contains many parameters depend on a rotator type (Serial/USB attached or Network attached). The same way is in cases of Rig, the Rotator profile is defined.
 
+The operator can define user-defined button to pre-defined directions.
+
 ## Callbook
 <img src="https://foldynl.github.io/QLog/screens/callbook.png" width="40%" height="40%">
 
@@ -132,6 +134,12 @@ Both callbooks can be active at the same time. If both servers are active at the
 Passwords for particular callbook are stored in a secure store. The secure store depends on an operation system. No plain text password is stored in configuration file.
 
 **Notes** - [QRZ.com](https://shop.qrz.com/) needs a paid subscriptions to send callbook queries. [HamQTH.com](https://www.hamqth.com/) needs just a registration.
+
+## Clubs
+
+<img src="https://foldynl.github.io/QLog/screens/clubs.png" width="40%" height="40%">
+
+QLog can lookup a club membership. The operator can activate/deactivate clubs based on his/her interest. Enabled Club lists are regularly updated once a week if a new version of list is available. The list of available clubs is also updated on a weekly basis from [Github repository](https://github.com/foldynl/hamradio-membeship-lists). Contributions to this repository are welcome and appreciated! However, we only accept pull requests from the original sources of the membership lists. If you have membership lists that you would like to share with the ham radio community, please contact the repository maintainers to discuss your contribution.
 
 ## Sync
 <img src="https://foldynl.github.io/QLog/screens/sync.png" width="40%" height="40%">

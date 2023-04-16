@@ -1,4 +1,4 @@
-An operator can define a rules that will trigger an alert in QLog. The rules can be added/updated via clicking on the bell (right bottom corner of the Main Window ) and selecting `Edit Rules`. 
+An operator can define rules that will trigger an alert in QLog. The rules can be added/updated via clicking on the bell (right bottom corner of the Main Window ) and selecting `Edit Rules`. 
 
 <img src="https://foldynl.github.io/QLog/screens/alertdetail.png" width="40%" height="40%">
 
@@ -24,6 +24,7 @@ The rule can define matching parameters for these fields from **DX Station**:
 | Modes        | If the main checkbox is unchecked then mode information is not evaluated. |
 | Bands        | If the main checkbox is unchecked then band information is not evaluated. |
 | Continent    | If the main checkbox is unchecked then continent information is not evaluated. |
+| Member       | If the main checkbox is unchecked then Club Membership information is not evaluated. |
 
 The rule can also define matching parameters for **Spotter**:
 

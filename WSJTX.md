@@ -2,7 +2,7 @@
 
 <img src="https://foldynl.github.io/QLog/screens/wsjtx.png" width="50%" height="50%">
 
-The windows shows only stations which are calling CQ and then show their activities.
+The window shows only stations which are calling CQ and then show their activities.
 
 Stations in grey are the stations which were received in previous period.
 

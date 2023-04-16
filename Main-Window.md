@@ -52,8 +52,8 @@ QLog has 3 pre-defined filters
 * **Band Filter** – only enabled bands are shown
 * **Mode Filter** – only enabled modes are shown
 * **Country Filter** – only countries in the log
-
-**User-defined filter** can be defined via ``Logbook`` → ``QSO Filters`` setting.
+* **Club** - only members of the selected club in the log 
+* **User-defined filter** can be defined via ``Logbook`` → ``QSO Filters`` setting.
 
 All filters, callsign match, pre-defined and user-defined filters can be used in the same table. The result is computed as logical statement
 
@@ -86,13 +86,25 @@ If a new QSO is saved then additional information are stored or computed:
 
 QLog uses different colors to indicate status depending on the state in the log.
 
-| State Name                                      | Description                                          |
-| ----------------------------------------------- | ---------------------------------------------------- |
-| $$\color{red}{New Entity}$$       | New DXCC in the log                                  |
-| $$\color{green}{New Band/Mode}$$    | New Band Mode                                        |
-| $$\color{blue}{New Slot}$$          | DXCC worked on the band but a new mode not the bandC |
-| $$\color{orange}{Worked}$$          | Already Worked                                       |
-| $${Confirmed}$$                                       | Confirmed by paper QSL or LoTW                       |
+| State Name                       | Description                                         |
+| -------------------------------- | --------------------------------------------------- |
+| $$\color{red}{New Entity}$$      | New DXCC in the log                                 |
+| $$\color{green}{New Band/Mode}$$ | New Band Mode                                       |
+| $$\color{blue}{New Slot}$$       | DXCC worked on the band but a new mode not the band |
+| $$\color{orange}{Worked}$$       | Already Worked                                      |
+| $${Confirmed}$$                  | Confirmed by paper QSL or LoTW                      |
+
+### Club Member Status Color
+
+QLog uses different colors to indicate status depending on the state of Club Member status.
+
+| State Name                       | Description                                         |
+| -------------------------------- | --------------------------------------------------- |
+| $$\color{red}{New Club}$$        | New Club                                            |
+| $$\color{green}{New Band/Mode}$$ | New Band Mode for the club                          |
+| $$\color{blue}{New Slot}$$       | Club worked on the band but a new mode not the band |
+| $$\color{orange}{Worked}$$       | Already Worked                                      |
+| $${Confirmed}$$                  | Confirmed by paper QSL or LoTW                      |
 
 ### QSY Wiping
 
