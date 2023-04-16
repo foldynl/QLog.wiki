@@ -1,6 +1,6 @@
 The `Rotator` Widget is a very simple Rotator Controller. 
 
-![Screenshot](https://foldynl.github.io/QLog/screens/rotator.png)
+<img src="https://foldynl.github.io/QLog/screens/rotator.png" width="30%" height="30%">
 
 The map can show two needles. The Fuchsia color means the final angle, the Orange color means the current antenna angle.
 
