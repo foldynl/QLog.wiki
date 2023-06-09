@@ -21,5 +21,5 @@ Online map can show additional layers:
 - **IBP** -  [International Beacon Project](https://www.ncdxf.org/beacon/). The map shows two places. Yellow, which is currently active, and green, which will follow. If the place is marked in red, it is temporary off. A beacon is always displayed depending on the currently tuned band. IBP frequencies are 14.100, 18.110, 21.150, 24.930, 28.200.
 - **MUF** - shows the Maximum Usable Frequency. It is the highest frequency that is expected to bounce off of the ionosphere on a path 3000km long. The data displays MUF with a maximum age of 45 minutes. If no current information is available, the point is not displayed.
 
-
+Online maps use the national version of maps if available. The variant is selected based on the language setting of the operating system and the current supported variants are: English, German, French.
 

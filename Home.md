@@ -8,12 +8,13 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 
 * full ADIF import/export 
 * Rig and rotator control via Hamlib 
-* HamQTH and QRZ.com callbook integration 
+* **HamQTH** and **QRZ.com callbook** integration 
 * DX cluster integration 
 * **LotW**, **eQSL**, **QRZ.com** and **Clublog** integration (**eQSL includes QSL pictures download**) 
 * **Secure Password Storage** for all services with password 
 * **Online** and **Offline** map 
 * Club Member lookup
+* **CW Keyer Support** - [CWDaemon](https://cwdaemon.sourceforge.net/), [FLDigi](http://www.w1hkj.com/), Morse Over CAT, WinKey V2 compatible hardware
 * Bandmap 
 * WSJT-X integration 
 * CW Console
@@ -63,14 +64,13 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * [[Multi-language Support]]
 * [[Notifications]]
 
-
-
 ## Wiki Changelog
 
-This table summarizes all changes in QLog wiki.
+This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| x/06/2023 | **QLog v0.23.0 Release**<br/>- Updated [[Fldigi]] - Added support for CW Keyer<br/>- Updated [[Initial Setup]] - Added new Keyers CWDaemon, FLDigi<br/>- Updated [[Online Offline Maps]] - Added multi-language support<br/>- Updated [[Installation]] - Added Supported Keyers |
 | 7/05/2023 | **QLog v0.22.0 Release**<br/>- Updated screenshot only|
 | 16/04/2023 | **QLog v0.21.0 Release**<br/>- Updated [[Online Offline Maps]] - Added Antenna Beam<br/>- Updated [[Initial Setup]] - Added Club Tab, Rotator User-defined buttons<br/>- Updated [[Rotator]] - Added User-defined buttons<br/>- Update [[Main Window]] - Added Club Filter, Club Status color description.<br/>- Updated [[Notifications]] - Added Club member information to Alert, DXC and WSJTX messages<br/>- Updated [[Alerts]] - Added `Member` filter<br/>- Update [[External Sources]] - Added Membership sources |
 | 14/03/2023 | **QLog v0.20.0 Release**<br/>- Updated [[Online Offline Maps]] - Added MUF and IBP<br/>- Updated [[External Sources]] - Added MUF source |

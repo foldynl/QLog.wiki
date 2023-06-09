@@ -32,15 +32,19 @@ The Antennas Profile contains two basic parameters
 The CW Keyers Profile contains parameters to define a connected Keyer and its type
 
 * **Model**
+  1) Dummy - only for testing - CW text is sent to console
+  2) Morse over CAT - Hamlib supports to send CW text over CAT. Only selected rig supports this feature. CW parameters are defined via your RIG. Please, refer your rig (and hamlib), how the rig has to be set to accept the morse over CAT (example: IC7300 has to be switched to CW mode).
+  3) WinKey v2 - all keyers that support WinKey2 protocol (Original Winkey, K3NG emulator, etc.)
+  4) [CWDaemon](https://cwdaemon.sourceforge.net/) - Qlog can send text of CWDaemon and increasing/decreasing the Keys Speed, echo text is not supported.
+  5) [FLDigi](http://www.w1hkj.com/) - QLog can send text over FLDigi, increasing/decreasing the Keys Speed is not support.
 
-1) Dummy - only for testing - CW text is sent to console
-2) Morse over CAT - Hamlib supports to send CW text over CAT. Only selected rig supports this feature. CW parameters are defined via your RIG. Please, refer your rig (and hamlib), how the rig has to be set to accept the morse over CAT (example: IC7300 has to be switched to CW mode).
-3) WinKey v2 - all keyers that support WinKey2 protocol (Original WInkey, K3NG emulator, etc.)
 
-* **Keyer Mode** - currently supported key modes are: Single Paddle, Iambic A/B, Ultimate. The Key Mode is reflected only in case of Winkey model. 
-* **Default Speed** - the speed that is set when keyer is connected.
+* **Keyer Mode** - currently supported key modes are: Single Paddle, Iambic A/B, Ultimate. The Key Mode is reflected only in case of Winkey model. Not all keyers support the Key Mode change
+* **Default Speed** - the speed that is set when keyer is connected. Not all keyers support the Key Speed change
 * **Port** - Port definition depends on platform. For Windows, there is expected string in format COMx, where x is the number of the COM port (ex. COM1, COM2 etc.). For Linux, the full path to device must be defined (ex. /dev/ttyUSB0)
 * **Baudrate** – supported values are 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200. Winkey default baudrate is set to 1200 but it can be redefined.
+* **Host Name** – IP Address or hostname where network keyer is running. Currently only CWDaemon and FLDigi are network-attachable keyers.
+* **Host Name** – Port number for network-attachable keyers.
 
 ### CW Shortcut Profiles
 
