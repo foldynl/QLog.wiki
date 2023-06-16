@@ -70,6 +70,7 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| 16/06/2023 | **QLog v0.24.0 Release**<br/>- Bugfix release only - no WIKI change|
 | 09/06/2023 | **QLog v0.23.0 Release**<br/>- Updated [[Fldigi]] - Added support for CW Keyer<br/>- Updated [[Initial Setup]] - Added new Keyers CWDaemon, FLDigi<br/>- Updated [[Online Offline Maps]] - Added multi-language support<br/>- Updated [[Installation]] - Added Supported Keyers |
 | 07/05/2023 | **QLog v0.22.0 Release**<br/>- Updated screenshot only|
 | 16/04/2023 | **QLog v0.21.0 Release**<br/>- Updated [[Online Offline Maps]] - Added Antenna Beam<br/>- Updated [[Initial Setup]] - Added Club Tab, Rotator User-defined buttons<br/>- Updated [[Rotator]] - Added User-defined buttons<br/>- Update [[Main Window]] - Added Club Filter, Club Status color description.<br/>- Updated [[Notifications]] - Added Club member information to Alert, DXC and WSJTX messages<br/>- Updated [[Alerts]] - Added `Member` filter<br/>- Update [[External Sources]] - Added Membership sources |
