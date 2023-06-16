@@ -22,6 +22,11 @@
 - Morse Over CAT
 - WinKey v2 compatible hardware
 
+### Supported Secure Password Storage
+* Linux: LibSecretKeyring, GnomeKeyring, Kwallet4, Kwallet5
+* Windows: Windows Credential Store
+* MacOS: macOS Keychain
+
 ### Third-party software
 
 * [TQSL](http://www.arrl.org/tqsl-download) – optional, needed for LoTW support
