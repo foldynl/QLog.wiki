@@ -12,11 +12,12 @@ To debug only the ADIF formatter, use:
 
 Format of the debug output is:
 
-`14:35:17.363 [DEBUG   ][qlog.logformat.adiformat.function.entered]	=> OUTPUT [void AdiFormat::writeField(QString, QString, QString):../QLog/logformat/AdiFormat.cpp:201]`
+`14:35:17.363 [DEBUG   ] [0x7f05083d2440] [qlog.logformat.adiformat.function.entered]	=> OUTPUT [void AdiFormat::writeField(QString, QString, QString):../QLog/logformat/AdiFormat.cpp:201]`
 
 where 
 * `14:35:17.363` - a timestamp
 * `[DEBUG   ]` - a severity
+* `[0x7f05083d2440]` - Thread ID
 * `[qlog.logformat.adiformat.function.entered]` - logging category
 * `OUTPUT` - debug message
 * `[void AdiFormat::writeField(QString, QString, QString):../QLog/logformat/AdiFormat.cpp:201]` - source code entry

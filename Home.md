@@ -56,6 +56,7 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * [[Fldigi]]
 * [[Awards]]
 * [[QSO Statistics]]
+* [[QSO Export]]
 * [[Autobackup]]
 * [[Shortcuts]]
 * [[Opened Ports]]
@@ -70,6 +71,7 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| xx/07/2023 | **QLog v0.25.0 Release**<br/>- Added [[QSO Export]] - a new page about QSO Exports<br/>- Updated [[Multi-language Support]] - added example of setting Linux/Windows<br/>- Updated [[Debug Log Level]] - Added ThreadID field in the Debug Message |
 | 16/06/2023 | **QLog v0.24.0 Release**<br/>- Bugfix release only - no WIKI change|
 | 09/06/2023 | **QLog v0.23.0 Release**<br/>- Updated [[Fldigi]] - Added support for CW Keyer<br/>- Updated [[Initial Setup]] - Added new Keyers CWDaemon, FLDigi<br/>- Updated [[Online Offline Maps]] - Added multi-language support<br/>- Updated [[Installation]] - Added Supported Keyers |
 | 07/05/2023 | **QLog v0.22.0 Release**<br/>- Updated screenshot only|

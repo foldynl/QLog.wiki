@@ -4,8 +4,18 @@ Currently, following languages are implemented:
 
 * English
 * Czech
-* German (partial)
+* German
 
-The language can also be set manually via OS's locales. An example below shows, how the language can be changed manually to Czech via OS environment setting (Linux):
+The language can also be set manually via OS's locales. An example below shows, how the language can be changed manually via Linux OS environment setting:
 
-`LANGUAGE=cs.CZ.UTF-8 ./qlog`
+`LANG=cs_CZ.UTF-8 ./qlog` (for Czech Language)
+
+`LANG=de_DE.UTF-8 ./qlog` (for German Language)
+
+For Windows platform, set the `LANG` environment variable for application or use:
+
+```
+set LANG=cs_CZ.UTF8
+qlog.exe
+```
+
