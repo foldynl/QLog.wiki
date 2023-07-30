@@ -14,6 +14,7 @@ Currently, QLog supports listed shortcuts
 | ALT + LEFT/RIGHT ARROW | Change CW Pre-defined shortcuts profile |
 | ALT + UP/DOWN ARROW | Change CW Speed (+/- 2 WPM) |
 | ALT + C | Move focus to CW Send Field |
+| Spacebar | Skip RST Fields (only if New QSO Callsign Fields is focused) |
 | Tab           | Move between QSO Fields   |
 | F1 - F7 | Reserved for CW Shortcuts |
 | F8 | (Re)start Contact Timer |

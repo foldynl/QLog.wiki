@@ -32,7 +32,7 @@ Each column can be moved by the operator to the order based on preferences. This
 | Edit Value         | Editing of the currently selected logbook field.<br>If more than one row is selected, these row are changed so that the value of the edited item is used for all selected records |
 | Export Selected    | Export currently selected logbook record                     |
 | Filter Callsign    | uses currently selected callsign as a callsign filter        |
-| Lookup on QRZ      | search callsign on QRZ                                       |
+| Lookup on Web      | search callsign on web. The URL can be changed in `File`→`Setting` → `Callbook`→ `Web Lookup Button` |
 | Column Visibility  | Logbook column visibility setting                            |
 | Delete             | deletes currently selected logbook record                    |
 
@@ -65,6 +65,8 @@ An user can insert many QSO parameters (``Details`` Tab). Some of them are compu
 
 QSO time can be manually started by pressing ![](https://foldynl.github.io/QLog/screens/play.svg) or stopped by pressing ![](https://foldynl.github.io/QLog/screens/stop.svg). Time is automatically started when `RSTs` is focused. The time can be restarted by pressing `F8` (or stopped by `F9`). Time-off is flashing green when QSO Time is running.
 
+QLog allows seamless navigation between individual fields  within the main window by utilizing the tab bar. Additionally, a feature enhances the user experience: when the operator  presses a spacebar in the Callsign field, the application automatically  shifts the focus to the first field following the RSTr field.
+
 If `POTA`, `SOTA` or `WWFF` is entered then QLog fill/replace current QTH and Locator by `POTA`, `SOTA` or `WWFF `information. Focusing the given field and pressing enter, the `QTH` and `Locator` data are used from the xOTA program definition. If there is both `POTA` and `SOTA` or `WWFF` for one connection, pressing enter in the corresponding field will use the given QTH or locator. In case of `SOTA` field, QLog shows and stores an altitude (if the altitude is available).
 
 The ``SAT`` Tab is active only in case when Propagation mode is set to “SATELLITE”. An user can define the name of SAT and used mode.
@@ -82,7 +84,21 @@ If a new QSO is saved then additional information are stored or computed:
 * value of SFI, k-index, a-index
 * etc.
 
-### Callsign Colors
+QLog can present Callsign information through a web browser (by clicking the `Web` button). The URL used for the lookup can be configured using  the `File`→`Setting` → `Callbook`→ `Web Lookup Button` option. 
+
+### New QSO Area Layout
+
+It is not possible to optimise the QSO input dialog for every situation in radio amateur life. Therefore, it is possible to partially adjust the presence and order of the quick input fields in the New QSO Area. This can be done using main manu ``Layout``→``Edit``, where it is possible to define different layouts.
+
+Currently, it is possible to adapt rows A and B as shown on the picture below.
+
+![Screenshot](https://foldynl.github.io/QLog/screens/newcontactlayout.png)
+
+If the field is hidden and gets a value from, for example, an external callbook, this field value will be saved in the log even though this field is not displayed.
+
+The layout with the name `Classic` is marked as the default layout, which is not editable.
+
+### Callsign Colors	
 
 QLog uses different colors to indicate status depending on the state in the log.
 

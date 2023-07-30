@@ -139,6 +139,8 @@ Passwords for particular callbook are stored in a secure store. The secure store
 
 **Notes** - [QRZ.com](https://shop.qrz.com/) needs a paid subscriptions to send callbook queries. [HamQTH.com](https://www.hamqth.com/) needs just a registration.
 
+QLog can present Callsign information through a web browser (by clicking the `Web` button on the main screen). The URL used for the lookup can be configured using  the the `Web Lookup Button` option.  It is  possible to use the `<DXCALL>` macro here, which expands to a specific Callsign to URL.
+
 ## Clubs
 
 <img src="https://foldynl.github.io/QLog/screens/clubs.png" width="40%" height="40%">

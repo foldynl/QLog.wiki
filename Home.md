@@ -71,6 +71,7 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| 30/07/2023 | **QLog v0.26.0 Release**<br/>- Updated [[Main Window]] - Added New QSO Area Layout chapter.<br/>- Updated [[Initial Setup]] - Added Web Lookup URL option.<br/>- Updated [[Main Window]] - Updated New QSO - Added behaviour of the spacebar press in Callsign field.<br>- Updated [[Shortcuts]] - Added Spacebar behavior in the New QSO Callsign Field |
 | 04/07/2023 | **QLog v0.25.0 Release**<br/>- Added [[QSO Export]] - a new page about QSO Exports<br/>- Updated [[Multi-language Support]] - added example of setting Linux/Windows<br/>- Updated [[Debug Log Level]] - Added ThreadID field in the Debug Message |
 | 16/06/2023 | **QLog v0.24.0 Release**<br/>- Bugfix release only - no WIKI change|
 | 09/06/2023 | **QLog v0.23.0 Release**<br/>- Updated [[Fldigi]] - Added support for CW Keyer<br/>- Updated [[Initial Setup]] - Added new Keyers CWDaemon, FLDigi<br/>- Updated [[Online Offline Maps]] - Added multi-language support<br/>- Updated [[Installation]] - Added Supported Keyers |
