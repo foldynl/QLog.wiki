@@ -10,8 +10,8 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * Rig and rotator control via Hamlib 
 * **HamQTH** and **QRZ.com callbook** integration 
 * DX cluster integration 
-* **LotW**, **eQSL**, **QRZ.com** and **Clublog** integration (**eQSL includes QSL pictures download**) 
-* **Secure Password Storage** for all services with password 
+* **LotW**, **eQSL**, **QRZ.com** ,**Clublog**, **HRDLog.net** integration (**eQSL includes QSL pictures download**) 
+* **Secure Password Storage** for all services with password or security token
 * **Online** and **Offline** map 
 * Club Member lookup
 * **CW Keyer Support** - [CWDaemon](https://cwdaemon.sourceforge.net/), [FLDigi](http://www.w1hkj.com/), Morse Over CAT, WinKey V2 compatible hardware
@@ -48,6 +48,7 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * Services
     * [[Clublog]]
     * [[eQSL]]
+    * [[HRDLog]]
     * [[LoTW]]
     * [[QRZ.com]]
 * [[Alerts]]
@@ -71,6 +72,7 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| 21/08/2023 | **QLog v0.27.0 Release**<br/>- Added [[HRDLog]] - Added HRDLog <br/>- Updated [[Initial Setup]] - Added HRDLog, Updated Rig Setting - Serial/Network Port Type<br/>- Updated [[External Sources]] - Added HRDLog source |
 | 30/07/2023 | **QLog v0.26.0 Release**<br/>- Updated [[Main Window]] - Added New QSO Area Layout chapter.<br/>- Updated [[Initial Setup]] - Added Web Lookup URL option.<br/>- Updated [[Main Window]] - Updated New QSO - Added behaviour of the spacebar press in Callsign field.<br>- Updated [[Shortcuts]] - Added Spacebar behavior in the New QSO Callsign Field |
 | 04/07/2023 | **QLog v0.25.0 Release**<br/>- Added [[QSO Export]] - a new page about QSO Exports<br/>- Updated [[Multi-language Support]] - added example of setting Linux/Windows<br/>- Updated [[Debug Log Level]] - Added ThreadID field in the Debug Message |
 | 16/06/2023 | **QLog v0.24.0 Release**<br/>- Bugfix release only - no WIKI change|

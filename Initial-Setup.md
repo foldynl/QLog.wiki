@@ -93,6 +93,7 @@ The Rigs Profile contains many parameters depend on a rig type (Serial/USB attac
 * **TX Offset** – Manually entered TX offset for the rig or transverter.
 * **Default PWR** – Manually entered a rig PWR value. Used in cases when a rig is disconnected or does not support "GET PWR" function
 * **Assigned CW Key** - the key profile that will be automatically connected when the rig will be connected. Keep in mind that there will be present only CW Key profiles that can be handled by selected rig model. Example: in case when rig does not support Morse over CAT then the profiles with such key model will be omitted. 
+* **Port Type** - some Rigs support a dual connection type (Serial/Network attached). QLog gives you the option to choose between these two connection types.
 * **Port** – Port definition depends on platform. For Windows, there is expected string in format COMx, where x is the number of the COM port (ex. COM1, COM2 etc.). For Linux, the full path to device must be defined (ex. /dev/ttyUSB0)
 * **Baudrate** – supported values are 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200
 * **Data Bits** – supported values are 5, 6, 7, 8
@@ -150,9 +151,11 @@ QLog can lookup a club membership. The operator can activate/deactivate clubs ba
 ## Sync
 <img src="https://foldynl.github.io/QLog/screens/sync.png" width="40%" height="40%">
 
-Using this tab, it is possible to set services such as [LoTW](https://lotw.arrl.org/lotwuser/default), [ClubLog](https://clublog.org/loginform.php), [eQSL](https://www.eqsl.cc/QSLCard/Home4G.cfm).
+Using this tab, it is possible to set services such as [LoTW](https://lotw.arrl.org/lotwuser/default), [ClubLog](https://clublog.org/loginform.php), [eQSL](https://www.eqsl.cc/QSLCard/Home4G.cfm), [QRZ.com](https://www.qrz.com/), [HRDLog](https://www.hrdlog.net/)
 
-Passwords and QRZ.com LogBook API are stored in a secure store. No plain text password is stored in configuration file:
+All passwords and QRZ.com LogBook API are stored in a secure store. No plain text password is stored in configuration file.
+
+It is possible to enable the On-AIR function for HRDLog. QLog sends the On-Air message to HRDLog every 1 minute if this feature is enabled and the Rig is connected.
 
 ## Bands
 <img src="https://foldynl.github.io/QLog/screens/bands.png" width="40%" height="40%">

@@ -12,6 +12,7 @@ QLog uses following external online sources
 | HamQTH             |                http://www.hamqth.com/xml.php                 | Online Callbook            |
 | Heatmap            |         https://foldynl.github.io/QLog/js/heatmap.js         | Online Map Heatmap library |
 | Heatmap            |     https://foldynl.github.io/QLog/js/leaflet-heatmap.js     | Online Map Heatmap library |
+| HRDLog.net         |                  https://robot.hrdlog.net/*                  | Online Log                 |
 | IOTA               |         https://foldynl.github.io/QLog/data/iota.csv         | IOTA LRefs                 |
 | Leafletjs          |                    https://leafletjs.com/                    | Online Maps Framework      |
 | LoTW               |        https://lotw.arrl.org/lotwuser/lotwreport.adi         | Online QSL / Log           |
@@ -41,5 +42,6 @@ External API Specifications
 | ClubLog | https://clublog.freshdesk.com/support/solutions/folders/100474 | ClubLog API Specification |
 | eQSL    |         https://www.eqsl.cc/QSLcard/Programming.cfm          | eQSL API Specification    |
 | HamQTH  |            https://www.hamqth.com/developers.php             | HamQTH API Specification  |
+| HRDLog  |    http://www.iw1qlh.net/projects/hrdlog/HRDLognet_4.pdf     | HRDLog API Specification  |
 | LoTW    | https://lotw.arrl.org/lotw-help/developer-query-qsos-qsls/?lang=en | LoTW API Specification    |
 | WSJTX   | https://sourceforge.net/p/wsjt/wsjtx/ci/master/tree/Network/NetworkMessage.hpp | UDP Message Specification |
