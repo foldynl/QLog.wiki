@@ -21,11 +21,15 @@ Antennas Rigs and Rotators profiles can be defined the same way as the Station p
 
 ### Antennas
 
-The Antennas Profile contains two basic parameters
+The Antennas Profile contains parameters below:
 
-1. **Profile Name**
+- **Profile Name**
 
-2. **User's antenna description** - free text
+- **User's antenna description** - free text
+
+- **Azimuth Beamwidth** - angular span of the main lobe of the antenna radiation pattern. QLog uses this parameter when plotting the antenna path on the online map. Valid range is 0° (unspecified) - 100°
+
+- **Azimuth Offset** - antennas can be configured with an Azimuth Offset, and QLog adjusts the  actual azimuth value based on the input from the rotator and azimuth offset (`real azimuth = rotator azimuth + offset`). Valid value range is -180° to 180°.
 
 ### CW Keyers
 
@@ -157,7 +161,16 @@ All passwords and QRZ.com LogBook API are stored in a secure store. No plain tex
 
 It is possible to enable the On-AIR function for HRDLog. QLog sends the On-Air message to HRDLog every 1 minute if this feature is enabled and the Rig is connected.
 
+## Chat
+
+<img src="https://foldynl.github.io/QLog/screens/chat_setting.png" width="40%" height="40%">
+
+QLog provides support for connecting to the Hamradio Chat server ON4KST. Within QLog, you can utilize a dedicated tab for configuring your username and password for this service (your account has to be created before configuration).
+
+**Security Notice:** QLog follows stringent security practices and securely stores all passwords, including those used for the ON4KST chat server. However, it's important to note that the ON4KST chat server employs a communication protocol that transmits passwords in plain text over an unencrypted channel. Therefore, it is strongly advised that you select a unique password for this service and refrain from using it for any other purpose.
+
 ## Bands
+
 <img src="https://foldynl.github.io/QLog/screens/bands.png" width="40%" height="40%">
 
 Tab shows all supported bands. The user can selectively enable or disable certain bands that will not be used. The band can be enabled/disabled by double clicking on the State value.

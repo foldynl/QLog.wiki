@@ -27,5 +27,5 @@ Color meaning is the same as it is described in [Main Window](https://github.com
 | Context Menu Field | Description                                                  |
 | ------------------ | ------------------------------------------------------------ |
 | Filter             | Spot Filtering - Modes, Bands, Continent, Membership, Spotter etc. |
-| Column Visibility  | Logbook column visibility setting                            |
+| Column Visibility  | Column visibility setting                                    |
 
