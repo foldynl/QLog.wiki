@@ -14,10 +14,12 @@ Let's describe the individual pane in detail.
 
 The primary chat pane serves as the central hub for displaying chat  messages received from the server. Messages within this pane are  distinguished by various colors, each indicating the message's purpose and source:
 
-- $$\color{cyan}{Cyan}$$ -  messages represent general messages sent by participants in the chat room.
-- $$\color{green}{Green}$$ - messages that mention your Callsign or originate from a user selected from the User List.
-- $$\color{red}{Red}$$ - Highlighted messages -  Highlighted messages, which meet specific conditions for emphasis (more about these conditions will be explained later).
-- $$\color{lightgray}{Light Gray}$$ - indicates messages you've sent.
+| Color | Description |
+|-------|-------------|
+|$$\color{cyan}{Cyan}$$| messages represent general messages sent by participants in the chat room.|
+|$$\color{green}{Green}$$| messages that mention your Callsign or originate from a user selected from the User List|
+|$$\color{red}{Red}$$| Highlighted messages, which meet specific conditions for emphasis (more about these conditions will be explained later)|
+|$$\color{lightgray}{Light Gray}$$| messages you've sent|
 
 To send a command or message to the chat, you can utilize the command  line field located at the bottom of the chat window. However, please  note that the `/chat` command is suppressed. To direct a  message to a specific Callsign, simply double-click the desired Callsign from the User List. The selected Callsign will appear at the start of  the command line, and all subsequent messages will be sent as `/cq selected_callsign message`."
 
