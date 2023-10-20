@@ -5,6 +5,7 @@ Currently following awards can be displayed:
 * DXCC
 * ITU Zones
 * WAC
+* WAS
 * WAZ
 * IOTA
 

@@ -19,3 +19,10 @@ set LANG=cs_CZ.UTF8
 qlog.exe
 ```
 
+Not only language but also date and time format and distance unit are controled by OS environment settings. If you wish to use a date and time format different from your  language's default, please refer to the following examples:
+
+Date in ISO format (YYYY-MM-DD):
+
+`LC_TIME=en_SE.UTF-8`
+
+The distance unit is controlled via `LC_MEASUREMENT`. All Non-metric units are in miles, and the metric unit is in km.

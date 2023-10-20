@@ -88,15 +88,21 @@ QLog can present Callsign information through a web browser (by clicking the `We
 
 ### New QSO Area Layout
 
-It is not possible to optimise the QSO input dialog for every situation in radio amateur life. Therefore, it is possible to partially adjust the presence and order of the quick input fields in the New QSO Area. This can be done using main manu ``Layout``→``Edit``, where it is possible to define different layouts.
+It is not possible to optimise the QSO input dialog for every situation in radio amateur life. Therefore, it is possible to partially adjust the presence and order of the quick input fields in the New QSO Area. This can be done using main menu ``Layout``→``Edit``, where it is possible to define different layouts.
 
-Currently, it is possible to adapt rows A and B as shown on the picture below.
+Currently, it is possible to adapt rows A and B as shown on the picture below
 
 ![Screenshot](https://foldynl.github.io/QLog/screens/newcontactlayout.png)
 
-If the field is hidden and gets a value from, for example, an external callbook, this field value will be saved in the log even though this field is not displayed.
+as well as Columns A, B and C of the QSO Detail Tab (Column C always contains three upper lines - `QSL Send Status`, `QSL Send Via` and `QSL via`)
 
-The layout with the name `Classic` is marked as the default layout, which is not editable.
+![Screenshot](https://foldynl.github.io/QLog/screens/newdetaillayout.png)
+
+If the field is hidden and gets a value from an external callbook, this field value will be saved in the log even though this field is not displayed.
+
+It is also possible to save current Main Window state, geometry and dark mode setting to the profile (`Layout` → `Save Arrangement`). To clear saved arrangement, edit the profile via ``Layout``→``Edit``.
+
+The layout named `Classic`' is designated as the default layout, and it  cannot be edited. Saving the arrangement for the `Classic` layout is not possible. If you wish to save your window arrangement, you must create a  new profile. If the profile does not have an arrangement saved, the last window arrangement will be used upon the next startup.
 
 ### Callsign Colors	
 

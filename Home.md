@@ -6,7 +6,7 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 
 ## Features
 
-* full ADIF import/export 
+* Customizable GUI
 * Rig and rotator control via Hamlib 
 * **HamQTH** and **QRZ.com callbook** integration 
 * DX cluster integration 
@@ -22,7 +22,6 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * Various station statistics 
 * Basic Awards support 
 * Custom QSO Filters 
-* Basic Satellite support 
 * **NO** ads, **NO** user tracking, **NO** hidden telemetry - simply free and open-source
 * SQLite back-end.
 
@@ -73,6 +72,7 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| 20/10/2023 | **QLog v0.29.0 Release**<br/>- Updated [[Awards]] - Added WAS<br/>- Updated [[Main Window]]] - Updated New QSO Area Layout chapter - Added Col A, B, C for QSO Detail Tab<br/>- Updated [[Multi-language Support]] - Added Time/Date format, Distance Unit (km/miles) setting |
 | 22/09/2023 | **QLog v0.28.0 Release**<br/>- Added [[Chat]] - Added Chat description <br/>- Updated [[Online Offline Maps]] - Added Chat Layer, Added Double-click event for IBP layer<br/>- Updated [[Rotator]] - Antenna Azimuth offset and Antenna Azimuth Beamwidth setting description <br/>- Updated [[Initial-Setup]] - Added Antenna Azimuth and Azimuth Beamwidth to Antenna Profile, Chat Setting<br/>- Updated [[QSO Detail]] - Added details about QSL Management workflows. |
 | 21/08/2023 | **QLog v0.27.0 Release**<br/>- Added [[HRDLog]] - Added HRDLog <br/>- Updated [[Initial Setup]] - Added HRDLog, Updated Rig Setting - Serial/Network Port Type<br/>- Updated [[External Sources]] - Added HRDLog source |
 | 30/07/2023 | **QLog v0.26.0 Release**<br/>- Updated [[Main Window]] - Added New QSO Area Layout chapter.<br/>- Updated [[Initial Setup]] - Added Web Lookup URL option.<br/>- Updated [[Main Window]] - Updated New QSO - Added behaviour of the spacebar press in Callsign field.<br>- Updated [[Shortcuts]] - Added Spacebar behavior in the New QSO Callsign Field |
