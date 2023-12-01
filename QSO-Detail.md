@@ -46,7 +46,7 @@ In the QSL tab, the operator can change or view paper QSL cards, Lotw QSL confir
 
 #### Paper QSL Workflow
 
-If an operator has a scanned QSL card, it is possible to import the  image file into QLog by pressing the `Manage QSL Card` button. QLog will then copy the source file from the source folder to its own folder,  which is defined in `Settings` → `Sync & QSL` → `Paper QSL`. If the  QSL file is imported, it is possible to view the file by pressing the  `Open` button or delete it by pressing `Remove`. QLog uses the default  viewer for a given file depending on the file extension and OS settings.
+If an operator has a scanned QSL card, they can import the image file  into QLog by pressing the `Manage QSL Card` button. QLog then imports  the file into its database. Once the QSL file is imported, users can view it by pressing the `Open` button or delete it by pressing  `Remove`. QLog uses the default  viewer for a given file depending on the file extension and OS settings.
 
 #### LoTW QSL Workflow
 
@@ -56,6 +56,6 @@ An operator can only see whether the LoTW Confirmation was already received and 
 
 Similar to how an operator can view Paper QSL cards,  operator can also view eQSL cards in QLog. To do this, simply click the `Show QSL Card` button.
 
-When you click this button, QLog will check if the corresponding image file for the QSL card is already saved in the designated QSL card folder, which is defined in `Settings` → `Sync & QSL` → `eQSL` → `Save QSLs to`. If the file is already in the folder, QLog will show the image using a default image viewer.
+When you click this button, QLog checks if the corresponding image file for the QSL card is already saved in the database. If the file is already in the database, QLog displays the image using a default image viewer.
 
-If the file isn't in the folder, QLog will download the image from the eQSL server, save it to the folder, and then open it via a default image viewer.
+If the file isn't in the database, QLog downloads the image from the eQSL server, imports it into its own database, and then opens it via a default image viewer.
