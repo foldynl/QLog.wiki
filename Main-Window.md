@@ -65,11 +65,21 @@ An user can insert many QSO parameters (``Details`` Tab). Some of them are compu
 
 QSO time can be manually started by pressing ![](https://foldynl.github.io/QLog/screens/play.svg) or stopped by pressing ![](https://foldynl.github.io/QLog/screens/stop.svg). Time is automatically started when `RSTs` is focused. The time can be restarted by pressing `F8` (or stopped by `F9`). Time-off is flashing green when QSO Time is running.
 
-QLog allows seamless navigation between individual fields  within the main window by utilizing the tab bar. Additionally, a feature enhances the user experience: when the operator  presses a spacebar in the Callsign field, the application automatically  shifts the focus to the first field following the RSTr field.
+QLog allows seamless navigation between individual fields  within the main window by utilizing the tab bar. Additionally, a feature enhances the user experience: when the operator  presses a `Spacebar` in the Callsign field, the application automatically  shifts the focus to the first field following the RSTr field. If the QSO timer is active, you can save the QSO data by pressing either `Enter` or `CTRL + s`. However, it's not possible to use `Enter` for saving the QSO in the POTA, SOTA, and WWFT fields, as `Enter` serves a different purpose in these fields.
 
-If `POTA`, `SOTA` or `WWFF` is entered then QLog fill/replace current QTH and Locator by `POTA`, `SOTA` or `WWFF `information. Focusing the given field and pressing enter, the `QTH` and `Locator` data are used from the xOTA program definition. If there is both `POTA` and `SOTA` or `WWFF` for one connection, pressing enter in the corresponding field will use the given QTH or locator. In case of `SOTA` field, QLog shows and stores an altitude (if the altitude is available).
+The Callsign's `Enter` has two modes. The first mode is activated when a Callbook search is active (`File`→`Setting` → `Callbook` and icon ![](https://foldynl.github.io/QLog/screens/search-globe_green.svg) is shown above the Callsign field). In this scenario, pressing `Enter` in the Callsign field signifies "start searching in the Callbook." The second mode is applicable when Callbook search is inactive (![](https://foldynl.github.io/QLog/screens/search-globe_red.svg)). In this case, pressing `Enter` saves the QSO. The first mode is useful if you want to quickly search for a Callsign in the active Callbook. On the other hand, the second mode is beneficial in situations where the speed of saving the QSO (especially in a pileup) takes precedence over obtaining information about DX. 
 
-The ``SAT`` Tab is active only in case when Propagation mode is set to “SATELLITE”. An user can define the name of SAT and used mode.
+If `POTA`, `SOTA` or `WWFF` is entered (`Enter` is pressed) then QLog fill/replace current QTH and Locator by `POTA`, `SOTA` or `WWFF `information. Focusing the given field and pressing enter, the `QTH` and `Locator` data are used from the xOTA definition. If there is both `POTA` and `SOTA` or `WWFF` for one connection, pressing enter in the corresponding field will use the given QTH or locator. In case of `SOTA` field, QLog shows and stores an altitude (if the altitude is available).
+
+Let's summarise the navigation and saving procedure
+
+* Press `CTRL + s` always saves the QSO
+* if Callsign field is focused
+  * Press `Spacebar`  to focus the first field following the RSTr field.
+  * If Callbook search is active ![](https://foldynl.github.io/QLog/screens/search-globe_green.svg) then press `Enter` to "start searching in the Callbook".
+  * If Callbook is inactive ![](https://foldynl.github.io/QLog/screens/search-globe_red.svg) then press `Enter` to save the QSO.
+* If `POTA`, `SOTA` or `WWFF` field is focused, press `Enter` to fill information from POTA, SOTA or WWFF directories.
+* If focus is on other fields, press `Enter` save the QSO.
 
 ``DXCC`` Tab shows DXCC information related to the current callsign.
 

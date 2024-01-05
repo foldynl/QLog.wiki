@@ -6,7 +6,7 @@ Currently, QLog supports listed shortcuts
 | CTRL + N, Esc, Alt + N, Alt + W | Clear Current QSO Fields      |
 | CTRL + E  | Edit QSO Field      |
 | CTRL + M  | Add mark to `Bandmap`    |
-| CTRL + S      | Save Current QSO      |
+| CTRL + S (alt. `Enter`) | Save Current QSO      |
 | CTRL + Q      | Quit    |
 | CTRL + Mouse Wheel | `Bandmap` and `DX Cluster Console`: Zooming |
 | ALT + \ | PTT (must be enabled `Rig Features`: `PTT State`) |
