@@ -62,7 +62,7 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * [[Multi-language Support]]
 * [[Notifications]]
 
-## Wiki Changelog
+## Changelog
 
 This table summaries all changes in QLog wiki.
 
