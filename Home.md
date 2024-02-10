@@ -7,10 +7,11 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 ## Features
 
 * Customizable GUI
-* Rig and rotator control via Hamlib 
-* **HamQTH** and **QRZ.com callbook** integration 
+* Rig control via [Hamlib](https://hamlib.github.io/), [Omnirig v1](https://www.dxatlas.com/omnirig/)  (Windows only), [Omnirig v2](https://www.hb9ryz.ch/omnirig/)  (Windows only)
+* Rotator control via  [Hamlib](https://hamlib.github.io/)
+* [HamQTH](https://www.hamqth.com/) and [QRZ.com](https://www.qrz.com/) callbooks integration 
 * DX cluster integration 
-* **LotW**, **eQSL**, **QRZ.com** ,**Clublog**, **HRDLog.net**, **ON4KST Chat** integration (**eQSL includes QSL pictures download**) 
+* [LotW](https://lotw.arrl.org/lotwuser/default), [eQSL](https://www.eqsl.cc/qslcard/Index.cfm),  [QRZ.com](https://www.qrz.com/)  ,[Clublog](https://clublog.org/), [HRDLog.net](https://www.hrdlog.net/), [ON4KST](http://www.on4kst.com/chat/start.php) Chat integration (eQSL includes QSL pictures download) 
 * **Secure Password Storage** for all services with password or security token
 * **Online** and **Offline** map 
 * Club Member lookup
@@ -24,11 +25,6 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * Custom QSO Filters 
 * **NO** ads, **NO** user tracking, **NO** hidden telemetry - simply free and open-source
 * SQLite back-end.
-
-## Supported Languages
-* English
-* Czech
-* German
 
 ## Content
 
@@ -72,6 +68,7 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| x/2/2024 | **QLog v0.32.0 Release**<br/>- Updated [[Clublog]] - Added Real-time Upload, added Real-time limitation description, added Clear and Re-upload option, changed Upload callsign setting <br/>- Updated [[Installation]] - Updated supported Rig interfaces<br/>- Updated [[Initial-Setup]] - Added Rig Interfaces Omnirig v1 and v2 |
 | 5/1/2024 | **QLog v0.31.0 Release**<br/>- Updated [[Online/Offline Maps]] - IBP double-click tunes frequency and switch mode to CW <br/>- Updated [[DX Cluster]] - Changed connect string to form `username@server:port`<br/>- Updated [[DX Cluster]] - Added Clear and Keep Spots items to the context menu<br/>- Updated [[DX Cluster]] - Added password support description<br/>- Updated [[eQSL]] - Change QSL image storage.<br/>- Updated [[Main Window]] - Added description to New QSO chapter how to save QSO by pressing `Enter` |
 | 1/12/2023 | **QLog v0.30.0 Release**<br/>- Updated [[Awards]] - Added WPX<br/>- Updated [[Installation]] - Added Flatpak package repository, Added qmake parameters `PTHREADINCLUDEPATH` and `PTHREADLIBPATH`<br/>- Updated [[Multi-language Support]] - Added Support for dynamic i18n file load.<br/>- Updated [[QSO Detail]] - Newly QSL files are imported to database. Local filesystem is no longer in use. All old QSL files are migrated from filesystem to database during upgrade phase. |
 | 20/10/2023 | **QLog v0.29.0 Release**<br/>- Updated [[Awards]] - Added WAS<br/>- Updated [[Main Window]] - Updated New QSO Area Layout chapter - Added Col A, B, C for QSO Detail Tab<br/>- Updated [[Multi-language Support]] - Added Time/Date format, Distance Unit (km/miles) setting |

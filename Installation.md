@@ -11,6 +11,8 @@
 
 ### Supported Rigs
 * all supported by [Hamlib](https://hamlib.github.io/)
+* all supported by [Omnirig v1](https://www.dxatlas.com/omnirig/) (Windows only)
+* all supported by [Omnirig v2](https://www.hb9ryz.ch/omnirig/) (Windows only)
 
 ### Supported Rotators
 * all supported by [Hamlib](https://hamlib.github.io/)
@@ -57,6 +59,8 @@
 **Prerequisites**
 
 - Installed [TQSL](http://www.arrl.org/tqsl-download) (Optional)
+- Installed [Omnirig v1](https://www.dxatlas.com/omnirig/) (Optional)
+- Installed [Omnirig v2](https://www.hb9ryz.ch/omnirig/) (Optional)
 
 **WIN64** Installation .exe packages are available via GitHub [Releases](https://github.com/foldynl/QLog/releases/latest).
 

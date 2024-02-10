@@ -88,7 +88,13 @@ Key macro example:
 
 ### Rigs
 
-The Rigs Profile contains many parameters depend on a rig type (Serial/USB attached or Network attached)
+The Rigs Profile contains many parameters depend on a rig type (Serial/USB attached, Network attached or Special Attached).
+
+it is possible to choose the type of interface from these options.
+
+* **[Hamlib](https://github.com/Hamlib/Hamlib/releases)** - Windows/MacOS: distributed with QLog package, Linux: must be installed from an external source or package
+* **[Omnirig v1](https://www.dxatlas.com/omnirig/)** - only Windows; must be installed from an external source.
+* **[Omnirig v2](https://www.hb9ryz.ch/omnirig/)** - only Windows; must be installed from an external source.
 
 **Serial/USB attached devices** are defined by:
 
