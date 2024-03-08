@@ -13,6 +13,7 @@
 * all supported by [Hamlib](https://hamlib.github.io/)
 * all supported by [Omnirig v1](https://www.dxatlas.com/omnirig/) (Windows only)
 * all supported by [Omnirig v2](https://www.hb9ryz.ch/omnirig/) (Windows only)
+* all supported by [TCI](https://eesdr.com/en/)
 
 ### Supported Rotators
 * all supported by [Hamlib](https://hamlib.github.io/)
@@ -105,15 +106,15 @@ C:/Qt/6.4.1/msvc2019_64/bin/qmake.exe C:\Users\devel\development\QLog\QLog.pro -
 
 for Debian:
 
-`sudo apt-get -y install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools libsqlite3-dev libhamlib++-dev libqt5charts5-dev qttools5-dev-tools libqt5keychain1 qt5keychain-dev qtwebengine5-dev build-essential libqt5serialport5-devpkg-config`
+`sudo apt-get -y install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools libsqlite3-dev libhamlib++-dev libqt5charts5-dev qttools5-dev-tools libqt5keychain1 qt5keychain-dev qtwebengine5-dev build-essential libqt5serialport5-devpkg-config libqt5websockets5-dev`
 
 for Debian (QT6):
 
-`sudo apt-get -y install libhamlib-dev build-essential pkg-config qt6-base-dev qtkeychain-qt6-dev qt6-webengine-dev libqt6charts6-dev libqt6serialport6-dev libqt6webenginecore6-bin libqt6svg6-dev libgl-dev`
+`sudo apt-get -y install libhamlib-dev build-essential pkg-config qt6-base-dev qtkeychain-qt6-dev qt6-webengine-dev libqt6charts6-dev libqt6serialport6-dev libqt6webenginecore6-bin libqt6svg6-dev libgl-dev libqt6websockets6-dev`
 
 for Fedora:
 
-`dnf install qt5-qtbase-devel qt5-qtwebengine-devel qt5-qtcharts-devel hamlib-devel qtkeychain-qt5-devel qt5-qtserialport-devel pkg-config`
+`dnf install qt5-qtbase-devel qt5-qtwebengine-devel qt5-qtcharts-devel hamlib-devel qtkeychain-qt5-devel qt5-qtserialport-devel pkg-config qt5-qtwebsockets-devel libsqlite3x-devel`
 
 for all:
 
@@ -144,6 +145,9 @@ for all:
 **Prerequisites**
 
 * Visual Studio 2019
+* QT with source codes
+* Omnirig v1 and v2
+* qtkeychain package (via vcpkg)
 
 To be honest, It is not easy to compile it under Windows but it is possible.
 

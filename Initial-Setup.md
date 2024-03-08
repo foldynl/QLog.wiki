@@ -92,9 +92,10 @@ The Rigs Profile contains many parameters depend on a rig type (Serial/USB attac
 
 it is possible to choose the type of interface from these options.
 
-* **[Hamlib](https://github.com/Hamlib/Hamlib/releases)** - Windows/MacOS: distributed with QLog package, Linux: must be installed from an external source or package
+* **[Hamlib](https://github.com/Hamlib/Hamlib/releases)** - Windows: distributed with QLog package, Linux: must be installed from an external source or package
 * **[Omnirig v1](https://www.dxatlas.com/omnirig/)** - only Windows; must be installed from an external source.
 * **[Omnirig v2](https://www.hb9ryz.ch/omnirig/)** - only Windows; must be installed from an external source.
+* **[TCI](https://eesdr.com/en/)** - network interface
 
 **Serial/USB attached devices** are defined by:
 
@@ -130,6 +131,7 @@ The operator can defined which **Rig features** can be use by QLog if the rig is
 - **RX Offset (RIT)** - QLog gets RX Offset (RIT)
 - **CW Key Speed** - QLog gets an Internal Rig CW Key speed from the rig - it is used when Morse Over CAT is used as a keyer.
 - **CW Speed Sync** - QLog syncs CW Speed with Rig. This synchronisation can be used if, for example, Winkey2 is connected to a Rig and the Rig (eg K3X) has a build-in key. Then operators can begin QSO via Winkey2 or QLog CW Console and finish it via  build-in key in the same CW Key speed. This option is not available, when CW Key is Morse over CAT or Rig does not support "Set CW Speed" function.
+- **DX Spots to Rig** - Available only for TCI Rig. Filtered DX Spots are sent to Rig
 
 QLog automatically change the setting capabilities based on the device type which is defined inside the HamLib. 
 
