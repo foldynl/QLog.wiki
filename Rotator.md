@@ -6,4 +6,6 @@ The map can show two needles. The Fuchsia color means the final angle, the Orang
 
 The operator can define own direction via 4 user-defined buttons. The button directions are defined in `Settings`→ `Equipment`→`Rotator`. The  fifth button contains the direction to the current QSO.
 
-QLog recalculates azimuth based on the current antenna azimuth offset. This  Antenna azimuth offset can be specified individually for each antenna in its profile (via  `Settings`→ `Antrennas`)
+Azimuth can be entered not only numerically via the input line, but also by clicking on the map itself.
+
+QLog recalculates azimuth based on the current antenna azimuth offset. This  Antenna azimuth offset can be specified individually for each antenna in its profile (via  `Settings`→ `Antennas`)

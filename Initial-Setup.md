@@ -86,6 +86,8 @@ Key macro example:
 
 **Notes**: Prosigns are not supported now.
 
+**Important:** In the case of Rigs connected via Hamlib, it may happen that messages will be truncated due to internal Hamlib limitation. Unfortunately, each rig defined in Hamlib has a different maximum message length, which cannot be informed in advance. QLog has no way to inform about this length
+
 ### Rigs
 
 The Rigs Profile contains many parameters depend on a rig type (Serial/USB attached, Network attached or Special Attached).
