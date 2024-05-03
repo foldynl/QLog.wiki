@@ -8,7 +8,7 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 
 * Customizable GUI
 * Rig control via [Hamlib](https://hamlib.github.io/), [Omnirig v1](https://www.dxatlas.com/omnirig/)  (Windows only), [Omnirig v2](https://www.hb9ryz.ch/omnirig/)  (Windows only), [TCI](https://eesdr.com/en/)
-* Rotator control via  [Hamlib](https://hamlib.github.io/)
+* Rotator control via  [Hamlib](https://hamlib.github.io/), [PSTRotator](https://pstrotator.com/) 
 * [HamQTH](https://www.hamqth.com/) and [QRZ.com](https://www.qrz.com/) callbooks integration 
 * DX cluster integration 
 * [LotW](https://lotw.arrl.org/lotwuser/default), [eQSL](https://www.eqsl.cc/qslcard/Index.cfm),  [QRZ.com](https://www.qrz.com/)  ,[Clublog](https://clublog.org/), [HRDLog.net](https://www.hrdlog.net/), [ON4KST](http://www.on4kst.com/chat/start.php) Chat integration (eQSL includes QSL pictures download) 
@@ -68,6 +68,7 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| xx/5/2024 | **QLog v0.35.0 Release**<br/>- Updated [[Initial-Setup]] - Added Rotator Interface PSTRotator<br/>- Updated [[Band Map]] - Added Blue bar to identify tuned mode inside the band. Callsign tooltip shows Callsign, Frequency, Mode, Comments<br/>- Updated [[CW Console]] - Word/Whole mode; Added note about text message length limit<br/>- Updated [[Autobackup]] - Added location of DB file and configuration file.<br/>- Updated [[Initial-Setup]] - Added ITU, CQZ to Station Profile |
 | 25/3/2024 | **QLog v0.34.0 Release**<br/>- Updated [[Rotator]] - Added Azimuth by Clicking, Short/Long Path Button<br/>- Updated [[Initial-Setup]] - Added chapter about `Morse over CAT`  message length limitation. |
 | 8/3/2024 | **QLog v0.33.0 Release**<br/>- Updated [[Initial-Setup]] - Added Rig Interfaces TCI <br/>- Updated [[Installation]] - Updated supported Rig interfaces and libs<br/>- Updated [[Main Window]]] - Updated description to New QSO chapter how to save QSO by pressing `Enter` - temporary paused Callbook search. |
 | 10/2/2024 | **QLog v0.32.0 Release**<br/>- Updated [[Clublog]] - Added Real-time Upload, added Real-time limitation description, added Clear and Re-upload option, changed Upload callsign setting <br/>- Updated [[Installation]] - Updated supported Rig interfaces<br/>- Updated [[Initial-Setup]] - Added Rig Interfaces Omnirig v1 and v2 |

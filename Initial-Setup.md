@@ -3,7 +3,7 @@
 If the program is started for the first time, the user is automatically redirected to the `Settings` dialog where at least one Station profile must be filled. This is done in the next steps:
 * fill in the **Profile Name**
 * fill in the **Callsign**
-* fill in **Gridsquare**
+* fill in **ITU**, **CQZ** and **Gridsquare**
 * the rest of fields are optional
 * Press the **Add** button to enter your first profile.
 
@@ -140,6 +140,11 @@ QLog automatically change the setting capabilities based on the device type whic
 ### Rotators
 
 The Rotators Profile contains many parameters depend on a rotator type (Serial/USB attached or Network attached). The same way is in cases of Rig, the Rotator profile is defined.
+
+It is possible to choose the type of interface from these options.
+
+* **[Hamlib](https://github.com/Hamlib/Hamlib/releases)** - Windows: distributed with QLog package, Linux: must be installed from an external source or package
+* **[PTSRotator](https://pstrotator.com/)** - Network UDP connection is supported.
 
 The operator can define user-defined button to pre-defined directions.
 

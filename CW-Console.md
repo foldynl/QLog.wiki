@@ -5,15 +5,22 @@ The `CW Console` helps the operator during CW operation. Basic operations, such 
 The main window contains two sub-windows:
 
 1) The window where **the sent CW text** is shown
-2) The window where **the echoed CW text** is show. This window is active only in case when a connected keyer support "Echo" chars (currently only WinKey)
+2) The window where **the echoed CW text** is show. This window is active only in case when a connected keyer supports "Echo" chars (currently only WinKey)
 
 The operator can define CW Keyer profiles that can be switched via a combo box in the upper left corner. Next to this combo box is a combo box used to select currently used shortcuts profile. Both profiles can be defined via `Settings` → `Equipment` →`CW Keyers`.
 
+CW text can be sent in various modes: 
+
+1.  Sending <b>words</b> individually (separated by spaces) or sending the entire text as a <b>whole</b> (separated by a new line).
+2. Using the **shortcuts**. Shortcuts always send the entire message at once; word-mode is ignored
+
+**Please note** that the capacity for sending CW is limited by the buffer space, which varies depending on the keyer type and the model of your rig. Pasting excessively long text could overflow the CW keyer buffer,  particularly observed with Morse Over Cat (Hamlib), especially when text length varies greatly based on rig type. This may lead to message  truncation. Hence, when using Hamlib, it's advisable to avoid sending  lengthy texts or consecutive strings of many words.
+
 In addition to shortcuts F1 to F7, shortcuts are also defined for quickly switching the shortcuts profiles and adjusting the CW speed. Detailed description in the section [[Shortcuts]].
 
-Button `Halt` immediately stops CW sending (if it is supported by the connected keyer firmware or in case of Morse over CAT, HAMLib is 4.x and newer). 
+The `Halt` button immediately stops CW sending (if it is supported by the connected keyer firmware or in case of Morse over CAT, HAMLib is 4.x and newer). 
 
-Button `Clear` clears both (send/echoed) consoles.
+The `Clear` button clears both (send/echoed) consoles.
 
 Keyer can be connected/disconnected the same way as a common rig via main menu `Equipment` → `Connect CW Keyer` or you can associate a rig to selected keyer in `Settings` →`Rigs`. This means a selecting and autoconnect of the assigned keyer when rig is connected.
 
