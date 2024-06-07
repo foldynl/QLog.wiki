@@ -1,6 +1,6 @@
 # QLog - Hamradio Logbook
 
-QLog is an Amateur Radio logging application for Linux, Windows and Mac OS. It is based on the Qt framework and uses SQLite as database back-end.
+QLog is an Amateur Radio logging application for Linux, Windows. It is based on the Qt framework and uses SQLite as database back-end.
 
 QLog aims to be as simple as possible, but to provide everything the operator expects from the log. This log is not currently focused on contests.
 
@@ -68,7 +68,8 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
-| xx/5/2024 | **QLog v0.35.0 Release**<br/>- Updated [[Initial-Setup]] - Added Rotator Interface PSTRotator<br/>- Updated [[Band Map]] - Added Blue bar to identify tuned mode inside the band. Callsign tooltip shows Callsign, Frequency, Mode, Comments<br/>- Updated [[CW Console]] - Word/Whole mode; Added note about text message length limit<br/>- Updated [[Autobackup]] - Added location of DB file and configuration file.<br/>- Updated [[Initial-Setup]] - Added ITU, CQZ to Station Profile |
+| 7/6/2024 | **QLog v0.36.0 Release**<br/>- Updated [[Initial-Setup]] - Updated Bands screenshot<br/>- Updated [[Installation]] - MacOS is marked as an experimental - only for developers<br/>- Updated [[Shortcuts]] - Added PgUp/Dn for band switching.<br/>- Updated [[WSJTX]] - Added that ADIF log messages are supported<br/>- Updated [[Autobackup]] - Added Linux Flatpak paths |
+| 3/5/2024 | **QLog v0.35.0 Release**<br/>- Updated [[Initial-Setup]] - Added Rotator Interface PSTRotator<br/>- Updated [[Band Map]] - Added Blue bar to identify tuned mode inside the band. Callsign tooltip shows Callsign, Frequency, Mode, Comments<br/>- Updated [[CW Console]] - Word/Whole mode; Added note about text message length limit<br/>- Updated [[Autobackup]] - Added location of DB file and configuration file.<br/>- Updated [[Initial-Setup]] - Added ITU, CQZ to Station Profile |
 | 25/3/2024 | **QLog v0.34.0 Release**<br/>- Updated [[Rotator]] - Added Azimuth by Clicking, Short/Long Path Button<br/>- Updated [[Initial-Setup]] - Added chapter about `Morse over CAT`  message length limitation. |
 | 8/3/2024 | **QLog v0.33.0 Release**<br/>- Updated [[Initial-Setup]] - Added Rig Interfaces TCI <br/>- Updated [[Installation]] - Updated supported Rig interfaces and libs<br/>- Updated [[Main Window]]] - Updated description to New QSO chapter how to save QSO by pressing `Enter` - temporary paused Callbook search. |
 | 10/2/2024 | **QLog v0.32.0 Release**<br/>- Updated [[Clublog]] - Added Real-time Upload, added Real-time limitation description, added Clear and Re-upload option, changed Upload callsign setting <br/>- Updated [[Installation]] - Updated supported Rig interfaces<br/>- Updated [[Initial-Setup]] - Added Rig Interfaces Omnirig v1 and v2 |

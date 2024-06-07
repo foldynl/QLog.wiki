@@ -5,9 +5,9 @@
 * Serial/USB or network connection if radio control is used
 
 ### Supported OS
-* Windows 10 (64bit)
 * Linux
-* MacOS
+* Windows 10 (64bit)
+* MacOS (experimental - only for developers)
 
 ### Supported Rigs
 * all supported by [Hamlib](https://hamlib.github.io/)
@@ -67,11 +67,7 @@
 
 ### MacOS
 
-**Prerequisites**
-
-- Installed [TQSL](http://www.arrl.org/tqsl-download) (Optional)
-
-**DMG package** is available via GitHub [Releases](https://github.com/foldynl/QLog/releases/latest)
+Official support ended. Only for developers.
 
 ## Installation Steps - Developers
 
@@ -169,8 +165,6 @@ xcode-select --install
 
 **N.B.:** This command doesn't install Xcode itself, however It will take some time to download and
  install the tools anyway.
-
-
 
 ##### MacOS build
 

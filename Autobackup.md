@@ -1,6 +1,7 @@
 QLog automatically exports the full log to the ADX file before each run. The ADX file is exported to directories:
 
 * **Linux** - `$HOME/.local/share/hamradio/QLog`
+* **Linux - flatpak** - `$HOME/.var/app/io.github.foldynl.QLog/data/hamradio/QLog`
 * **Windows** - `C:/Users/<USER>/AppData/Local/hamradio/QLog`
 * **MacOS** - `$HOME/library/Application support/hamradio/qlog`
 
@@ -12,12 +13,14 @@ Old backup files are delete automatically based on following rules:
 QLog Database is located:
 
 * **Linux** - `$HOME/.local/share/hamradio/QLog`
+* **Linux - flatpak** - `$HOME/.var/app/io.github.foldynl.QLog/data/hamradio/QLog`
 * **Windows** - `C:/Users/<USER>/AppData/Local/hamradio/QLog`
 * **MacOS** - `$HOME/library/Application support/hamradio/qlog`
 
 QLog Internal Settings:
 
 * **Linux** - `$HOME/.config/hamradio/QLog.conf`
+* **Linux - flatpak** - `$HOME/.var/app/io.github.foldynl.QLog/config/hamradio/QLog.conf`
 * **Windows** - in Windows Registry
 * **MacOS** - `$HOME/Library/Preferences/com.hamradio.qlog.plist`
 

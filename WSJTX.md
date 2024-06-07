@@ -6,7 +6,9 @@ The window shows only stations which are calling CQ and then show their activiti
 
 Stations in grey are the stations which were received in previous period.
 
-The operator can double-click the station and QLog will tune the station with WSJTX interface (must be enabled WSJTX `File` → `Settings` → `Reporting` → `Accept UDP Requests`)
+The operator can double-click the station and QLog will tune the station with WSJTX interface (must be enabled WSJTX `File` → `Settings` → `Reporting` → `Accept UDP Requests`). 
+
+The receiving of ADIF formatted log messages is also supported. For some applications, this type of logging needs to be turned on explicitly in the applications (JTDX etc.)
 
 Each column can be moved by the operator to the order based on preferences. This column layout is saved for future use. Operator only needs to drag the column and move it to the desired position.
 

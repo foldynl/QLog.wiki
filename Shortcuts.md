@@ -9,6 +9,8 @@ Currently, QLog supports listed shortcuts
 | CTRL + S (alt. `Enter`) | Save Current QSO      |
 | CTRL + Q      | Quit    |
 | CTRL + Mouse Wheel | `Bandmap` and `DX Cluster Console`: Zooming |
+| CTR + PgUp/PgDn | Switch the band for the connected rig. |
+| PgUp/PgDn | All frequency inputs: Switch the band |
 | ALT + \ | PTT (must be enabled `Rig Features`: `PTT State`) |
 | ALT + Return | Use callsign from the Callsign Whisperer |
 | ALT + LEFT/RIGHT ARROW | Change CW Pre-defined shortcuts profile |
