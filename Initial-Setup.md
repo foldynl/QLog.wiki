@@ -209,3 +209,14 @@ Tab allows to defined a listen Port for WSJTX incoming messages or whether QLog 
 It is also possible to enable/disable Multicast type connection. In case of enabled Multicast, it is needed to specify a valid [Mutlicast address](https://en.wikipedia.org/wiki/Multicast_address) and Time-to-Live ([TTL](https://en.wikipedia.org/wiki/Time_to_live)) value. Multicast is sent/received via all available network multicast-capable interfaces. Keep in mind that on some Linux systems it may be necessary to enable multicast on the loop-back network interface.
 
 An user can also define a list of IP addresses to which the QLog's Notification will be sent. More about the QLog's Notification in section [[Notifications]].
+
+## Shortcuts
+
+An user can modify the Keyboard Shortcuts. QLog has two groups of keyboard shortcuts:
+
+1. **Fixed Keyboard Shortcuts**: These keyboard shortcuts are statically assigned and cannot be changed (list of the fixed [[Shortcuts]]).
+2. **Changeable Keyboard Shortcuts**: These keyboard shortcuts can be modified in the Settings menu.
+
+<img src="https://foldynl.github.io/QLog/screens/shortcutseditor.png" width="40%" height="40%">
+
+The recording of the shortcut is initiated when the Shortcut column receives focus and ends one second after the user releases the last key. QLog checks if the new shortcut is not in conflict with an already used shortcut or fixed shortcuts. If a conflict is detected, the new shortcut is not applied.

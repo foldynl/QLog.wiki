@@ -10,7 +10,7 @@ The blue bar next to each frequency indicates the selected operating  mode and i
 
 <img src="https://foldynl.github.io/QLog/screens/bandmap.png" width="25%" height="25%">
 
-If the operator double-clicks on the callsign then QLog "tunes" the frequency.
+If the operator clicks on the callsign then QLog "tunes" the frequency.
 
 The callsign's tooltip contains Callsign, Frequency, Mode and DX Cluster comment - if a mouse position is on a callsign then the tooltip is shown.
 

@@ -5,6 +5,7 @@ Currently, following languages are implemented:
 * English
 * Czech
 * German
+* Spanish
 
 The language can also be set manually via OS's locales or input parameters. An example below shows, how the language can be changed manually via Linux OS environment setting:
 

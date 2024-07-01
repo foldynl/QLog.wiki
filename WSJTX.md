@@ -10,7 +10,7 @@ The operator can double-click the station and QLog will tune the station with WS
 
 The receiving of ADIF formatted log messages is also supported. For some applications, this type of logging needs to be turned on explicitly in the applications (JTDX etc.)
 
-Each column can be moved by the operator to the order based on preferences. This column layout is saved for future use. Operator only needs to drag the column and move it to the desired position.
+Each column can be moved by the operator to the order based on preferences. This column layout is saved for future use. Operator only needs to drag the column and move it to the desired position. Columns are sorted according to the user's preference. The default setting is to sort by time. 
 
 Color meaning is the same as it is described in [[Main Window]].
 

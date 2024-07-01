@@ -5,7 +5,7 @@ QLog uses following external online sources
 | ------------------ | :----------------------------------------------------------: | -------------------------- |
 | Aurora             | https://services.swpc.noaa.gov/json/ovation_aurora_latest.json | Online Map Aurora data     |
 | Clublog            |                    https://clublog.org/*                     | Online Log                 |
-| DXCC Entities      |           http://www.country-files.com/cty/cty.csv           | CTY file                   |
+| DXCC Entities      |         https://www.country-files.com/bigcty/cty.csv         | CTY file                   |
 | eQSL               |                https://www.eQSL.cc/qslcard/*                 | Online QSLs                |
 | Grayline           |     https://unpkg.com/@joergdietrich/leaflet.terminator      | Online Map Grayline        |
 | Grids              | https://foldynl.github.io/QLog/js/L.MaidenheadConfWorked.js  | Online Map Grids           |
