@@ -85,7 +85,9 @@ TRANSLATIONS = i18n/qlog_cs.ts \
 
 3. Generate the Translation Source File. Run `lupdate` to generate `.ts` file in the `i18n` directory.
 
-```lupdate -no-obsolete QLog.pro```
+```
+lupdate -no-obsolete QLog.pro
+```
 
 4. Translate the newly created `ts.` in Qt Linguist
 5. Test your translation file. Generate `.qm` file via Qt Linguist (`File` → `Release As...`). Then start QLog with an input parameter `-t <path/QM-filename>`
