@@ -1,3 +1,3 @@
-It is a very simple window that displays the profile image retrieved from the active callbook ([HamQTH](https://www.hamqth.com/) or [QRZ.com](https://www.qrz.com/)). In the case of the QRZ callbook, a minimum XML [subscription](https://shop.qrz.com/collections/subscriptions) is required. For HamQTH, only registration is needed. This requirement comes from the respective callbook.
+It is a very simple window that displays the profile image retrieved from the active callbook ([HamQTH](https://www.hamqth.com/) or [QRZ.com](https://www.qrz.com/)). In the case of the QRZ callbook, a minimum XML [subscription](https://shop.qrz.com/collections/subscriptions) is required. For HamQTH, only registration is needed. These requirements come from the respective callbook.
 
 <img src="https://foldynl.github.io/QLog/screens/profileimage.png" width="50%" height="50%">
