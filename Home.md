@@ -38,6 +38,7 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
     * [[CW Console]]
     * [[DX Cluster]]
     * [[Online/Offline Maps]]
+    * [[Profile Image]]
     * [[Rig]]
     * [[Rotator]]
     * [[WSJTX]]
@@ -68,6 +69,7 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| 10/7/2024 | - Added [[Profile Image]] - Added missing page introduced in the release 0.37.0 |
 | 2/7/2024 | - Updated  [[Multi-language-Support]] - Added How-To for translations. |
 | 1/7/2024 | **QLog v0.37.0 Release**<br/>- Updated [[Alerts]] - Sortable View; Double-click behaviour described.<br/>- Updated [[DX-Cluster]] - Delete DXC Server only via the Local Menu<br/>- Updated [[External-Sources]] - Big CTY file is used for DXCC<br/>- Updated [[Initial-Setup]] - Added Shortcuts chapter<br/>- Updated [[Multi-language-Support]] - Added Spanish<br/>- Updated [[Online-Offline-Maps]] - Added WSJTX CQ Spots Layer<br/>- Updated [[Shortcuts]] - Fixed and Changeable Shortcuts<br/>- Updated [[WSJTX]] - Sortable View |
 | 7/6/2024 | **QLog v0.36.0 Release**<br/>- Updated [[Initial-Setup]] - Updated Bands screenshot<br/>- Updated [[Installation]] - MacOS is marked as an experimental - only for developers<br/>- Updated [[Shortcuts]] - Added PgUp/Dn for band switching.<br/>- Updated [[WSJTX]] - Added that ADIF log messages are supported<br/>- Updated [[Autobackup]] - Added Linux Flatpak paths |
