@@ -157,7 +157,7 @@ Both callbooks can be active at the same time. If both servers are active at the
 
 Passwords for particular callbook are stored in a secure store. The secure store depends on an operation system. No plain text password is stored in configuration file.
 
-**Notes** - [QRZ.com](https://shop.qrz.com/) needs a paid subscriptions to send callbook queries. [HamQTH.com](https://www.hamqth.com/) needs just a registration.
+**Notes** - [QRZ.com](https://shop.qrz.com/) needs a paid subscriptions to send callbook queries. [HamQTH.com](https://www.hamqth.com/) needs just a registration. These requirements come from the respective callbook.
 
 QLog can present Callsign information through a web browser (by clicking the `Web` button on the main screen). The URL used for the lookup can be configured using  the the `Web Lookup Button` option.  It is  possible to use the `<DXCALL>` macro here, which expands to a specific Callsign to URL.
 
