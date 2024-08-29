@@ -114,6 +114,7 @@ it is possible to choose the type of interface from these options.
 * **Flow Control** – supported values are None, Hardware, Software
 * **Parity** – supported values are No, Even, Odd, Space and Mark
 * **Poll Interval** – a poll interval used by QLog to query a hamlib back-end. The minimum poll interval is limited by the minimum poll interval of hamlib. It also depends on the type of rig model.
+* **PTT Type** - supported values are None (no PTT), CAT, RTS, DTR
 * Additional, it can be defined which information are retrieved from the rig or RX/TX offset for particular profile (used mainly for transverters)
 
 **Network attached devices** are defined by:
@@ -194,11 +195,6 @@ Tab shows all supported bands. The user can selectively enable or disable certai
 <img src="https://foldynl.github.io/QLog/screens/modes.png" width="40%" height="40%">
 
 Tab show all supported modes. The same way as in case of Band, the Modes can be enabled/disabled by double-clicking  of the State value.
-
-## DXCC
-<img src="https://foldynl.github.io/QLog/screens/dxcc.png" width="40%" height="40%">
-
-Used in case of [LoTW](https://lotw.arrl.org/lotwuser/default). Starting date of your operator’s career. Unchecked the box means that there is not date limit.
 
 ## Network
 

@@ -31,10 +31,11 @@ Each column can be moved by the operator to the order based on preferences. This
 | ------------------ | ------------------------------------------------------------ |
 | Edit Value         | Editing of the currently selected logbook field.<br>If more than one row is selected, these row are changed so that the value of the edited item is used for all selected records |
 | Export Selected    | Export currently selected logbook record                     |
-| Filter Callsign    | uses currently selected callsign as a callsign filter        |
-| Lookup on Web      | search callsign on web. The URL can be changed in `File`→`Setting` → `Callbook`→ `Web Lookup Button` |
+| Filter Callsign    | Use currently selected callsign as a callsign filter         |
+| Lookup on Web      | Search callsign on web. The URL can be changed in `File`→`Setting` → `Callbook`→ `Web Lookup Button` |
+| Send DX Spot       | Prepare DX Spot report in the [[DX Cluster]]                 |
 | Column Visibility  | Logbook column visibility setting                            |
-| Delete             | deletes currently selected logbook record                    |
+| Delete             | Delete currently selected logbook record                     |
 
 ### QSL Cards Management
 
@@ -183,10 +184,14 @@ QLog supports changing the QT style via the `-style` input parameter. However, t
 ## Additional Windows
 
 QLog contains additional Windows
+* [[Alerts]]
 * [[Band Map]]
 * [[Clock]]
+* [[Chat]]
+* [[CW Console]]
 * [[DX Cluster]]
 * [[Online/Offline Maps]]
+* [[Profile Image]]
 * [[Rig]]
 * [[Rotator]]
 * [[WSJTX]]
