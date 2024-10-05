@@ -1,14 +1,13 @@
-QLog automatically exports the full log to the ADX file before each run. The ADX file is exported to directories:
+QLog automatically performs a database backup at each run if the interval of 7 days has passed since the last backup, or if the backup is forced (application database scheme upgrade). The backup ADX file is saved in the following directories:
 
 * **Linux** - `$HOME/.local/share/hamradio/QLog`
 * **Linux - flatpak** - `$HOME/.var/app/io.github.foldynl.QLog/data/hamradio/QLog`
 * **Windows** - `C:/Users/<USER>/AppData/Local/hamradio/QLog`
 * **MacOS** - `$HOME/library/Application support/hamradio/qlog`
 
-Old backup files are delete automatically based on following rules:
+Old backup files are automatically deleted based on the following rules:
 
-* keep the minimum number of backup files. The minimum is set to 5.
-* If a number of backup is greater than 5 then QLog removes files older 30 days but always protects a minimum number of backup file (5)
+- Keep a minimum number of backup files, set to 10.
 
 QLog Database is located:
 

@@ -27,6 +27,7 @@ Color meaning is the same as it is described in [Main Window](https://github.com
 | Context Menu Field | Description                                                  |
 | ------------------ | ------------------------------------------------------------ |
 | Filter             | Spot Filtering - Modes, Bands, Continent, Membership, Spotter etc. |
+| Search             | Full-text search                                             |
 | Column Visibility  | Column visibility setting                                    |
 | Clear              | Clear all Spots                                              |
 | Keep Spots         | Spots are not deleted between disconnection and connection to DXC server |

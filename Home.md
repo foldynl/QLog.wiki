@@ -70,6 +70,7 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| 5/10/2024 | **QLog v0.39.0 Release**<br/>- Updated [[DX-Cluster]] - Added Full-text search<br/>- Updated [[Autobackup]] - Change Backup Policy |
 | 29/08/2024 | **QLog v0.38.0 Release**<br/>- Updated [[Awards] - Added SOTA/POTA/WWFF support<br/>- Updated [[Main Window]] - Added Context menu item - Send DX Spot<br/>- Updated [[Initial-Setup]] - Added RIG PTT Type, updated screenshots, removed DXCC Tab |
 | 10/7/2024 | - Added [[Profile Image]] - Added missing page introduced in the release 0.37.0 |
 | 2/7/2024 | - Updated  [[Multi-language-Support]] - Added How-To for translations. |
