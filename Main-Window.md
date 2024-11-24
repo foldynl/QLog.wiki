@@ -97,9 +97,11 @@ If a new QSO is saved then additional information are stored or computed:
 
 QLog can present Callsign information through a web browser (by clicking the `Web` button). The URL used for the lookup can be configured using  the `File`→`Setting` → `Callbook`→ `Web Lookup Button` option. 
 
-### New QSO Area Layout
+### New QSO Area Layout - Activity
 
-It is not possible to optimise the QSO input dialog for every situation in radio amateur life. Therefore, it is possible to partially adjust the presence and order of the quick input fields in the New QSO Area. This can be done using main menu ``Layout``→``Edit``, where it is possible to define different layouts.
+It is not possible to optimise the QSO input dialog for every situation in radio amateur life. Therefore, it is possible to partially adjust the presence and order of the quick input fields in the New QSO Area. This can be done using Activity Menu in the bottom corner of the Main Window (option ``Edit``)  where it is possible to define different layouts, profiles for Rig, Rotator and Antenna.
+
+![Screenshot](https://foldynl.github.io/QLog/screens/activity.png)
 
 Currently, it is possible to adapt rows A and B as shown on the picture below
 
@@ -111,9 +113,11 @@ as well as Columns A, B and C of the QSO Detail Tab (Column C always contains th
 
 If the field is hidden and gets a value from an external callbook, this field value will be saved in the log even though this field is not displayed.
 
-It is also possible to save current Main Window state, geometry and dark mode setting to the profile (`Layout` → `Save Arrangement`). To clear saved arrangement, edit the profile via ``Layout``→``Edit``.
+It is also possible to save current Main Window state, geometry and dark mode setting to the profile (`Save Arrangement`). To clear saved arrangement, edit the profile via ``Edit`` Menu.
 
 The layout named `Classic`' is designated as the default layout, and it  cannot be edited. Saving the arrangement for the `Classic` layout is not possible. If you wish to save your window arrangement, you must create a  new profile. If the profile does not have an arrangement saved, the last window arrangement will be used upon the next startup.
+
+In addition to defining the layout, it is also possible to define Rig, Rotator, and Antenna profiles that will be used for the given Activity. For Rig and Rotator profiles, it is also possible to specify whether the device should automatically connect. Finally, it is possible to define the values of fields that should be pre-filled when activating the given Activity. The fields are added dynamically according to which are supported and according to which operator added in the Layout tab. This means that, for example, the Contest ID value can only be defined if the Contest ID field is selected in the Layout tab. In case of SAT mode, Sat Name and Mode are only displayed if you have selected Propagation mode on SAT.
 
 ### Callsign Colors	
 
@@ -125,6 +129,7 @@ QLog uses different colors to indicate status depending on the state in the log.
 | $$\color{green}{New Band/Mode}$$ | New Band Mode                                       |
 | $$\color{blue}{New Slot}$$       | DXCC worked on the band but a new mode not the band |
 | $$\color{orange}{Worked}$$       | Already Worked                                      |
+| $$\color{lightgray}{Worked}$$    | Contest DUPE                                        |
 | $${Confirmed}$$                  | Confirmed by paper QSL or LoTW                      |
 
 ### Club Member Status Color

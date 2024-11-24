@@ -21,6 +21,8 @@ The rule can define matching parameters for these fields from **DX Station**:
 | Country      | Specifies the DX callsign's country                          |
 | Log Status   | specified the status in the log (new Entity, new Band etc.)  |
 | Spot Comment | Regular expression for matching DX Comment. <br/>The field implements Perl-compatible regular expressions<br/>See more detail in [QRegularExpression](https://doc.qt.io/qt-5/qregularexpression.html). You can also use [Online RegExp Editor](https://regex101.com/) to validate your regular expression. |
+| ITU          | ITU Zone - Empty field means inactive                        |
+| CQZ          | CQ Zone - Empty field means inactive                         |
 | Modes        | If the main checkbox is unchecked then mode information is not evaluated. |
 | Bands        | If the main checkbox is unchecked then band information is not evaluated. |
 | Continent    | If the main checkbox is unchecked then continent information is not evaluated. |
