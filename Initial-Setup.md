@@ -79,7 +79,7 @@ Keyer Macro can contain a plain text that is send when function key is pressed b
 | `<MYWWFT>`    | My WWFT from the current station profile                     |
 | `<MYWVUCC>`   | My VUCC  from the current station profile                    |
 | `<MYPWR>`     | My current Power in Watts - from `Main` window               |
-| `<MYEXCHSTR>` | Contest Exchange Message                                     |
+| `<EXCHSTR>` | Contest Exchange Message                                     |
 | `<EXCHNR>`    | Contest Exchange Serial Number                               |
 | `<EXCHNRN>`   | Contest Exchange Serial Number (9→N, 0→T)                    |
 
