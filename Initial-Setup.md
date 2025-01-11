@@ -180,6 +180,8 @@ All passwords and QRZ.com LogBook API are stored in a secure store. No plain tex
 
 It is possible to enable the On-AIR function for HRDLog. QLog sends the On-Air message to HRDLog every 1 minute if this feature is enabled and the Rig is connected.
 
+Last but not least, in the Other tab, it is possible to specify which QSL type (Paper, LoTW, eQSL) is considered by the operator as a Confirmed QSO.
+
 ## Chat
 
 <img src="https://foldynl.github.io/QLog/screens/chat_setting.png" width="40%" height="40%">

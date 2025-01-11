@@ -29,3 +29,10 @@ The **Severity levels** can be :
 * `Warning`
 
 The **Logging Category** specifies which part of the program the debug report was called from.
+
+The above procedure will display all debug messages to the command line (except Windows platform). If saving debug messages to a file is required, it is necessary to run Qlog with the `-d` switch, which will cause everything to be saved to a file `qlog_debug_yyyyMMddhhmmss.log` in folder:
+
+* **Linux** - `$HOME/.local/share/hamradio/QLog`
+* **Linux - flatpak** - `$HOME/.var/app/io.github.foldynl.QLog/data/hamradio/QLog`
+* **Windows** - `C:/Users/<USER>/AppData/Local/hamradio/QLog`
+* **MacOS** - `$HOME/library/Application support/hamradio/qlog`

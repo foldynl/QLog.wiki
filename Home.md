@@ -66,6 +66,7 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * [[Multi-language Support]]
 * [[Notifications]]
 * [[Tips-&-Tricks]]
+* [[POTA Activations]]
 
 ## Changelog
 
@@ -73,6 +74,7 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| 11/01/2025 | **QLog v0.41.0 Release**<br/>- Updated [[Alerts]] - Added Special Programs IOTA/SOTA/POTA/WWFF Filter<br/>- Updated [[Debug Log Level]] - Added Command line debug switch `-d` description<br/>- Updated [[Initial Setup]] - Added Other Tab to Sync & QSL Tab to defined QSL type for the Confirmed QSO.<br/>- Updated [[Main Window]] - Added a new context menu item - Update from Callbook<br/>- Updated [[QSO Export]] - Added POTA-Specific export Description<br/>- Updated [[Notifications]] - Added Rig Status Notification Description<br/>- Added [[POTA Activations]] - Added a new page about POTA in QLog |
 | 24/11/2024 | **QLog v0.40.0 Release**<br/>- Added [[Contest-Support]] - Added new page about a basic support for contesting <br/>- Added [[Tips-&-Tricks]] - Added a new page with tips and tricks from the users<br/>- Updated [[Initial Setup]] - Added CW macros EXCHSTR, EXCHNR, EXCHNRN<br/>- Updated [[Initial Setup]] - Added Operator Callsign and County to Station Profile<br/>- Updated [[QSO Export]] - Added User-filter<br/>- Updated [[Alerts]] - Added CQZ and ITUZ filter options<br/>- Updated [[Main Window]] - Updated New QSO Area Layout - Activity chapter - the Activity is a new function to control layout and device profiles, QSO Color Gray means DUPE<br/>- Updated [[Installation]] - Added details for Windows Compilation |
 | 5/10/2024 | **QLog v0.39.0 Release**<br/>- Updated [[DX-Cluster]] - Added Full-text search<br/>- Updated [[Autobackup]] - Change Backup Policy |
 | 29/8/2024 | **QLog v0.38.0 Release**<br/>- Updated [[Awards] - Added SOTA/POTA/WWFF support<br/>- Updated [[Main Window]] - Added Context menu item - Send DX Spot<br/>- Updated [[Initial-Setup]] - Added RIG PTT Type, updated screenshots, removed DXCC Tab |

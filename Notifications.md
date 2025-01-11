@@ -18,7 +18,7 @@ A basic message structure is shown below
 | Field Identifier |    Type     | Description                                                  |
 | ---------------- | :---------: | ------------------------------------------------------------ |
 | `appid`          |   String    | an application ID of the sender. Always "QLog"               |
-| `msgtype`        |   String    | the Message Type.<br>Values:<br>`dxspot` - the message is sent when QLog receives a new DX Spot from DX Cluster<br>`QSO` - the message is sent when QSO (Contact) is created/updated/deleted<br/>`spotalert` - the message is sent when an incoming spot matches an user-defined Alert rule(s).<br>`toallspot` - the message is sent when QLog receives a new TO ALL announcement from DX Cluster<br/>`wcyspot` - the message is sent when QLog receives a new WCY message from DX Cluster<br>`wsjtxcqspot` - the message is sent when QLog receives a new WSJTX Spot with the CQ messages<br>`wwvspot` - the message is sent when QLog receives a new WWV message from DX Cluster<br/> |
+| `msgtype`        |   String    | the Message Type.<br>Values:<br>`dxspot` - the message is sent when QLog receives a new DX Spot from DX Cluster<br>`QSO` - the message is sent when QSO (Contact) is created/updated/deleted<br/>`spotalert` - the message is sent when an incoming spot matches an user-defined Alert rule(s).<br>`rigstatus` - the message is sent when Rig Status Changed<br>`toallspot` - the message is sent when QLog receives a new TO ALL announcement from DX Cluster<br/>`wcyspot` - the message is sent when QLog receives a new WCY message from DX Cluster<br>`wsjtxcqspot` - the message is sent when QLog receives a new WSJTX Spot with the CQ messages<br>`wwvspot` - the message is sent when QLog receives a new WWV message from DX Cluster<br/> |
 | `time`           |   Number    | time when the message was sent from QLog. The field contains a number of milliseconds from 1.1.1970. |
 | `data`           | JSON Object | specific data depends on the Message Type.See chapter below for detailed description of                     the field structure. |
 | `logid`          |   String    | UUID of the log database. The Unique number for the log file |
@@ -415,6 +415,73 @@ Description: To ALL Spot Notification message is sent when QLog receives to ALL 
    "logid":"{c804ab21-c1bf-4b7f-90a6-8927bdb10dd0}",
    "msgtype":"toallspot",
    "time":1663932556327
+}
+```
+
+RIG Status Notification
+--------------------
+
+**Message Type** : "rigstatus"
+Description: Rig Status Notification message is sent when Rig Status Changed. 
+
+**Destination IP Address**: `Settings` → `Network` → `Rig Status`
+
+**"Data" Field Structure:**
+
+| Field Identifier |    Type     | Description                            |
+| ---------------- | :---------: | -------------------------------------- |
+| `profile`        |   String    | Rig Profile Name                       |
+| `connected`      |   boolean   | Connection status between QLog and Rig |
+| `txvfo`          |   String    | TX VFO Name in `vfostate`              |
+| `rxvfo`          |   String    | RX VFO Name in `vfostate`              |
+| `txpower`        |   Number    | Current TX power (if supported) in [W] |
+| `keyspeed`       |   Number    | Current Morse Key Speed                |
+| `vfostates`      | JSON Object | VFO Statuses                           |
+
+**VFOStates Fields Structure:**
+
+Currently, QLog does not support multiple VFOs. Therefore, the VFOState array will contain only one VFO
+
+| Field Identifier |  Type   | Description                                           |
+| ---------------- | :-----: | ----------------------------------------------------- |
+| `vfo`            | String  | VFO Name                                              |
+| `freq`           | String  | Frequency in [MHz] (always 5 decimals)                |
+| `mode`           | String  | Mode                                                  |
+| `rawmode`        | String  | Raw Mode from a back-end library (TCI/Hamlib/Omnirig) |
+| `ptt`            | Boolean | On/Off PTT Status                                     |
+| `rit`            | Number  | VFO RIT in [MHz]                                      |
+| `xit`            | Number  | VFO XIT in [MHz]                                      |
+| `bandwidth`      | Number  | Current bandwidth in [Hz]                             |
+
+**An example:** 
+
+```
+{
+   "appid":"QLog",
+   "msgtype":"rigstatus",
+   "time":1647197319251,
+   "data":{
+             "profile" : "IC7300",
+             "connected" : true,
+             "txvfo" : "CURR",
+             "rxvfo" : "CURR",
+             "txpower" : 0.01 
+             "keyspeed" : 23
+             "vfostates" :
+              [
+                  {
+                     "vfo" : "CURR",
+                     "freq" : "7.18800"
+                     "mode" : "FM",
+                     "rawmode" : "FM",
+                     "ptt" : false,
+                     "rit" : 0.1      
+                     "xit" : 0.0      
+                     "bandwidth" : 2400
+                  }
+              ]
+          },
+   "logid":"{2046e323-b340-4634-8d52-4e70a4231978}"
 }
 ```
 
