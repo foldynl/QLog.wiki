@@ -68,6 +68,7 @@ Keyer Macro can contain a plain text that is send when function key is pressed b
 | `<RST>`       | Report from `Main` window (RSTs)                             |
 | `<RSTN>`      | Report from `Main` window (RSTs), 9 is mapped to N (ex. 5NN) |
 | `<GREETING>`  | Greeting based on DX local hour (`GM`/`GA`/`GE`)             |
+| `<QTH>` | DX QTH |
 | `<MYCALL>`    | My callsign from the current station profile                 |
 | `<MYNAME`     | My name from the current station profile                     |
 | `<MYQTH>`     | My QTH from the current station profile                      |
@@ -211,13 +212,15 @@ It is also possible to enable/disable Multicast type connection. In case of enab
 
 An user can also define a list of IP addresses to which the QLog's Notification will be sent. More about the QLog's Notification in section [[Notifications]].
 
-## Shortcuts
+## GUI
 
-An user can modify the Keyboard Shortcuts. QLog has two groups of keyboard shortcuts:
+An user can modify GUI Setting - Date & Time Format, Keyboard Shortcuts.
+
+QLog has two groups of keyboard shortcuts:
 
 1. **Fixed Keyboard Shortcuts**: These keyboard shortcuts are statically assigned and cannot be changed (list of the fixed [[Shortcuts]]).
 2. **Changeable Keyboard Shortcuts**: These keyboard shortcuts can be modified in the Settings menu.
 
-<img src="https://foldynl.github.io/QLog/screens/shortcutseditor.png" width="40%" height="40%">
+<img src="https://foldynl.github.io/QLog/screens/guisettings.png" width="40%" height="40%">
 
 The recording of the shortcut is initiated when the Shortcut column receives focus and ends one second after the user releases the last key. QLog checks if the new shortcut is not in conflict with an already used shortcut or fixed shortcuts. If a conflict is detected, the new shortcut is not applied.

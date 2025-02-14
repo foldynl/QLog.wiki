@@ -13,7 +13,7 @@ QLog uses following external online sources
 | Heatmap            |         https://foldynl.github.io/QLog/js/heatmap.js         | Online Map Heatmap library |
 | Heatmap            |     https://foldynl.github.io/QLog/js/leaflet-heatmap.js     | Online Map Heatmap library |
 | HRDLog.net         |                  https://robot.hrdlog.net/*                  | Online Log                 |
-| IOTA               |         https://foldynl.github.io/QLog/data/iota.csv         | IOTA LRefs                 |
+| IOTA               | https://www.iota-world.org/islands-on-the-air/downloads/download-file.html | IOTA LRefs                 |
 | Leafletjs          |                    https://leafletjs.com/                    | Online Maps Framework      |
 | LoTW               |        https://lotw.arrl.org/lotwuser/lotwreport.adi         | Online QSL / Log           |
 | Club Membership    |     https://github.com/foldynl/hamradio-membeship-lists      | Member lists               |
@@ -25,6 +25,7 @@ QLog uses following external online sources
 | Sat Info           |       https://foldynl.github.io/QLog/data/satslist.csv       | Satellite Data             |
 | Solar conditionals |             https://www.hamqsl.com/solarxml.php              | SFI, K-Index, A-Index      |
 | SOTA               |         https://mapping.sota.org.uk/summitslist.csv          | SOTA Summits               |
+| Trend - DX         |                https://api.ure.es/v2/heatmap                 | 15-min Trend               |
 | WWFF               |         https://wwff.co/wwff-data/wwff_directory.csv         | WWFF Directory             |
 
 QLog uses following sources for build-in functionality

@@ -1,14 +1,22 @@
 The `DX Cluster` window displays spots reported by the DXC server. The user can use the predefined DXC server (hamqth.com) or define  a new one by clicking on the current server and entering the new server's detail in the form ``username@hostname:port``. The `username` is optional; if it is omitted, the current callsign is used. If QLog can connect to the new server, its hostname is saved for later use. QLog also supports DXC servers where a password is required. In this case, QLog securely stores the password for future use.
 
-<img src="https://foldynl.github.io/QLog/screens/dxc.png" width="25%" height="25%">
+<img src="https://foldynl.github.io/QLog/screens/dxc.png" width="35%" height="35%">
 
 The DX Cluster views that are supported are:
 
 * **Spot** - shows DX Spots
+
 * **WCY**  - shows received WCY Messages
+
 * **WWV** - shows received WWV messages
+
 * **To ALL** - shows received messages that were sent to DX Cluster via ALL group.
+
 * **Console** - shows a raw data from DX Cluster
+
+* **15-min Trend** - shows the trend captured in the DX Cluster network over the last 15 minutes. QLog must be connected to the Internet, but does not have to be connected to a DX Cluster, for this trend to be displayed. The source (my) continent can be set in the Menu, or left automatically selected. In this case, the source continent is derived from the "My callsign". The numbers are the number of QSOs between  continents. The arrows indicate the trend between two consecutive received trends. Double-clicking in the table tunes the selected band.
+
+<img src="https://foldynl.github.io/QLog/screens/dxctrend.png" width="35%" height="35%">
 
 The supported pre-defined commands that can be sent to DX Cluster servers are:
 
