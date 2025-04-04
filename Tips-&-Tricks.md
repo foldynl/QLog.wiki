@@ -1,4 +1,11 @@
-This chapter is dedicated to helping to get the Tips & Tricks related to QLog. The chapter is aimed not only at beginners
+This chapter is dedicated to helping to get the Tips & Tricks related to QLog. The chapter is aimed not only at beginners.
+
+# Table of Contents
+* [12/24 Time Format](#12/24 Time Format)
+
+* [Device ID and Path for Rig/ Rotor Control](#Device ID and Path for Rig/ Rotor Control)
+* [CSN S.A.T. Support](#CSN S.A.T. Support)
+* [HamAward / HamConnect Connection](#HamAward / HamConnect Connection)
 
 ## 12/24 Time Format
 
@@ -114,3 +121,24 @@ For the purists and those wanting to learn a little about the Terminal Shell.
 
 5. Right click over the name again and select copy
 6. From here, refer to point 5 in the "Terminal Shell Method" under "Find the Device ID" above
+
+## CSN S.A.T. Support
+
+Published with the permission of the **author: Michael AA5SH**.
+
+QLog can receive QSOs from [CSN S.A.T.](http://www.csntechnologies.net/sat)
+
+In the S.A.T. web interface open the Location settings panel. Choose  `MacLogger` from the QSO Log Type setting. In QSO LOG IP, enter the IP address of the computer that is running QLog. The default port  number is `2237` and should be entered for you automatically.
+
+<img src="https://foldynl.github.io/QLog/screens/csn_sat_setting.png" width="60%" height="60%">
+
+### HamAward / HamConnect Connection
+
+HamConnect is a bridge which allows to transfer QSOs from QLog to [HamAward](https://hamaward.cloud). Below are the steps you need to take to connect.
+
+1) Download and install HamConnect from HamAward.
+2) Check if HamConnect is started.
+3) Click on "Connect to HamConnect" on the HamAward site.
+4) Added  IP address 127.0.0.1:12060 to `File` → `Settings` → `Network` → `QSO Changes` as below.
+
+<img src="https://foldynl.github.io/QLog/screens/hamconnect_setting.png" width="60%" height="60%">

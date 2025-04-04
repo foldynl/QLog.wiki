@@ -15,7 +15,7 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * **Secure Password Storage** for all services with password or security token
 * **Online** and **Offline** map 
 * Club Member lookup
-* **CW Keyer Support** - [CWDaemon](https://cwdaemon.sourceforge.net/), [FLDigi](http://www.w1hkj.com/), Morse Over CAT, WinKey V2 compatible hardware
+* **CW Keyer Support** - [CWDaemon](https://cwdaemon.sourceforge.net/), [FLDigi](http://www.w1hkj.com/), Morse Over CAT, WinKey v1 & v2 compatible hardware
 * Bandmap 
 * WSJT-X integration 
 * CW Console
@@ -74,7 +74,8 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
-| 14/02/2025 | **QLog v0.42.0 Release**<br/>- Updated [[Awards]] - Added Gridsquare 2,4,6-Chars<br/>- Updated [[Initial Setup]] - Added New CW Macro `<QTH>`, Renamed the Shortcuts chapter to GUI <br/>- Updated [[DX Cluster]] - Added 15-min Trend as a new DX View option<br/>- Updated [[External Sources]] - Updated IOTA Download URL, Added DX Trend URL<br/> |
+| 04/04/2025 | **QLog v0.43.0 Release**<br/>- Updated [[Band Map]] - Added Multiple bandmap support<br/>- Updated [[Initial Setup]] - Supported Winkey is v1 and v2<br/>- Updated [[Tips-&-Tricks]] - Added CSN S.A.T. Configuration tip<br/>- Updated [[Tips-&-Tricks]] - Added [HamAward](https://hamaward.cloud/) / HamConnect Connection<br/>- Updated [[eQSL]] - Updated screenshot - new QSL Message Field Selection |
+| 14/02/2025 | **QLog v0.42.0 Release**<br/>- Updated [[Awards]] - Added Gridsquare 2,4,6-Chars<br/>- Updated [[Initial Setup]] - Added New CW Macro `<QTH>`, Renamed the Shortcuts chapter to GUI <br/>- Updated [[DX Cluster]] - Added 15-min Trend as a new DX View option<br/>- Updated [[External Sources]] - Updated IOTA Download URL, Added DX Trend URL |
 | 11/01/2025 | **QLog v0.41.0 Release**<br/>- Updated [[Alerts]] - Added Special Programs IOTA/SOTA/POTA/WWFF Filter<br/>- Updated [[Debug Log Level]] - Added Command line debug switch `-d` description<br/>- Updated [[Initial Setup]] - Added Other Tab to Sync & QSL Tab to defined QSL type for the Confirmed QSO.<br/>- Updated [[Main Window]] - Added a new context menu item - Update from Callbook<br/>- Updated [[QSO Export]] - Added POTA-Specific export Description<br/>- Updated [[Notifications]] - Added Rig Status Notification Description<br/>- Added [[POTA Activations]] - Added a new page about POTA in QLog |
 | 24/11/2024 | **QLog v0.40.0 Release**<br/>- Added [[Contest-Support]] - Added new page about a basic support for contesting <br/>- Added [[Tips-&-Tricks]] - Added a new page with tips and tricks from the users<br/>- Updated [[Initial Setup]] - Added CW macros EXCHSTR, EXCHNR, EXCHNRN<br/>- Updated [[Initial Setup]] - Added Operator Callsign and County to Station Profile<br/>- Updated [[QSO Export]] - Added User-filter<br/>- Updated [[Alerts]] - Added CQZ and ITUZ filter options<br/>- Updated [[Main Window]] - Updated New QSO Area Layout - Activity chapter - the Activity is a new function to control layout and device profiles, QSO Color Gray means DUPE<br/>- Updated [[Installation]] - Added details for Windows Compilation |
 | 5/10/2024 | **QLog v0.39.0 Release**<br/>- Updated [[DX-Cluster]] - Added Full-text search<br/>- Updated [[Autobackup]] - Change Backup Policy |

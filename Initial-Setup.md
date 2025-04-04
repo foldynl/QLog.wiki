@@ -38,7 +38,7 @@ The CW Keyers Profile contains parameters to define a connected Keyer and its ty
 * **Model**
   1) Dummy - only for testing - CW text is sent to console
   2) Morse over CAT - Hamlib supports to send CW text over CAT. Only selected rig supports this feature. CW parameters are defined via your RIG. Please, refer your rig (and hamlib), how the rig has to be set to accept the morse over CAT (example: IC7300 has to be switched to CW mode).
-  3) WinKey v2 - all keyers that support WinKey2 protocol (Original Winkey, K3NG emulator, etc.)
+  3) WinKey v1 & v2 - all keyers that support WinKey1&2 protocol (Original Winkey, K3NG emulator, etc.)
   4) [CWDaemon](https://cwdaemon.sourceforge.net/) - Qlog can send text of CWDaemon and increasing/decreasing the Keys Speed, echo text is not supported.
   5) [FLDigi](http://www.w1hkj.com/) - QLog can send text over FLDigi, increasing/decreasing the Keys Speed is not support.
 
