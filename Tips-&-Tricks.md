@@ -1,11 +1,11 @@
 This chapter is dedicated to helping to get the Tips & Tricks related to QLog. The chapter is aimed not only at beginners.
 
 # Table of Contents
-* [12/24 Time Format](#12/24 Time Format)
+* [12/24 Time Format](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#1224-time-format)
 
-* [Device ID and Path for Rig/ Rotor Control](#Device ID and Path for Rig/ Rotor Control)
-* [CSN S.A.T. Support](#CSN S.A.T. Support)
-* [HamAward / HamConnect Connection](#HamAward / HamConnect Connection)
+* [Device ID and Path for Rig/ Rotor Control](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#device-id-and-path-for-rig-rotor-control)
+* [CSN S.A.T. Support](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#csn-sat-support)
+* [HamAward / HamConnect Connection](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#hamaward--hamconnect-connection)
 
 ## 12/24 Time Format
 
