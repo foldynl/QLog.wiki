@@ -4,13 +4,25 @@ QLog implements debug logging via [QLoggingCategory](https://doc.qt.io/qt-5/qlog
 
 For example, to enable very verbose output:
 
+**Linux**
+
 `QT_LOGGING_RULES=*.debug=true ./qlog`
 
 To debug only the ADIF formatter, use:
 
 `QT_LOGGING_RULES=qlog.logformat.adiformat.*.debug=true ./qlog`
 
-Format of the debug output is:
+**MacOS**
+
+To set the environment flag, use the `export` command in a terminal window, for example:
+
+`export QT_LOGGING_RULES=*.debug=true`
+
+The QLog application must then be launched from the terminal. If QLog is located in the Applications folder, a command such as the following can be used:
+
+`/Applications/qlog.app/Contents/MacOS/qlog`
+
+**Format of the debug** output is:
 
 `14:35:17.363 [DEBUG   ] [0x7f05083d2440] [qlog.logformat.adiformat.function.entered]	=> OUTPUT [void AdiFormat::writeField(QString, QString, QString):../QLog/logformat/AdiFormat.cpp:201]`
 
