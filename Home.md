@@ -64,7 +64,7 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * [[Notifications]]
 * [[Tips-&-Tricks]]
 * [[POTA Activations]]
-* [[Unoficial-Repositories]]
+* [[Unofficial-Repositories]]
 
 ## Changelog
 
