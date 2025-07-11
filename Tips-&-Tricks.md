@@ -1,24 +1,37 @@
 This chapter is dedicated to helping to get the Tips & Tricks related to QLog. The chapter is aimed not only at beginners.
 
 # Table of Contents
-* [12/24 Time Format](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#1224-time-format)
-
+* [Distance Unit](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#distance-unit)
 * [Device ID and Path for Rig/ Rotor Control](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#device-id-and-path-for-rig-rotor-control)
 * [CSN S.A.T. Support](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#csn-sat-support)
 * [HamAward / HamConnect Connection](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#hamaward--hamconnect-connection)
+* [Controlling Icom 7300 via Flrig](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#controlling--icom--7300--via--flrig)
 
-## 12/24 Time Format
+## Distance Unit
 
-In general, the time/date format in QLog is controlled by the OS settings (not by Gnome or KDE settings, but through [LC variables](https://www.gnu.org/software/gettext/manual/html_node/Locale-Environment-Variables.html)). If you wish to change the format, you can adjust these settings.
+The distance unit used by QLog is determined automatically based on system's locale settings, specifically the `LC_MEASUREMENT` environment variable.
 
-For example, to use a 24-hour time format, you can use the following settings (note that the date format will be YYYY/MM/DD):
+ If locale uses the metric system (e.g., most European countries), distances will be shown in **kilometers (km)**.otherwise in **miles**.
 
-for Linux: 
-`LC_TIME=en_ZA.UTF-8 ./qlog`
+**How to check your current setting:**
 
-for Windows:
-`SET LC_TIME=en_ZA.UTF-8`
-`qlog.exe`
+Open a terminal and run:
+
+`locale | grep LC_MEASUREMENT`
+
+result:
+
+`LC_MEASUREMENT="en_US.UTF-8"`
+
+In this example, `en_US` indicates the United States, so distances will be shown in **miles**.
+
+**How to override the setting (temporarily):**
+
+ Start QLog with a different measurement locale like this:
+
+`LC_MEASUREMENT=cs_CZ.UTF-8 ./qlog`
+
+This will show distances in **kilometers**, regardless of your default system settings.
 
 ## Device ID and Path for Rig/ Rotor Control
 
@@ -132,13 +145,27 @@ In the S.A.T. web interface open the Location settings panel. Choose  `MacLogger
 
 <img src="https://foldynl.github.io/QLog/screens/csn_sat_setting.png" width="60%" height="60%">
 
-### HamAward / HamConnect Connection
+## HamAward / HamConnect Connection
 
 HamConnect is a bridge which allows to transfer QSOs from QLog to [HamAward](https://hamaward.cloud). Below are the steps you need to take to connect.
 
 1) Download and install HamConnect from HamAward.
 2) Check if HamConnect is started.
 3) Click on "Connect to HamConnect" on the HamAward site.
-4) Added  IP address 127.0.0.1:12060 to `File` → `Settings` → `Network` → `QSO Changes` as below.
+4) Added  IP address `127.0.0.1:12060` to `File` → `Settings` → `Network` → `QSO Changes` as below.
 
 <img src="https://foldynl.github.io/QLog/screens/hamconnect_setting.png" width="60%" height="60%">
+
+## Controlling Icom 7300 via Flrig
+
+In addition to using Hamlib for rig control, it is also possible to control certain rigs via FLRig. This chapter explains how to connect an Icom IC-7300 using FLRig.
+
+1) Open QLog's Menu `File` → `Settings` → `Equipment` → `Rigs`, and create a new rig entry.
+   1) Select the `FLRig` interface.
+   2) Set the `Host Name` (usually `localhost`) and the `Port` used by the FLRig XMLRPC server.
+   3) The port number can be found in the FLRig application under `Config` → `Server`.
+2) Assign a CW key to the rig if needed – the FLRig interface also supports all type of Keyers including `Morse Over CAT`
+3) If you plan to use `Morse over CAT`, additional configuration is required in both FLRig and the rig itself:
+   1) In the FLRig application, open the `Keyer` → `Config` menu.
+   2) Enable the `Use CAT` option.
+   3) Select the `Keyline` either `RTS` or `DTR`. ⚠️ The same option must also be selected on the Icom IC-7300 in  `Set` →`Connectors`→`USB SEND/Keying` → `USB Keying (CW)`

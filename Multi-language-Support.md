@@ -1,11 +1,13 @@
 QLog has a multi-language support. The language is set based on the OS environment setting.
 
-Currently, following languages are implemented:
+Currently, the following languages are supported:
 
-* English
-* Czech
-* German
-* Spanish
+- English
+- Czech
+- German
+- Spanish
+- Italian
+- Simplified Chinese
 
 The language can also be set manually via OS's locales or input parameters. An example below shows, how the language can be changed manually via Linux OS environment setting:
 
@@ -44,18 +46,6 @@ QLog includes built-in translation files. It is also possible to place the trans
 | MacOS           | TODO - must be confirmed<br/>`<APPDIR>/i18n`<br/>`~/Library/Application Support/hamradion/QLog/i18n`<br/>`/Library/Application Support/hamradio/QLog/i18n`<br/>`<APPDIR>/../Resources/i18n` |
 
 The external translation files must be named in this format: `qlog_<lang code>.qm`, where `<lang code>` can be in short or long form, e.g., `cs` or `cs_CZ`.
-
-## Date & Time Format 
-
-Not only language but also date and time format and distance unit are controlled by OS environment settings. If you wish to use a date and time format different from your  language's default, please refer to the following examples:
-
-Date in ISO format (YYYY-MM-DD):
-
-`LC_TIME=en_SE.UTF-8`
-
-## Distance Unit
-
-The distance unit is controlled via `LC_MEASUREMENT`. All Non-metric units are in miles, and the metric unit is in km.
 
 ## How to Create a Translation File
 

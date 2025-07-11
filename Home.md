@@ -7,11 +7,11 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 ## Features
 
 * Customizable GUI
-* Rig control via [Hamlib](https://hamlib.github.io/), [Omnirig v1](https://www.dxatlas.com/omnirig/)  (Windows only), [Omnirig v2](https://www.hb9ryz.ch/omnirig/)  (Windows only), [TCI](https://eesdr.com/en/)
+* Rig control via [Hamlib](https://hamlib.github.io/), [Omnirig v1](https://www.dxatlas.com/omnirig/)  (Windows only), [Omnirig v2](https://www.hb9ryz.ch/omnirig/)  (Windows only), [TCI](https://eesdr.com/en/), [FLRig](https://www.w1hkj.org/)
 * Rotator control via  [Hamlib](https://hamlib.github.io/), [PSTRotator](https://pstrotator.com/) 
 * [HamQTH](https://www.hamqth.com/) and [QRZ.com](https://www.qrz.com/) callbooks integration 
 * DX cluster integration 
-* [LotW](https://lotw.arrl.org/lotwuser/default), [eQSL](https://www.eqsl.cc/qslcard/Index.cfm),  [QRZ.com](https://www.qrz.com/)  ,[Clublog](https://clublog.org/), [HRDLog.net](https://www.hrdlog.net/), [ON4KST](http://www.on4kst.com/chat/start.php) Chat integration (eQSL includes QSL pictures download) 
+* [LotW](https://lotw.arrl.org/lotwuser/default), [eQSL](https://www.eqsl.cc/qslcard/Index.cfm) (including QSL pictures download),  [QRZ.com](https://www.qrz.com/), [Clublog](https://clublog.org/), [HRDLog.net](https://www.hrdlog.net/), [ON4KST](http://www.on4kst.com/chat/start.php) Chat, [Cloudlog](https://www.magicbug.co.uk/cloudlog/) / [Wavelog](https://www.wavelog.org/) (v2 or higher) integration
 * **Secure Password Storage** for all services with password or security token
 * **Online** and **Offline** map 
 * Club Member lookup
@@ -45,11 +45,8 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
     * [[Rotator]]
     * [[WSJTX]]
 * Services
-    * [[Clublog]]
-    * [[eQSL]]
-    * [[HRDLog]]
-    * [[LoTW]]
-    * [[QRZ.com]]
+    * [[Upload-QSO]]
+    * [[Download-QSL]]
 * [[Alerts]]
 * [[Rig]]
 * [[Rotator]]
@@ -67,6 +64,7 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * [[Notifications]]
 * [[Tips-&-Tricks]]
 * [[POTA Activations]]
+* [[Unoficial-Repositories]]
 
 ## Changelog
 
@@ -74,6 +72,7 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| 11/07/2025 | **QLog v0.45.0 Release**<br/>- Added [[Upload-QSO]] - a new Upload QSO Dialog<br/>- Added [[Download-QSL]] - a new Download QSL Dialog<br/>- Updtaed [[CW Console]] - Added FLRig CW limitation <br/>- Updated [[Debug Log Level]] - Added Debug Log Under Windows section<br/>- Updated [[Tips-&-Tricks]] - Added Controlling Icom 7300 via Flrig |
 | 09/05/2025 | **QLog v0.44.0 Release**<br/>- Updated [[Rotator]] - Updated needles description. |
 | 04/04/2025 | **QLog v0.43.0 Release**<br/>- Updated [[Band Map]] - Added Multiple bandmap support<br/>- Updated [[Initial Setup]] - Supported Winkey is v1 and v2<br/>- Updated [[Tips-&-Tricks]] - Added CSN S.A.T. Configuration tip<br/>- Updated [[Tips-&-Tricks]] - Added [HamAward](https://hamaward.cloud/) / HamConnect Connection<br/>- Updated [[eQSL]] - Updated screenshot - new QSL Message Field Selection<br/>- Updated [[Debug Log Level]] - added macOS settings |
 | 14/02/2025 | **QLog v0.42.0 Release**<br/>- Updated [[Awards]] - Added Gridsquare 2,4,6-Chars<br/>- Updated [[Initial Setup]] - Added New CW Macro `<QTH>`, Renamed the Shortcuts chapter to GUI <br/>- Updated [[DX Cluster]] - Added 15-min Trend as a new DX View option<br/>- Updated [[External Sources]] - Updated IOTA Download URL, Added DX Trend URL |

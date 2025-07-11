@@ -14,11 +14,14 @@ CW text can be sent in various modes:
 1.  Sending <b>words</b> individually (separated by spaces) or sending the entire text as a <b>whole</b> (separated by a new line).
 2. Using the **shortcuts**. Shortcuts always send the entire message at once; word-mode is ignored
 
-**Please note** that the capacity for sending CW is limited by the buffer space, which varies depending on the keyer type and the model of your rig. Pasting excessively long text could overflow the CW keyer buffer,  particularly observed with Morse Over Cat (Hamlib), especially when text length varies greatly based on rig type. This may lead to message  truncation. Hence, when using Hamlib, it's advisable to avoid sending  lengthy texts or consecutive strings of many words.
+**Limitations** 
+
+* the capacity for sending CW is limited by the buffer space, which varies depending on the keyer type and the model of your rig. Pasting excessively long text could overflow the CW keyer buffer,  particularly observed with Morse Over Cat (Hamlib), especially when text length varies greatly based on rig type. This may lead to message  truncation. Hence, when using Hamlib, it's advisable to avoid sending  lengthy texts or consecutive strings of many words. 
+* When sending text via the Morse Over CAT interface to FLRig, the text and macros must not contain the `[` or `]` characters, as these are used by FLRig to control PTT (Push-To-Talk). QLog manages PTT control automatically, so users should not include these characters manually. Their presence could interfere with proper transmission.
 
 In addition to shortcuts F1 to F7, shortcuts are also defined for quickly switching the shortcuts profiles and adjusting the CW speed. Detailed description in the section [[Shortcuts]].
 
-The `Halt` button immediately stops CW sending (if it is supported by the connected keyer firmware or in case of Morse over CAT, HAMLib is 4.x and newer). 
+The `Halt` button immediately stops CW sending (if it is supported by the connected keyer firmware or in case of Morse over CAT, HAMLib is 4.x and newer) or Flrig Interface is used. 
 
 The `Clear` button clears both (send/echoed) consoles.
 

@@ -14,6 +14,7 @@
 * all supported by [Omnirig v1](https://www.dxatlas.com/omnirig/) (Windows only)
 * all supported by [Omnirig v2](https://www.hb9ryz.ch/omnirig/) (Windows only)
 * all supported by [TCI](https://eesdr.com/en/)
+* all supported by [FLrig](http://www.w1hkj.com/flrig-help/supported_transceivers.html)
 
 ### Supported Rotators
 * all supported by [Hamlib](https://hamlib.github.io/)
@@ -54,6 +55,8 @@
 **Flatpak** package is available via [Flathub](https://flathub.org/apps/io.github.foldynl.QLog). The package contains built-in TrustedQSL. 
 
 **Snap** is not planned at this moment.
+
+The above packages are maintained by the application maintainer. However, there are many other unofficial packages available for other distributions — see the [[Unofficial Repositories]].
 
 
 ### Windows
@@ -114,7 +117,7 @@ for Fedora:
 
 for all:
 
-`git clone --recurse-submodules https://github.com/foldynl/QLog.git`
+`git clone https://github.com/foldynl/QLog.git`
 
 `cd  QLog`
 

@@ -46,3 +46,4 @@ External API Specifications
 | HRDLog  |    http://www.iw1qlh.net/projects/hrdlog/HRDLognet_4.pdf     | HRDLog API Specification  |
 | LoTW    | https://lotw.arrl.org/lotw-help/developer-query-qsos-qsls/?lang=en | LoTW API Specification    |
 | WSJTX   | https://sourceforge.net/p/wsjt/wsjtx/ci/master/tree/Network/NetworkMessage.hpp | UDP Message Specification |
+| Wavelog |         https://github.com/wavelog/wavelog/wiki/API          | Wavelog API Specification |

@@ -37,10 +37,10 @@ The CW Keyers Profile contains parameters to define a connected Keyer and its ty
 
 * **Model**
   1) Dummy - only for testing - CW text is sent to console
-  2) Morse over CAT - Hamlib supports to send CW text over CAT. Only selected rig supports this feature. CW parameters are defined via your RIG. Please, refer your rig (and hamlib), how the rig has to be set to accept the morse over CAT (example: IC7300 has to be switched to CW mode).
+  2) Morse over CAT - Hamlib & FLRig Interfaces supports to send CW text over CAT. Only selected rig supports this feature. CW parameters are defined via your RIG. Please, refer your rig how the rig has to be set to accept the morse over CAT (example: IC7300 has to be switched to CW mode).
   3) WinKey v1 & v2 - all keyers that support WinKey1&2 protocol (Original Winkey, K3NG emulator, etc.)
   4) [CWDaemon](https://cwdaemon.sourceforge.net/) - Qlog can send text of CWDaemon and increasing/decreasing the Keys Speed, echo text is not supported.
-  5) [FLDigi](http://www.w1hkj.com/) - QLog can send text over FLDigi, increasing/decreasing the Keys Speed is not support.
+  5) [FLDigi](http://www.w1hkj.com/) - QLog can send text over FLDigi, increasing/decreasing the Keys Speed is not support. Be careful not to confuse FLDigi and FLRig. FLRig is a Rig Interface and can send `Morse over CAT`. FLDigi is a different application use as Keyer Interface.
 
 
 * **Keyer Mode** - currently supported key modes are: Single Paddle, Iambic A/B, Ultimate. The Key Mode is reflected only in case of Winkey model. Not all keyers support the Key Mode change
@@ -102,6 +102,7 @@ it is possible to choose the type of interface from these options.
 * **[Omnirig v1](https://www.dxatlas.com/omnirig/)** - only Windows; must be installed from an external source.
 * **[Omnirig v2](https://www.hb9ryz.ch/omnirig/)** - only Windows; must be installed from an external source.
 * **[TCI](https://eesdr.com/en/)** - network interface
+* [**FLRig**](https://www.w1hkj.org/) - network interface
 
 **Serial/USB attached devices** are defined by:
 
@@ -175,7 +176,7 @@ QLog can lookup a club membership. The operator can activate/deactivate clubs ba
 ## Sync
 <img src="https://foldynl.github.io/QLog/screens/sync.png" width="40%" height="40%">
 
-Using this tab, it is possible to set services such as [LoTW](https://lotw.arrl.org/lotwuser/default), [ClubLog](https://clublog.org/loginform.php), [eQSL](https://www.eqsl.cc/QSLCard/Home4G.cfm), [QRZ.com](https://www.qrz.com/), [HRDLog](https://www.hrdlog.net/)
+Using this tab, it is possible to set services such as [LoTW](https://lotw.arrl.org/lotwuser/default), [ClubLog](https://clublog.org/loginform.php), [eQSL](https://www.eqsl.cc/QSLCard/Home4G.cfm), [QRZ.com](https://www.qrz.com/), [HRDLog](https://www.hrdlog.net/),  [Cloudlog](https://www.magicbug.co.uk/cloudlog/) / [Wavelog](https://www.wavelog.org/)
 
 All passwords and QRZ.com LogBook API are stored in a secure store. No plain text password is stored in configuration file.
 

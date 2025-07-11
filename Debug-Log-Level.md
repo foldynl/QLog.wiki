@@ -4,7 +4,7 @@ QLog implements debug logging via [QLoggingCategory](https://doc.qt.io/qt-5/qlog
 
 For example, to enable very verbose output:
 
-**Linux**
+## **Linux**
 
 `QT_LOGGING_RULES=*.debug=true ./qlog`
 
@@ -12,7 +12,7 @@ To debug only the ADIF formatter, use:
 
 `QT_LOGGING_RULES=qlog.logformat.adiformat.*.debug=true ./qlog`
 
-**MacOS**
+## **MacOS**
 
 To set the environment flag, use the `export` command in a terminal window, for example:
 
@@ -22,7 +22,18 @@ The QLog application must then be launched from the terminal. If QLog is located
 
 `/Applications/qlog.app/Contents/MacOS/qlog`
 
-**Format of the debug** output is:
+## **Windows**
+
+1. run `cmd`
+2. `cd c:\Program Files\QLog`
+3. `set QT_LOGGING_RULES=qlog.*=true`
+4. run QLog in debug mode; call `qlog.exe -d`
+5. exit QLog
+6. The log is created `c:\Users\<HOME>\AppData\Local\hamradio\QLog\qlog_debug_yyyyMMddhhmmss.log.log`
+
+`QT_LOGGING_RULES` controls which modules produce debug output.  If `qlog.*` is used, the debug log will include messages from all QLog modules, which can result in a very large file. It is therefore recommended to enable only a specific subset of modules (e.g., `qlog.rig.*=true`).
+
+## Ouput Format
 
 `14:35:17.363 [DEBUG   ] [0x7f05083d2440] [qlog.logformat.adiformat.function.entered]	=> OUTPUT [void AdiFormat::writeField(QString, QString, QString):../QLog/logformat/AdiFormat.cpp:201]`
 
