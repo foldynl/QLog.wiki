@@ -44,7 +44,7 @@ The CW Keyers Profile contains parameters to define a connected Keyer and its ty
 
 
 * **Keyer Mode** - currently supported key modes are: Single Paddle, Iambic A/B, Ultimate. The Key Mode is reflected only in case of Winkey model. Not all keyers support the Key Mode change
-* **Default Speed** - the speed that is set when keyer is connected. Not all keyers support the Key Speed change
+* **Default Speed** - the speed that is set when keyer is connected. If the keyer provides a speed pot for speed selection, the available speeds will be the default ± 15wpm. Not all keyers support the Key Speed change.
 * **Port** - Port definition depends on platform. For Windows, there is expected string in format COMx, where x is the number of the COM port (ex. COM1, COM2 etc.). For Linux, the full path to device must be defined (ex. /dev/ttyUSB0)
 * **Baudrate** – supported values are 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200. Winkey default baudrate is set to 1200 but it can be redefined.
 * **Host Name** – IP Address or hostname where network keyer is running. Currently only CWDaemon and FLDigi are network-attachable keyers.
