@@ -5,7 +5,7 @@ This chapter is dedicated to helping to get the Tips & Tricks related to QLog. T
 * [Device ID and Path for Rig/ Rotor Control](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#device-id-and-path-for-rig-rotor-control)
 * [CSN S.A.T. Support](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#csn-sat-support)
 * [HamAward / HamConnect Connection](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#hamaward--hamconnect-connection)
-* [Controlling Icom 7300 via Flrig](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#controlling--icom--7300--via--flrig)
+* [Controlling Icom 7300 via Flrig](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#controlling-icom-7300-via-flrig)
 
 ## Distance Unit
 
