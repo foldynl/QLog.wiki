@@ -13,13 +13,14 @@ QLog uses following external online sources
 | Heatmap            |         https://foldynl.github.io/QLog/js/heatmap.js         | Online Map Heatmap library |
 | Heatmap            |     https://foldynl.github.io/QLog/js/leaflet-heatmap.js     | Online Map Heatmap library |
 | HRDLog.net         |                  https://robot.hrdlog.net/*                  | Online Log                 |
-| IOTA               | https://www.iota-world.org/islands-on-the-air/downloads/download-file.html | IOTA LRefs                 |
+| IOTA               | https://www.iota-world.org/islands-on-the-air/downloads/download-file.html | IOTA Refs                  |
 | Leafletjs          |                    https://leafletjs.com/                    | Online Maps Framework      |
 | LoTW               |        https://lotw.arrl.org/lotwuser/lotwreport.adi         | Online QSL / Log           |
 | Club Membership    |     https://github.com/foldynl/hamradio-membeship-lists      | Member lists               |
 | MUF                |           https://prop.kc2g.com/api/stations.json            | Online Map MUF             |
 | OpenStreetMap      |                https://www.openstreetmap.org                 | Online Maps                |
 | POTA               |              https://pota.app/all_parks_ext.csv              | POTA Records               |
+| POTA               |                    https://api.pota.app/                     | POTA Records               |
 | QRZ                |                 https://logbook.qrz.com/api                  | Online Log                 |
 | QRZ                |             https://xmldata.qrz.com/xml/current/             | Online Callbook            |
 | Sat Info           |       https://foldynl.github.io/QLog/data/satslist.csv       | Satellite Data             |

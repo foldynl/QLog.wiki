@@ -14,6 +14,8 @@ Each column can be moved by the operator to the order based on preferences. This
 
 Color meaning is the same as it is described in [[Main Window]].
 
+Based on information from [pota.app](https://pota.app/#/), QLog can add details about [POTA](https://parksontheair.com/index.html). If a spot is not reported as a POTA spot via WSJTX but is listed as POTA spot on pota.app, QLog will add POTA information to the received **Message** field and mark it with `[+]`. The POTA information is added only in case of CQ-message.
+
 | Context Menu Field | Description                       |
 | ------------------ | --------------------------------- |
 | Filter             | CQ Spot Filtering                 |

@@ -19,7 +19,11 @@ CW text can be sent in various modes:
 * the capacity for sending CW is limited by the buffer space, which varies depending on the keyer type and the model of your rig. Pasting excessively long text could overflow the CW keyer buffer,  particularly observed with Morse Over Cat (Hamlib), especially when text length varies greatly based on rig type. This may lead to message  truncation. Hence, when using Hamlib, it's advisable to avoid sending  lengthy texts or consecutive strings of many words. 
 * When sending text via the Morse Over CAT interface to FLRig, the text and macros must not contain the `[` or `]` characters, as these are used by FLRig to control PTT (Push-To-Talk). QLog manages PTT control automatically, so users should not include these characters manually. Their presence could interfere with proper transmission.
 
-In addition to shortcuts F1 to F7, shortcuts are also defined for quickly switching the shortcuts profiles and adjusting the CW speed. Detailed description in the section [[Shortcuts]].
+The `F1`–`F7` buttons are Interval Macro Buttons, which can perform an action once or automatically repeat it at a set interval. Press a button normally (or use its shortcut) to perform its action once. To set a repeat interval, press the button again while holding `Shift`—the time between the first press and the Shift-press becomes the interval. From then on, the button will automatically repeat itself at that interval, with a colored bar inside showing the progress until the next action. To stop the automatic repeating, click the button again, press `Esc` or enter a callsign in [[Main Window]]. The interval can be reactivated later by pressing `Shift` + Shortcut again.
+
+For some selected keyers (e.g., WinkeyV2), the hardware buttons are mapped to the classic `F1`–`Fx` keys, depending on the number of hardware buttons and the support provided by the keyer’s firmware.
+
+In addition, there are shortcuts for quickly switching shortcut profiles and adjusting the CW speed. A detailed description can be found in the [[Shortcuts]] section.
 
 The `Halt` button immediately stops CW sending (if it is supported by the connected keyer firmware or in case of Morse over CAT, HAMLib is 4.x and newer) or Flrig Interface is used. 
 

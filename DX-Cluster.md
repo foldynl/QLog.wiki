@@ -32,6 +32,8 @@ Each column can be moved by the operator to the order based on preferences. This
 
 Color meaning is the same as it is described in [Main Window](https://github.com/foldynl/QLog/wiki/Main-Window#callsign-colors).
 
+Based on information from [pota.app](https://pota.app/#/), QLog can add details about [POTA](https://parksontheair.com/index.html). If a spot is not reported as a POTA spot vid DXC but is listed as POTA on pota.app, QLog will add this information to the **Comment** field and mark it with `[+]`.
+
 | Context Menu Field | Description                                                  |
 | ------------------ | ------------------------------------------------------------ |
 | Filter             | Spot Filtering - Modes, Bands, Continent, Membership, Spotter etc. |

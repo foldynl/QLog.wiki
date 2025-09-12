@@ -422,7 +422,7 @@ RIG Status Notification
 --------------------
 
 **Message Type** : "rigstatus"
-Description: Rig Status Notification message is sent when Rig Status Changed. 
+Description: Rig Status Notification message is sent when Rig Status Changed or periodically every 1 second.
 
 **Destination IP Address**: `Settings` → `Network` → `Rig Status`
 

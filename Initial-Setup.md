@@ -90,7 +90,9 @@ Key macro example:
 
 **Notes**: Prosigns are not supported now.
 
-**Important:** In the case of Rigs connected via Hamlib, it may happen that messages will be truncated due to internal Hamlib limitation. Unfortunately, each rig defined in Hamlib has a different maximum message length, which cannot be informed in advance. QLog has no way to inform about this length
+**Important:** In the case of Rigs connected via Hamlib, it may happen that messages will be truncated due to internal Hamlib limitation. Unfortunately, each rig defined in Hamlib has a different maximum message length, which cannot be informed in advance. QLog has no way to inform about this length.
+
+For some selected keyers (e.g., WinkeyV2), the hardware buttons are mapped to the classic `F1`–`Fx` keys, depending on the number of hardware buttons and the support provided by the keyer’s firmware.
 
 ### Rigs
 
@@ -202,6 +204,8 @@ Tab shows all supported bands. The user can selectively enable or disable certai
 <img src="https://foldynl.github.io/QLog/screens/modes.png" width="40%" height="40%">
 
 Tab show all supported modes. The same way as in case of Band, the Modes can be enabled/disabled by double-clicking  of the State value.
+
+The default `Report` can be edited according to each operator’s preference. It can be left empty or set to a predefined value. Operator can also define which position the cursor will automatically jump to when the `Report` field is focused in the Main Window. This is done using the `>` symbol. For example, `5>99` means the default RPT is `599`, and the cursor will jump to the second position when the field is focused. If the symbol is missing the cursor will jump to the first position.
 
 ## Network
 
