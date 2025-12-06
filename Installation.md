@@ -62,6 +62,7 @@ The above packages are maintained by the application maintainer. However, there 
 ### Windows
 **Prerequisites**
 
+- Installed [Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version)
 - Installed [TQSL](http://www.arrl.org/tqsl-download) (Optional)
 - Installed [Omnirig v1](https://www.dxatlas.com/omnirig/) (Optional)
 - Installed [Omnirig v2](https://www.hb9ryz.ch/omnirig/) (Optional)
@@ -70,7 +71,7 @@ The above packages are maintained by the application maintainer. However, there 
 
 ### MacOS
 
-Official support ended. Only for developers.
+MacOS DMG: https://github.com/aa5sh/QLog/releases
 
 ## Installation Steps - Developers
 

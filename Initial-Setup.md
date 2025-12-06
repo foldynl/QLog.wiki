@@ -116,12 +116,14 @@ it is possible to choose the type of interface from these options.
 * **Port Type** - some Rigs support a dual connection type (Serial/Network attached). QLog gives you the option to choose between these two connection types.
 * **Port** – Port definition depends on platform. For Windows, there is expected string in format COMx, where x is the number of the COM port (ex. COM1, COM2 etc.). For Linux, the full path to device must be defined (ex. /dev/ttyUSB0)
 * **Baudrate** – supported values are 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200
+* **CIV Addr** - defines CIV Address. Available only for Icom and Ten-Tec
 * **Data Bits** – supported values are 5, 6, 7, 8
 * **Stop Bits** – supported values are 1, 1.5, 2
 * **Flow Control** – supported values are None, Hardware, Software
 * **Parity** – supported values are No, Even, Odd, Space and Mark
 * **Poll Interval** – a poll interval used by QLog to query a hamlib back-end. The minimum poll interval is limited by the minimum poll interval of hamlib. It also depends on the type of rig model.
 * **PTT Type** - supported values are None (no PTT), CAT, RTS, DTR
+* **DTS/RTS** - force line control; supported values are None, High and Low. If you don't know what it's about, leave it empty.
 * Additional, it can be defined which information are retrieved from the rig or RX/TX offset for particular profile (used mainly for transverters)
 
 **Network attached devices** are defined by:
@@ -219,7 +221,7 @@ An user can also define a list of IP addresses to which the QLog's Notification 
 
 ## GUI
 
-An user can modify GUI Setting - Date & Time Format, Keyboard Shortcuts.
+An user can modify GUI Setting - Date & Time Format, Distance Unit (metic/imperia) and Keyboard Shortcuts.
 
 QLog has two groups of keyboard shortcuts:
 

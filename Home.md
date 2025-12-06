@@ -72,6 +72,7 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| 06/12/2025 | **QLog v0.47.0 Release**<br/>- Updated [[Installation]] - Added Visual C++ Redistributable for Windows platform<br/>- Updated [[Initial-Setup]] - Added CIV-Addr and RTS/DTR setting to Rig Control, Added the Distance Unit Control |
 | 12/09/2025 | **QLog v0.46.0 Release**<br/>- Updated [[CW Console]] - Added Interval Macro Buttons description, Keyer HW Button Mapping<br/>- Updated [[Initial Setup]] - Keyer HW Button Mapping,  Mode's Report cursor position setting<br/>- Updated [[Notifications]] - Added Rig HeartBeat<br/>- Updated [[DX Cluster]] - Adds POTA information other source to the Comment field<br/>- Updated [[WSJTX]] - Adds POTA information to the CQ-Message<br/>- Updated [[External Sources]] - Added POTA API URL<br/>- Updated [[Shortcuts]] - Added auto-repeat CW Macro shortcuts |
 | 11/07/2025 | **QLog v0.45.0 Release**<br/>- Added [[Upload-QSO]] - a new Upload QSO Dialog<br/>- Added [[Download-QSL]] - a new Download QSL Dialog<br/>- Updtaed [[CW Console]] - Added FLRig CW limitation <br/>- Updated [[Debug Log Level]] - Added Debug Log Under Windows section<br/>- Updated [[Tips-&-Tricks]] - Added Controlling Icom 7300 via Flrig |
 | 09/05/2025 | **QLog v0.44.0 Release**<br/>- Updated [[Rotator]] - Updated needles description. |
