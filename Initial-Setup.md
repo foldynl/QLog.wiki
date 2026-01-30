@@ -111,7 +111,7 @@ it is possible to choose the type of interface from these options.
 * **TX Range** – TX Range of the rig. This range is used in [[Rig]] widget.
 * **RX Offset** – Manually entered RX offset for the rig or transverter.
 * **TX Offset** – Manually entered TX offset for the rig or transverter.
-* **Default PWR** – Manually entered a rig PWR value. Used in cases when a rig is disconnected or does not support "GET PWR" function
+* **Default PWR** – Manually entered a rig PWR value. Used in cases when a rig is disconnected or does not support "GET PWR" function. For TCI interface, this value represents the maximum transmitter power output (100%). The actual transmitted power is then calculated as a percentage of this value.
 * **Assigned CW Key** - the key profile that will be automatically connected when the rig will be connected. Keep in mind that there will be present only CW Key profiles that can be handled by selected rig model. Example: in case when rig does not support Morse over CAT then the profiles with such key model will be omitted. 
 * **Port Type** - some Rigs support a dual connection type (Serial/Network attached). QLog gives you the option to choose between these two connection types.
 * **Port** – Port definition depends on platform. For Windows, there is expected string in format COMx, where x is the number of the COM port (ex. COM1, COM2 etc.). For Linux, the full path to device must be defined (ex. /dev/ttyUSB0)
@@ -213,11 +213,13 @@ The default `Report` can be edited according to each operator’s preference. It
 
 <img src="https://foldynl.github.io/QLog/screens/network.png" width="40%" height="40%">
 
-Tab allows to defined a listen Port for WSJTX incoming messages or whether QLog should forward a raw UDP messages received from WSJTX to another IP.
+Tab allows to defined a listen Port for WSJTX incoming messages or whether QLog should forward a **raw UDP messages** received from WSJTX to another IP.
 
-It is also possible to enable/disable Multicast type connection. In case of enabled Multicast, it is needed to specify a valid [Mutlicast address](https://en.wikipedia.org/wiki/Multicast_address) and Time-to-Live ([TTL](https://en.wikipedia.org/wiki/Time_to_live)) value. Multicast is sent/received via all available network multicast-capable interfaces. Keep in mind that on some Linux systems it may be necessary to enable multicast on the loop-back network interface.
+It is also possible to enable/disable Multicast type connection. In case of enabled **Multicast**, it is needed to specify a valid [Mutlicast address](https://en.wikipedia.org/wiki/Multicast_address) and Time-to-Live ([TTL](https://en.wikipedia.org/wiki/Time_to_live)) value. Multicast is sent/received via all available network multicast-capable interfaces. Keep in mind that on some Linux systems it may be necessary to enable multicast on the loop-back network interface.
 
-An user can also define a list of IP addresses to which the QLog's Notification will be sent. More about the QLog's Notification in section [[Notifications]].
+**Color CQ spots** option controls whether QLog sends callsign color highlighting back to WSJTX. When enabled, QLog sends color-coded status indicators back to WSJT-X for each callsign calling CQ, providing visual feedback about each station's status (e.g., new DXCC, needed band, worked before). 
+
+An user can also define a list of IP addresses to which the QLog's **Network Notification** will be sent. More about the QLog's Notification in section [[Notifications]].
 
 ## GUI
 

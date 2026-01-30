@@ -2,6 +2,6 @@ The `Rig` Widget is a very simple Rig Controller. It can change Band, Mode and R
 
 ![Screenshot](https://foldynl.github.io/QLog/screens/rig.png)
 
-It shows also a very basic information from the rig if it is enabled for the rig (a current VFO, power, XIT or RIT).
+QLog remembers the last used frequency for each band. When you switch between bands, QLog automatically tunes to the previously used frequency for that band.
 
-QLog remembers the last used frequency when an operator changes a band. Then, when the operator changes band back, QLog will tune to remembered frequency.
+You can fine-tune the frequency by scrolling the mouse wheel over the frequency display - each scroll step adjusts the frequency by 1 kHz.
