@@ -20,7 +20,16 @@ QLog can add a mark to current Bandmap. Enter mark text into Callsign text field
 
 Currently tuned RX frequency is marked with a green triangle, the TX frequency is marked with a red triangle. 
 
+## Emergency Frequencies
+
+When the current band contains an internationally recognized emergency frequency, QLog marks it with a red horizontal line and a red **SOS** label. 
+
+The following emergency frequencies are marked: 3.760 MHz,  7.110 MHz, 14.300 MHz, 18.160 MHz, 21.360 MHz, 145.550 MHz, 433.550 MHz
+
+Emergency frequency markers can be enabled/disabled via the context menu (**Show Emergency Frequencies**).
+
 | Context Menu Field | Description                                  |
 | ------------------ | -------------------------------------------- |
 | Show Band          | the displayed band can be changed            |
 | Center RX          | the Bandmap  is centered on the RX frequency |
+| Show Emergency Frequencies | Toggles the display of emergency frequency markers |

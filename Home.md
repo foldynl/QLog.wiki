@@ -54,8 +54,10 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * [[Awards]]
 * [[QSO Statistics]]
 * [[QSO Export]]
+* [[QSL-Gallery]]
 * [[Contest-Support]]
 * [[Autobackup]]
+* [[Pack-Unpack-Data]]
 * [[Shortcuts]]
 * [[Opened Ports]]
 * [[External Sources]]
@@ -72,6 +74,7 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| 13/03/2026 | **QLog v0.49.0 Release**<br/>- Added [[Pack-Unpack-Data]] - Added Computer to Computer migration option.<br/>- Added [[QSL Gallery]] - Added QSL Gallery<br/>- Updated [[Initial-Setup]] - Added Rig sharing description; Added Speed Up/Down CW Macros, Paddle Swap, Sidetone Settings<br/>- Updated [[Band Map]] - Added Emergency frequencies<br/>- Updated [[Awards]] - Added County-Based Awards<br/>- Updated [[Opened-Ports]] - Added Rig Sharing Port<br/>- Updated [[Autobackup]] - Added an explanation about database export and backup. |
 | 30/01/2026 | **QLog v0.48.0 Release**<br/>- Updated [[Rig]] - Added fine-tune the frequency description<br/>- Updated [[Awards]] - Updated screenshot<br/>- Updated [[QSO Statistics]] - Updated screenshots<br/>- Updated [[Alerts]] - Updated screenshot<br/>- Updated [[WSJTX]] - Added WSJTX Colort CQ Spot description<br/>- Updated [[Initial-Setup]] - Changed Default PWR meaning for TCI Interface, Added WSJTX Color CQ Spot Option description<br/> |
 | 06/12/2025 | **QLog v0.47.0 Release**<br/>- Updated [[Installation]] - Added Visual C++ Redistributable for Windows platform<br/>- Updated [[Initial-Setup]] - Added CIV-Addr and RTS/DTR setting to Rig Control, Added the Distance Unit Control |
 | 12/09/2025 | **QLog v0.46.0 Release**<br/>- Updated [[CW Console]] - Added Interval Macro Buttons description, Keyer HW Button Mapping<br/>- Updated [[Initial Setup]] - Keyer HW Button Mapping,  Mode's Report cursor position setting<br/>- Updated [[Notifications]] - Added Rig HeartBeat<br/>- Updated [[DX Cluster]] - Adds POTA information other source to the Comment field<br/>- Updated [[WSJTX]] - Adds POTA information to the CQ-Message<br/>- Updated [[External Sources]] - Added POTA API URL<br/>- Updated [[Shortcuts]] - Added auto-repeat CW Macro shortcuts |

@@ -48,7 +48,10 @@ The CW Keyers Profile contains parameters to define a connected Keyer and its ty
 * **Port** - Port definition depends on platform. For Windows, there is expected string in format COMx, where x is the number of the COM port (ex. COM1, COM2 etc.). For Linux, the full path to device must be defined (ex. /dev/ttyUSB0)
 * **Baudrate** – supported values are 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200. Winkey default baudrate is set to 1200 but it can be redefined.
 * **Host Name** – IP Address or hostname where network keyer is running. Currently only CWDaemon and FLDigi are network-attachable keyers.
-* **Host Name** – Port number for network-attachable keyers.
+* **Host Port** – Port number for network-attachable keyers.
+* **Swap Paddles** – Swaps the dit and dah paddle inputs. Available for WinKey v1 & v2 keyers only.
+* **Paddle Only Sidetone** – When enabled, sidetone is muted for CW sent from the host (QLog CW Console, macros); paddle entry still produces sidetone. Available for WinKey v2 only.
+* **Sidetone Freq** – Sets the sidetone frequency. Available for WinKey v2 and CWDaemon. Supported values: 400, 444, 500, 571, 666, 800, 1000, 1333, 2000, 4000 Hz.
 
 ### CW Shortcut Profiles
 
@@ -83,6 +86,8 @@ Keyer Macro can contain a plain text that is send when function key is pressed b
 | `<EXCHSTR>` | Contest Exchange Message                                     |
 | `<EXCHNR>`    | Contest Exchange Serial Number                               |
 | `<EXCHNRN>`   | Contest Exchange Serial Number (9→N, 0→T)                    |
+| `<+>` | Speed +5 WPM (`<++>` = +10 WPM, etc.) |
+| `<->` | Speed -5 WPM (`<-->` = +10 WPM, etc.) |
 
 Key macro example:
 
@@ -145,7 +150,22 @@ The operator can defined which **Rig features** can be use by QLog if the rig is
 - **CW Speed Sync** - QLog syncs CW Speed with Rig. This synchronisation can be used if, for example, Winkey2 is connected to a Rig and the Rig (eg K3X) has a build-in key. Then operators can begin QSO via Winkey2 or QLog CW Console and finish it via  build-in key in the same CW Key speed. This option is not available, when CW Key is Morse over CAT or Rig does not support "Set CW Speed" function.
 - **DX Spots to Rig** - Available only for TCI Rig. Filtered DX Spots are sent to Rig
 
-QLog automatically change the setting capabilities based on the device type which is defined inside the HamLib. 
+QLog automatically change the setting capabilities based on the device type which is defined inside the HamLib.
+
+### Rig Sharing
+
+Rig Sharing allows QLog to start a `rigctld` daemon process that exposes the connected rig to other applications on the same machine (e.g. WSJT-X, fldigi). This eliminates the need to configure a separate rigctld instance manually.
+
+**Note:** Rig Sharing is only available for **Hamlib** driver with a **Serial/USB** connected rig. It is not available for network-attached rigs or other driver types (Omnirig, TCI, FLRig).
+
+The following settings are available:
+
+* **Share Rig via port** – Enable the checkbox to activate rig sharing. Enter the TCP port number on which `rigctld` will listen. The default port is `4532`.
+* **Advanced** – Opens the advanced settings dialog with the following options:
+  * **Rigctld Path** – Path to the `rigctld` executable. Leave empty for automatic detection. Use **Auto-Detect** to locate the executable automatically or **Browse** to select it manually. The detected version is shown for reference.
+  * **Additional Arguments** – Optional extra arguments passed to `rigctld` on startup (e.g. `-v` for verbose logging).
+
+When rig sharing is enabled and the rig is connected in QLog, `rigctld` is started automatically in the background. Other applications can then connect to `localhost:<port>` using the **Hamlib NET rigctl** (model 2) interface.
 
 ### Rotators
 
