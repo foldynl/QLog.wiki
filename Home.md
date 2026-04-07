@@ -54,7 +54,7 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * [[Awards]]
 * [[QSO Statistics]]
 * [[QSO Export]]
-* [[QSL-Gallery]]
+* [[QSL Gallery]]
 * [[Contest-Support]]
 * [[Autobackup]]
 * [[Pack-Unpack-Data]]
