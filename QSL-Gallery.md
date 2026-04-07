@@ -2,10 +2,10 @@
 
 The **QSL Card Gallery** provides a visual overview of all QSL card images stored in the QLog database for both paper QSL scans and eQSL images. It is accessible from `Logbook` → `QSL Gallery`.
 
-QSL cards are stored in the database via the [[QSO-Detail]] dialog:
+QSL cards are stored in the database via the [[QSO Detail]] dialog:
 
 - **Paper QSL cards** are imported manually using the `Manage QSL Card` button in the QSL tab of the QSO Detail dialog.
-- **eQSL cards** are downloaded manually  - see [[Download-QSL]] process.
+- **eQSL cards** are downloaded manually  - see [[Download QSL]] process.
 
 ## Browsing
 
