@@ -45,8 +45,8 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
     * [[Rotator]]
     * [[WSJTX]]
 * Services
-    * [[Upload-QSO]]
-    * [[Download-QSL]]
+    * [[Upload QSO]]
+    * [[Download QSL]]
 * [[Alerts]]
 * [[Rig]]
 * [[Rotator]]
@@ -55,14 +55,14 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * [[QSO Statistics]]
 * [[QSO Export]]
 * [[QSL Gallery]]
-* [[Contest-Support]]
+* [[Contest Support]]
 * [[Autobackup]]
-* [[Pack-Unpack-Data]]
+* [[Pack-Unpack Data]]
 * [[Shortcuts]]
 * [[Opened Ports]]
 * [[External Sources]]
 * [[Debug Log Level]]
-* [[Multi-language Support]]
+* [[Multi language Support]]
 * [[Notifications]]
 * [[Tips-&-Tricks]]
 * [[POTA Activations]]
@@ -74,11 +74,11 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
-| 13/03/2026 | **QLog v0.49.0 Release**<br/>- Added [[Pack-Unpack-Data]] - Added Computer to Computer migration option.<br/>- Added [[QSL Gallery]] - Added QSL Gallery<br/>- Updated [[Initial-Setup]] - Added Rig sharing description; Added Speed Up/Down CW Macros, Paddle Swap, Sidetone Settings<br/>- Updated [[Band Map]] - Added Emergency frequencies<br/>- Updated [[Awards]] - Added County-Based Awards<br/>- Updated [[Opened-Ports]] - Added Rig Sharing Port<br/>- Updated [[Autobackup]] - Added an explanation about database export and backup. |
-| 30/01/2026 | **QLog v0.48.0 Release**<br/>- Updated [[Rig]] - Added fine-tune the frequency description<br/>- Updated [[Awards]] - Updated screenshot<br/>- Updated [[QSO Statistics]] - Updated screenshots<br/>- Updated [[Alerts]] - Updated screenshot<br/>- Updated [[WSJTX]] - Added WSJTX Colort CQ Spot description<br/>- Updated [[Initial-Setup]] - Changed Default PWR meaning for TCI Interface, Added WSJTX Color CQ Spot Option description<br/> |
+| 13/03/2026 | **QLog v0.49.0 Release**<br/>- Added [[Pack-Unpack Data]] - Added Computer to Computer migration option.<br/>- Added [[QSL Gallery]] - Added QSL Gallery<br/>- Updated [[Initial Setup]] - Added Rig sharing description; Added Speed Up/Down CW Macros, Paddle Swap, Sidetone Settings<br/>- Updated [[Band Map]] - Added Emergency frequencies<br/>- Updated [[Awards]] - Added County-Based Awards<br/>- Updated [[Opened-Ports]] - Added Rig Sharing Port<br/>- Updated [[Autobackup]] - Added an explanation about database export and backup. |
+| 30/01/2026 | **QLog v0.48.0 Release**<br/>- Updated [[Rig]] - Added fine-tune the frequency description<br/>- Updated [[Awards]] - Updated screenshot<br/>- Updated [[QSO Statistics]] - Updated screenshots<br/>- Updated [[Alerts]] - Updated screenshot<br/>- Updated [[WSJTX]] - Added WSJTX Colort CQ Spot description<br/>- Updated [[Initial Setup]] - Changed Default PWR meaning for TCI Interface, Added WSJTX Color CQ Spot Option description<br/> |
 | 06/12/2025 | **QLog v0.47.0 Release**<br/>- Updated [[Installation]] - Added Visual C++ Redistributable for Windows platform<br/>- Updated [[Initial-Setup]] - Added CIV-Addr and RTS/DTR setting to Rig Control, Added the Distance Unit Control |
 | 12/09/2025 | **QLog v0.46.0 Release**<br/>- Updated [[CW Console]] - Added Interval Macro Buttons description, Keyer HW Button Mapping<br/>- Updated [[Initial Setup]] - Keyer HW Button Mapping,  Mode's Report cursor position setting<br/>- Updated [[Notifications]] - Added Rig HeartBeat<br/>- Updated [[DX Cluster]] - Adds POTA information other source to the Comment field<br/>- Updated [[WSJTX]] - Adds POTA information to the CQ-Message<br/>- Updated [[External Sources]] - Added POTA API URL<br/>- Updated [[Shortcuts]] - Added auto-repeat CW Macro shortcuts |
-| 11/07/2025 | **QLog v0.45.0 Release**<br/>- Added [[Upload-QSO]] - a new Upload QSO Dialog<br/>- Added [[Download-QSL]] - a new Download QSL Dialog<br/>- Updtaed [[CW Console]] - Added FLRig CW limitation <br/>- Updated [[Debug Log Level]] - Added Debug Log Under Windows section<br/>- Updated [[Tips-&-Tricks]] - Added Controlling Icom 7300 via Flrig |
+| 11/07/2025 | **QLog v0.45.0 Release**<br/>- Added [[Upload QSO]] - a new Upload QSO Dialog<br/>- Added [[Download-QSL]] - a new Download QSL Dialog<br/>- Updtaed [[CW Console]] - Added FLRig CW limitation <br/>- Updated [[Debug Log Level]] - Added Debug Log Under Windows section<br/>- Updated [[Tips-&-Tricks]] - Added Controlling Icom 7300 via Flrig |
 | 09/05/2025 | **QLog v0.44.0 Release**<br/>- Updated [[Rotator]] - Updated needles description. |
 | 04/04/2025 | **QLog v0.43.0 Release**<br/>- Updated [[Band Map]] - Added Multiple bandmap support<br/>- Updated [[Initial Setup]] - Supported Winkey is v1 and v2<br/>- Updated [[Tips-&-Tricks]] - Added CSN S.A.T. Configuration tip<br/>- Updated [[Tips-&-Tricks]] - Added [HamAward](https://hamaward.cloud/) / HamConnect Connection<br/>- Updated [[eQSL]] - Updated screenshot - new QSL Message Field Selection<br/>- Updated [[Debug Log Level]] - added macOS settings |
 | 14/02/2025 | **QLog v0.42.0 Release**<br/>- Updated [[Awards]] - Added Gridsquare 2,4,6-Chars<br/>- Updated [[Initial Setup]] - Added New CW Macro `<QTH>`, Renamed the Shortcuts chapter to GUI <br/>- Updated [[DX Cluster]] - Added 15-min Trend as a new DX View option<br/>- Updated [[External Sources]] - Updated IOTA Download URL, Added DX Trend URL |
