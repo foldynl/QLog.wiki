@@ -37,7 +37,7 @@ Based on information from [pota.app](https://pota.app/#/), QLog can add details 
 | Context Menu Field | Description                                                  |
 | ------------------ | ------------------------------------------------------------ |
 | Filter             | Spot Filtering - Modes, Bands, Continent, Membership, Spotter etc. |
-| Search             | Full-text search                                             |
+| Search             | Full-text search; If NewContact contains a callsign, that the callsign is pre-filled when the search is invoked. |
 | Column Visibility  | Column visibility setting                                    |
 | Clear              | Clear all Spots                                              |
 | Keep Spots         | Spots are not deleted between disconnection and connection to DXC server |

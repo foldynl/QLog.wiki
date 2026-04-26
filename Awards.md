@@ -42,3 +42,31 @@ The data is taken from the `County` (`CNTY`) ADIF field of each QSO record.
 | **Ukrainian Districts** | Districts of Ukraine |
 
 The `County` field must be filled in the QSO record for the contact to be counted. This field can be set manually in the [[QSO-Detail]] dialog or populated automatically when data is received from a callbook.
+
+## DXCC Submission List
+
+This feature directly follows the Awards overview and represents the next practical step; preparing contacts for an actual DXCC submission.
+
+<img src="https://foldynl.github.io/QLog/screens/dxccsubmissionlist.png" width="40%" height="40%">
+
+The (`Logbook` → `DXCC Submission List`) dialog allows to identify QSOs relevant for a DXCC application. The primary parameter is **My DXCC Entity**, which defines from which entity the contacts are evaluated. This follows the same principle as the Awards window; all callsigns belonging to the selected entity are included.
+
+Filtering can be further refined using:
+
+- **User Filter** – limits the selection to a specific subset of the log
+- **Category (Mixed / CW / Phone / Digital)** – corresponds to DXCC award categories
+- **Confirmation method (LoTW / Paper)** – restricts QSOs based on how they are confirmed
+- **Record status**:
+  - Not Yet Submitted
+  - Submitted (Not Granted)
+  - Already Granted
+
+This enables clear separation of:
+
+- new entities ready for submission
+- already submitted but not yet granted entries
+- entities that have already been credited
+
+Additional control is provided through **Band Scope** and explicit band selection. 
+
+The result is a dynamically updated table showing all matching QSOs in a read-only form. 

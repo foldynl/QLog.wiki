@@ -59,3 +59,23 @@ The above procedure will display all debug messages to the command line (except 
 * **Linux - flatpak** - `$HOME/.var/app/io.github.foldynl.QLog/data/hamradio/QLog`
 * **Windows** - `C:/Users/<USER>/AppData/Local/hamradio/QLog`
 * **MacOS** - `$HOME/library/Application support/hamradio/qlog`
+
+## Developer Tools
+
+<img src="https://raw.githubusercontent.com/foldynl/foldynl.github.io/master/QLog/screens/devtools.png" width="40%" height="40%">
+
+It is also possible to use **Developer Tools** (`Help` → `Developer Tools)`. These tools provide advanced functionality for debugging and working with the application internals:
+
+**Debug Log**
+
+- Configure runtime QT logging rules using custom filter expressions (e.g. `qlog.ui.*.runtime=true`)
+- Option to enable/disable logging to a file
+- Export the generated debug log to a file
+
+**SQL Console**
+
+- Execute arbitrary SQL queries directly against the application database. The connection to DB is read-only therefore it is not possible the change Database values via SQL commands.
+- Open and save SQL scripts
+- Export query results to an external file
+
+These tools are intended primarily for advanced users, debugging, and diagnostics.

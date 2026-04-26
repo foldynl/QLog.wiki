@@ -146,6 +146,7 @@ The operator can defined which **Rig features** can be use by QLog if the rig is
 - **PTT State** - QLog gets current PTT State
 - **TX Offset (XIT)** - QLog gets TX Offset (XIT)
 - **RX Offset (RIT)** - QLog gets RX Offset (RIT)
+- **Split** - QLog gets Split state;
 - **CW Key Speed** - QLog gets an Internal Rig CW Key speed from the rig - it is used when Morse Over CAT is used as a keyer.
 - **CW Speed Sync** - QLog syncs CW Speed with Rig. This synchronisation can be used if, for example, Winkey2 is connected to a Rig and the Rig (eg K3X) has a build-in key. Then operators can begin QSO via Winkey2 or QLog CW Console and finish it via  build-in key in the same CW Key speed. This option is not available, when CW Key is Morse over CAT or Rig does not support "Set CW Speed" function.
 - **DX Spots to Rig** - Available only for TCI Rig. Filtered DX Spots are sent to Rig
@@ -253,3 +254,14 @@ QLog has two groups of keyboard shortcuts:
 <img src="https://foldynl.github.io/QLog/screens/guisettings.png" width="40%" height="40%">
 
 The recording of the shortcut is initiated when the Shortcut column receives focus and ends one second after the user releases the last key. QLog checks if the new shortcut is not in conflict with an already used shortcut or fixed shortcuts. If a conflict is detected, the new shortcut is not applied.
+
+## Danger Zone
+
+This tab is intended for non-standard operations that must be performed with caution, as they cannot be undone and will result in data loss. In other words, use these functions only if you truly know what you are doing.
+
+<img src="https://foldynl.github.io/QLog/screens/dangerzone.png" width="40%" height="40%">
+
+These two options are available:
+
+1. **Delete All QSOs** – this option can be used when the operator needs to delete all QSOs from the log.
+2. **Delete Passwords from the Secure Store** – this option can be used if you want to permanently remove and subsequently uninstall QLog, including all stored passwords in the operating system’s secure store.

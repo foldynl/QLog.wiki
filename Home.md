@@ -55,6 +55,7 @@ QLog aims to be as simple as possible, but to provide everything the operator ex
 * [[QSO Statistics]]
 * [[QSO Export]]
 * [[QSL Gallery]]
+* [[QSL Label Print]]
 * [[Contest Support]]
 * [[Autobackup]]
 * [[Pack-Unpack Data]]
@@ -74,6 +75,7 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| 26/04/2026 | **QLog v0.50.0 Release**<br/>- Updated  [[Initial Setup]] - Added Rig Split Mode, Added Danger Zone Tab description<br/>- Updated [[Debug Log Level]] - Added Developer Tools<br/>- Added [[QSL Label Print]] - Added Label Print Support<br/>- Updated [[Main Window]] - Updated QSO Context menu; Added Mark QSL RCV and Mark QSL Requested<br/>- Updated [[Awards]] - Added DXCC Submission List.<br/>- Updated [[External Sources]] - Updated sources for POTA, SOTA, WWFF and Sat<br/>- Updated [[DX Cluster]] - Search can contain a pre-filled callsing from NewContact |
 | 13/03/2026 | **QLog v0.49.0 Release**<br/>- Added [[Pack-Unpack Data]] - Added Computer to Computer migration option.<br/>- Added [[QSL Gallery]] - Added QSL Gallery<br/>- Updated [[Initial Setup]] - Added Rig sharing description; Added Speed Up/Down CW Macros, Paddle Swap, Sidetone Settings<br/>- Updated [[Band Map]] - Added Emergency frequencies<br/>- Updated [[Awards]] - Added County-Based Awards<br/>- Updated [[Opened-Ports]] - Added Rig Sharing Port<br/>- Updated [[Autobackup]] - Added an explanation about database export and backup. |
 | 30/01/2026 | **QLog v0.48.0 Release**<br/>- Updated [[Rig]] - Added fine-tune the frequency description<br/>- Updated [[Awards]] - Updated screenshot<br/>- Updated [[QSO Statistics]] - Updated screenshots<br/>- Updated [[Alerts]] - Updated screenshot<br/>- Updated [[WSJTX]] - Added WSJTX Colort CQ Spot description<br/>- Updated [[Initial Setup]] - Changed Default PWR meaning for TCI Interface, Added WSJTX Color CQ Spot Option description<br/> |
 | 06/12/2025 | **QLog v0.47.0 Release**<br/>- Updated [[Installation]] - Added Visual C++ Redistributable for Windows platform<br/>- Updated [[Initial-Setup]] - Added CIV-Addr and RTS/DTR setting to Rig Control, Added the Distance Unit Control |

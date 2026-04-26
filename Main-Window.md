@@ -27,16 +27,18 @@ The QSO summary information can be displayed as a tooltip of the Callsign column
 
 Each column can be moved by the operator to the order based on preferences. This column layout is saved for future use. Operator only needs to drag the column and move it to the desired position.
 
-| Context Menu Field   | Description                                                  |
-| -------------------- | ------------------------------------------------------------ |
-| Edit Value           | Editing of the currently selected logbook field.<br>If more than one row is selected, these row are changed so that the value of the edited item is used for all selected records |
-| Export Selected      | Export currently selected logbook record                     |
+|   Context Menu Field | Description                                                  |
+| -------------------: | ------------------------------------------------------------ |
+|           Edit Value | Editing of the currently selected logbook field.<br>If more than one row is selected, these row are changed so that the value of the edited item is used for all selected records |
+|      Export Selected | Export currently selected logbook record                     |
 | Update from Callbook | For selected QSOs, add missing information from the callbook |
-| Filter Callsign      | Use currently selected callsign as a callsign filter         |
-| Lookup on Web        | Search callsign on web. The URL can be changed in `File`→`Setting` → `Callbook`→ `Web Lookup Button` |
-| Send DX Spot         | Prepare DX Spot report in the [[DX Cluster]]                 |
-| Column Visibility    | Logbook column visibility setting                            |
-| Delete               | Delete currently selected logbook record                     |
+|      Filter Callsign | Use currently selected callsign as a callsign filter         |
+|        Lookup on Web | Search callsign on web. The URL can be changed in `File`→`Setting` → `Callbook`→ `Web Lookup Button` |
+|         Send DX Spot | Prepare DX Spot report in the [[DX Cluster]]                 |
+|    Column Visibility | Logbook column visibility setting                            |
+|        Mark QSL RCVD | Mark QSO as QSL received                                     |
+|   Mark QSL Requested | Mark QSO as QSL Requested                                    |
+|               Delete | Delete currently selected logbook record                     |
 
 ### QSL Cards Management
 

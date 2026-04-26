@@ -19,15 +19,15 @@ QLog uses following external online sources
 | Club Membership    |     https://github.com/foldynl/hamradio-membeship-lists      | Member lists               |
 | MUF                |           https://prop.kc2g.com/api/stations.json            | Online Map MUF             |
 | OpenStreetMap      |                https://www.openstreetmap.org                 | Online Maps                |
-| POTA               |              https://pota.app/all_parks_ext.csv              | POTA Records               |
+| POTA               | https://github.com/foldynl/hamradio-value-lists/blob/main/lists/POTA/all_parks_ext.csv | POTA Records               |
 | POTA               |                    https://api.pota.app/                     | POTA Records               |
 | QRZ                |                 https://logbook.qrz.com/api                  | Online Log                 |
 | QRZ                |             https://xmldata.qrz.com/xml/current/             | Online Callbook            |
-| Sat Info           |       https://foldynl.github.io/QLog/data/satslist.csv       | Satellite Data             |
+| Sat Info           | https://github.com/foldynl/hamradio-value-lists/blob/main/lists/satellites/satslist.csv | Satellite Data             |
 | Solar conditionals |             https://www.hamqsl.com/solarxml.php              | SFI, K-Index, A-Index      |
-| SOTA               |         https://mapping.sota.org.uk/summitslist.csv          | SOTA Summits               |
+| SOTA               | https://github.com/foldynl/hamradio-value-lists/blob/main/lists/SOTA/summitslist.csv | SOTA Summits               |
 | Trend - DX         |                https://api.ure.es/v2/heatmap                 | 15-min Trend               |
-| WWFF               |         https://wwff.co/wwff-data/wwff_directory.csv         | WWFF Directory             |
+| WWFF               | https://github.com/foldynl/hamradio-value-lists/blob/main/lists/WWFF/wwff_directory.csv | WWFF Directory             |
 
 QLog uses following sources for build-in functionality
 
