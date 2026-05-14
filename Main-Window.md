@@ -122,18 +122,22 @@ The layout named `Classic`' is designated as the default layout, and it  cannot 
 
 In addition to defining the layout, it is also possible to define Rig, Rotator, and Antenna profiles that will be used for the given Activity. For Rig and Rotator profiles, it is also possible to specify whether the device should automatically connect. Finally, it is possible to define the values of fields that should be pre-filled when activating the given Activity. The fields are added dynamically according to which are supported and according to which operator added in the Layout tab. This means that, for example, the Contest ID value can only be defined if the Contest ID field is selected in the Layout tab. In case of SAT mode, Sat Name and Mode are only displayed if you have selected Propagation mode on SAT.
 
-### Callsign Colors	
+### Callsign Colors
 
-QLog uses different colors to indicate status depending on the state in the log.
+  QLog uses different colors to indicate DXCC status depending on what is already in the log.
 
-| State Name                       | Description                                         |
-| -------------------------------- | --------------------------------------------------- |
-| $$\color{red}{New Entity}$$      | New DXCC in the log                                 |
-| $$\color{green}{New Band/Mode}$$ | New Band Mode                                       |
-| $$\color{blue}{New Slot}$$       | DXCC worked on the band but a new mode not the band |
-| $$\color{orange}{Worked}$$       | Already Worked                                      |
-| $$\color{lightgray}{Worked}$$    | Contest DUPE                                        |
-| $${Confirmed}$$                  | Confirmed by paper QSL or LoTW                      |
+  | State Name                       | Description |
+  | -------------------------------- | ----------- |
+  | $$\color{red}{New Entity}$$      | This DXCC entity has not been worked before. |
+  | $$\color{green}{New Band/Mode}$$ | This DXCC entity has been worked before, but neither this band nor this mode group has been worked for it. |
+  | $$\color{blue}{New Slot}$$       | This DXCC entity has already been worked on this band and in this mode group, but not in this exact band + mode combination. |
+  | $$\color{orange}{Worked}$$       | This DXCC entity, band, mode group, and band/mode slot have already been worked, but not confirmed. |
+  | $$\color{lightgray}{Worked}$$    | Contest dupe. The QSO is considered a duplicate according to the active contest dupe rules. |
+  | $${Confirmed}$$                  | This DXCC entity, band, mode group, and band/mode slot have already been confirmed by one of the enabled DXCC confirmation sources. |
+
+  One important detail: Confirmed depends on the enabled confirmation sources in settings. According to the function, it may use paper QSL, LoTW, and/or eQSL depending on
+  configuration.
+
 
 ### Club Member Status Color
 
@@ -143,7 +147,7 @@ QLog uses different colors to indicate status depending on the state of Club Mem
 | -------------------------------- | --------------------------------------------------- |
 | $$\color{red}{New Club}$$        | New Club                                            |
 | $$\color{green}{New Band/Mode}$$ | New Band Mode for the club                          |
-| $$\color{blue}{New Slot}$$       | Club worked on the band but a new mode not the band |
+| $$\color{blue}{New Slot}$$       | Club has already been worked on this band and in this mode group, but not in this exact band + mode combination. |
 | $$\color{orange}{Worked}$$       | Already Worked                                      |
 | $${Confirmed}$$                  | Confirmed by paper QSL or LoTW                      |
 
