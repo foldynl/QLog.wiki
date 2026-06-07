@@ -209,6 +209,20 @@ It is possible to enable the On-AIR function for HRDLog. QLog sends the On-Air m
 
 Last but not least, in the Other tab, it is possible to specify which QSL type (Paper, LoTW, eQSL) is considered by the operator as a Confirmed QSO.
 
+The **Startup ADI** tab can be used to load QSOs appended to selected ADI/ADIF files when QLog starts. This is useful for programs that write QSOs to a file while QLog is not running.
+
+Configured files are checked only at startup. A newly added file starts at its current end, so only later appended QSOs are loaded. This is not a live file watcher. If many new QSOs are found, loading stops and the standard Import should be used.
+
+Each Startup ADI file has:
+
+- **Enabled** - enables or disables this file.
+- **Path** - ADI/ADIF file path.
+- **Station Profile** - station profile used for imported QSOs.
+- **Missing QSL Sent** - default QSL sent status used when the file does not contain a value.
+- **Last Recovery** - last saved recovery position.
+
+If **Missing QSL Sent** is set to **Custom**, the **Custom QSL Sent Defaults** section defines defaults for Paper QSL, LoTW, eQSL, and DCL. Explicit ADIF values are kept.
+
 ## Chat
 
 <img src="https://foldynl.github.io/QLog/screens/chat_setting.png" width="40%" height="40%">
@@ -222,6 +236,10 @@ QLog provides support for connecting to the Hamradio Chat server ON4KST. Within 
 <img src="https://foldynl.github.io/QLog/screens/bands.png" width="40%" height="40%">
 
 Tab shows all supported bands. The user can selectively enable or disable certain bands that will not be used. The band can be enabled/disabled by double clicking on the State value.
+
+The tab also contains the **Bandmap Guide** setting. The guide shows colored frequency hints in the Bandmap. It can be turned off or set to one of the available guide profiles. The default profile is `IARU Region 1`.
+
+Use **Manage** to edit guide profiles. A guide profile contains frequency ranges with a color and optional label. The guide is only a visual help and does not change mode identification.
 
 ## Modes
 <img src="https://foldynl.github.io/QLog/screens/modes.png" width="40%" height="40%">
@@ -244,7 +262,18 @@ An user can also define a list of IP addresses to which the QLog's **Network Not
 
 ## GUI
 
-An user can modify GUI Setting - Date & Time Format, Distance Unit (metic/imperia) and Keyboard Shortcuts.
+A user can modify GUI settings - date and time format, distance unit (metric/imperial), QSO DXCC Status Colors and keyboard shortcuts.
+
+The **QSO DXCC Status Colors** table defines user colors used for DX spots, Bandmap, WSJT-X and QSO status hints. Click a color cell to choose a color or set **No Color**.
+
+The following statuses can be configured:
+
+- **Duplicate** - already worked QSO (Contest Only.
+- **New Entity** - DXCC entity not worked yet.
+- **New Band / Mode** - new band, mode, or band and mode.
+- **New Slot** - new band and mode combination.
+- **Worked** - worked but not confirmed.
+- **Confirmed** - confirmed QSO. It has no highlight by default.
 
 QLog has two groups of keyboard shortcuts:
 

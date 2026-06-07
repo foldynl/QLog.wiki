@@ -29,6 +29,23 @@ QLog uses following external online sources
 | Trend - DX         |                https://api.ure.es/v2/heatmap                 | 15-min Trend               |
 | WWFF               | https://github.com/foldynl/hamradio-value-lists/blob/main/lists/WWFF/wwff_directory.csv | WWFF Directory             |
 
+## Value List Refresh
+
+QLog checks its downloaded value lists during application startup, as part of the database schema check. If the local file is still fresh and the database table already contains data, the download is skipped. If the file is fresh but the database table is empty, QLog reloads the data from the local file. Starting QLog with `--force-update` or `-f` downloads all value lists again.
+
+| Value list              | Source                                                                 | Refresh interval | What is updated |
+| ----------------------- | ---------------------------------------------------------------------- | ---------------- | --------------- |
+| DXCC Entities           | `https://www.country-files.com/bigcty/cty.csv`                         | 7 days           | AD1C DXCC entities and prefixes used for callsign DXCC, country, CQ zone and ITU zone lookup |
+| ClubLog CTY             | `https://cdn.clublog.org/cty.php`                                      | 7 days           | ClubLog DXCC entities, prefixes and zone exceptions |
+| Satellite Data          | `https://raw.githubusercontent.com/foldynl/hamradio-value-lists/main/lists/satellites/satslist.csv` | 10 days | Satellite names, numbers, frequencies, modes and status |
+| SOTA Summits            | `https://raw.githubusercontent.com/foldynl/hamradio-value-lists/main/lists/SOTA/summitslist.csv.gz` | 30 days | SOTA summit references, names, positions, altitude, points and validity dates |
+| WWFF Directory          | `https://raw.githubusercontent.com/foldynl/hamradio-value-lists/main/lists/WWFF/wwff_directory.csv.gz` | 21 days | WWFF references, names, locations, IOTA, locator, coordinates and validity dates |
+| IOTA Records            | `https://www.iota-world.org/islands-on-the-air/downloads/download-file.html?path=groups.json` | 30 days | IOTA reference numbers and island or group names |
+| POTA Records            | `https://raw.githubusercontent.com/foldynl/hamradio-value-lists/main/lists/POTA/all_parks_ext.csv.gz` | 30 days | POTA park references, names, active flag, entity, location, coordinates and grid |
+| Club Membership Directory | `https://raw.githubusercontent.com/foldynl/hamradio-membeship-lists/main/lists/content.csv` | 7 days | The list of available club membership lists shown in Settings |
+
+For club membership, the table above describes only the directory of available lists. The selected club member lists are downloaded separately when enabled and when QLog sees that the stored version is older than the directory version.
+
 QLog uses following sources for build-in functionality
 
 | Service   |                           URL                           | Description          |

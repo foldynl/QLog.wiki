@@ -1,72 +1,89 @@
 # QLog - Hamradio Logbook
 
-QLog is an Amateur Radio logging application for Linux, Windows. It is based on the Qt framework and uses SQLite as database back-end.
+QLog is an amateur radio logging application for Linux, MacOS, Windows. It is based on the Qt framework and uses SQLite as the database back-end.
 
-QLog aims to be as simple as possible, but to provide everything the operator expects from the log. This log is not currently focused on contests.
+QLog aims to stay simple, but still provide the tools expected from a daily station log. It is focused on general logging, station operation, awards, QSL workflows, and service integration. It is not primarily a contest logger.
 
 ## Features
 
-* Customizable GUI
-* Rig control via [Hamlib](https://hamlib.github.io/), [Omnirig v1](https://www.dxatlas.com/omnirig/)  (Windows only), [Omnirig v2](https://www.hb9ryz.ch/omnirig/)  (Windows only), [TCI](https://eesdr.com/en/), [FLRig](https://www.w1hkj.org/)
-* Rotator control via  [Hamlib](https://hamlib.github.io/), [PSTRotator](https://pstrotator.com/) 
-* [HamQTH](https://www.hamqth.com/) and [QRZ.com](https://www.qrz.com/) callbooks integration 
-* DX cluster integration 
-* [LotW](https://lotw.arrl.org/lotwuser/default), [eQSL](https://www.eqsl.cc/qslcard/Index.cfm) (including QSL pictures download),  [QRZ.com](https://www.qrz.com/), [Clublog](https://clublog.org/), [HRDLog.net](https://www.hrdlog.net/), [ON4KST](http://www.on4kst.com/chat/start.php) Chat, [Cloudlog](https://www.magicbug.co.uk/cloudlog/) / [Wavelog](https://www.wavelog.org/) (v2 or higher) integration
-* **Secure Password Storage** for all services with password or security token
-* **Online** and **Offline** map 
-* Club Member lookup
-* **CW Keyer Support** - [CWDaemon](https://cwdaemon.sourceforge.net/), [FLDigi](http://www.w1hkj.com/), Morse Over CAT, WinKey v1 & v2 compatible hardware
-* Bandmap 
-* WSJT-X integration 
-* CW Console
-* Station Location Profile support 
-* Various station statistics 
-* Basic Awards support 
-* Basic Contest support
-* Custom QSO Filters 
-* **NO** ads, **NO** user tracking, **NO** hidden telemetry - simply free and open-source
-* SQLite back-end.
+### Station Operation
+
+* Customizable GUI and station profiles
+* Rig control via [Hamlib](https://hamlib.github.io/), [Omnirig v1](https://www.dxatlas.com/omnirig/) (Windows only), [Omnirig v2](https://www.hb9ryz.ch/omnirig/) (Windows only), [TCI](https://eesdr.com/en/), and [FLRig](https://www.w1hkj.org/)
+* Rotator control via [Hamlib](https://hamlib.github.io/) and [PSTRotator](https://pstrotator.com/)
+* Bandmap, DX cluster, WSJT-X integration, CW Console, and basic contest support
+* CW keyer support: [CWDaemon](https://cwdaemon.sourceforge.net/), [FLDigi](http://www.w1hkj.com/), Morse over CAT, and WinKey v1/v2 compatible hardware
+
+### Logbook and Services
+
+* SQLite database back-end
+* Custom QSO filters, exports, statistics, awards, and QSL gallery
+* [HamQTH](https://www.hamqth.com/) and [QRZ.com](https://www.qrz.com/) callbook integration
+* [LoTW](https://lotw.arrl.org/lotwuser/default), [eQSL](https://www.eqsl.cc/qslcard/Index.cfm), [QRZ.com](https://www.qrz.com/), [Clublog](https://clublog.org/), [HRDLog.net](https://www.hrdlog.net/), [ON4KST](http://www.on4kst.com/chat/start.php), [Cloudlog](https://www.magicbug.co.uk/cloudlog/) and [Wavelog](https://www.wavelog.org/) integration
+* Secure password storage for all services with a password or security token
+* Club member lookup
+
+### Maps and Extras
+
+* Online and offline maps
+* Profile images
+* QSL label printing
+* Backup, migration, notifications, and external-source management
+* No ads, no user tracking, no hidden telemetry - simply free and open-source
 
 ## Content
+
+### Start Here
 
 * [[Installation]]
 * [[Initial Setup]]
 * [[Main Window]]
-* Additional Windows
-    * [[Alerts]]
-    * [[Band Map]]
-    * [[Chat]]
-    * [[Clock]]
-    * [[CW Console]]
-    * [[DX Cluster]]
-    * [[Online/Offline Maps]]
-    * [[Profile Image]]
-    * [[Rig]]
-    * [[Rotator]]
-    * [[WSJTX]]
-* Services
-    * [[Upload QSO]]
-    * [[Download QSL]]
-* [[Alerts]]
-* [[Rig]]
-* [[Rotator]]
-* [[Fldigi]]
-* [[Awards]]
-* [[QSO Statistics]]
+* [[Shortcuts]]
+* [[Tips-&-Tricks]]
+
+### Logging and QSO Workflows
+
+* [[QSO Detail]]
 * [[QSO Export]]
+* [[QSO Statistics]]
+* [[Awards]]
+* [[Contest Support]]
+* [[POTA Activations]]
+
+### QSL and Online Services
+
+* [[Upload QSO]]
+* [[Download QSL]]
 * [[QSL Gallery]]
 * [[QSL Label Print]]
-* [[Contest Support]]
+* [[External Sources]]
+
+### Station Tools
+
+* [[Rig]]
+* [[Rotator]]
+* [[Band Map]]
+* [[DX Cluster]]
+* [[WSJTX]]
+* [[CW Console]]
+* [[Fldigi]]
+* [[Clock]]
+
+### Maps, Alerts and Communication
+
+* [[Online/Offline Maps]]
+* [[Alerts]]
+* [[Chat]]
+* [[Notifications]]
+* [[Profile Image]]
+
+### Maintenance and Reference
+
 * [[Autobackup]]
 * [[Pack-Unpack Data]]
-* [[Shortcuts]]
 * [[Opened Ports]]
-* [[External Sources]]
 * [[Debug Log Level]]
 * [[Multi language Support]]
-* [[Notifications]]
-* [[Tips-&-Tricks]]
-* [[POTA Activations]]
 * [[Unofficial-Repositories]]
 
 ## Changelog
@@ -75,6 +92,7 @@ This table summaries all changes in QLog wiki.
 
 | Date      | Description                                                  |
 | --------- | ------------------------------------------------------------ |
+| 07/06/2026 | **QLog v0.51.0 Release**<br/>- Updated [[QSL Label Print] - Added QSL Card Print Support<br/>- Updated [[Band Map]]  - Added Guide, IBP clickable markers<br/>- Updated [[Rig]] - Added Bandmap Guide, IBP, SOS Labeles<br/>- Updated [[Awards]] - Added WAIP, WAAC, Rule Button<br/>- Updated [[Download QSL]] - Added LoTW DXCC Credits<br/>- Updated [[Initial Setup]] - Added StartupADI, Bandmap Guide, Colors for DXCC Status<br/>- Updated [[External Sources]] - Added Value List Refresh |
 | 26/04/2026 | **QLog v0.50.0 Release**<br/>- Updated  [[Initial Setup]] - Added Rig Split Mode, Added Danger Zone Tab description<br/>- Updated [[Debug Log Level]] - Added Developer Tools<br/>- Added [[QSL Label Print]] - Added Label Print Support<br/>- Updated [[Main Window]] - Updated QSO Context menu; Added Mark QSL RCV and Mark QSL Requested<br/>- Updated [[Awards]] - Added DXCC Submission List.<br/>- Updated [[External Sources]] - Updated sources for POTA, SOTA, WWFF and Sat<br/>- Updated [[DX Cluster]] - Search can contain a pre-filled callsing from NewContact |
 | 13/03/2026 | **QLog v0.49.0 Release**<br/>- Added [[Pack-Unpack Data]] - Added Computer to Computer migration option.<br/>- Added [[QSL Gallery]] - Added QSL Gallery<br/>- Updated [[Initial Setup]] - Added Rig sharing description; Added Speed Up/Down CW Macros, Paddle Swap, Sidetone Settings<br/>- Updated [[Band Map]] - Added Emergency frequencies<br/>- Updated [[Awards]] - Added County-Based Awards<br/>- Updated [[Opened-Ports]] - Added Rig Sharing Port<br/>- Updated [[Autobackup]] - Added an explanation about database export and backup. |
 | 30/01/2026 | **QLog v0.48.0 Release**<br/>- Updated [[Rig]] - Added fine-tune the frequency description<br/>- Updated [[Awards]] - Updated screenshot<br/>- Updated [[QSO Statistics]] - Updated screenshots<br/>- Updated [[Alerts]] - Updated screenshot<br/>- Updated [[WSJTX]] - Added WSJTX Colort CQ Spot description<br/>- Updated [[Initial Setup]] - Changed Default PWR meaning for TCI Interface, Added WSJTX Color CQ Spot Option description<br/> |
