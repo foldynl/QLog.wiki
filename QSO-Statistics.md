@@ -23,6 +23,7 @@ Available Statistics:
   - Big Grids
 - Histogram
   - Distance
+  - Operator Callsign
 - Show on Map
   - QSOs
   - Confirmed/Worked Grids

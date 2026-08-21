@@ -23,7 +23,7 @@ The dialog has two print modes:
 - **Label Sheet** prints labels on a sheet of adhesive labels.
 - **QSL Card** prints the same label data directly on cards.
 
-The output page size can be set to A4 or Letter.
+The output page size can be set to A4, Letter, or Custom.
 
 **Label Templates**
 In **Label Sheet** mode, the layout can be selected from predefined templates or set to **Custom**. A custom template can define the number of rows and columns, label size, margins, and horizontal or vertical spacing. This helps align the print with the physical label sheet.

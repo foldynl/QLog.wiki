@@ -31,6 +31,10 @@ The Antennas Profile contains parameters below:
 
 - **Azimuth Offset** - antennas can be configured with an Azimuth Offset, and QLog adjusts the  actual azimuth value based on the input from the rotator and azimuth offset (`real azimuth = rotator azimuth + offset`). Valid value range is -180° to 180°.
 
+- **Assigned Rotator** - The rotator that is automatically selected and connected when this antenna is in use.
+
+- **Auto-Select on Bands** - The antenna is automatically selected when the band changes to one of the selected bands.
+
 ### CW Keyers
 
 The CW Keyers Profile contains parameters to define a connected Keyer and its type
@@ -190,6 +194,12 @@ Passwords for particular callbook are stored in a secure store. The secure store
 
 **Notes** - [QRZ.com](https://shop.qrz.com/) needs a paid subscriptions to send callbook queries. [HamQTH.com](https://www.hamqth.com/) needs just a registration. These requirements come from the respective callbook.
 
+QLog can also query the QSL Manager service provided by [QSLInfo.de](https://www.qslinfo.de/) to supplement callbook data. Its primary purpose is to identify the QSL manager for a given callsign.
+
+If the callbook lookup has not already populated `QSL_VIA`, QLog stores the value returned by the QSL Manager service in this field.
+
+QLog queries the QSL Manager service only after the callbook lookup. An existing `QSL_VIA` value supplied by the callbook is therefore not overwritten.
+
 QLog can present Callsign information through a web browser (by clicking the `Web` button on the main screen). The URL used for the lookup can be configured using  the the `Web Lookup Button` option.  It is  possible to use the `<DXCALL>` macro here, which expands to a specific Callsign to URL.
 
 ## Clubs
@@ -258,6 +268,8 @@ It is also possible to enable/disable Multicast type connection. In case of enab
 
 **Color CQ spots** option controls whether QLog sends callsign color highlighting back to WSJTX. When enabled, QLog sends color-coded status indicators back to WSJT-X for each callsign calling CQ, providing visual feedback about each station's status (e.g., new DXCC, needed band, worked before). 
 
+To receive **ADIF QSOs over UDP** from fldigi, configure the port on which QLog listens for incoming records.
+
 An user can also define a list of IP addresses to which the QLog's **Network Notification** will be sent. More about the QLog's Notification in section [[Notifications]].
 
 ## GUI
@@ -283,6 +295,8 @@ QLog has two groups of keyboard shortcuts:
 <img src="https://foldynl.github.io/QLog/screens/guisettings.png" width="40%" height="40%">
 
 The recording of the shortcut is initiated when the Shortcut column receives focus and ends one second after the user releases the last key. QLog checks if the new shortcut is not in conflict with an already used shortcut or fixed shortcuts. If a conflict is detected, the new shortcut is not applied.
+
+The `DXCC Entity Flags` option can be disabled in countries where displaying certain flags may be considered controversial.
 
 ## Danger Zone
 

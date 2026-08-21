@@ -8,7 +8,14 @@ When the first QSO containing the `Contest ID` field is logged, contest mode is 
 2. **QSO Filter**: A special filter is created, showing only QSOs from the active contest.
 3. **Exchange Sequence**: The sequence counter starts. The type of sequence can be selected via `Main Menu` → `Contest` → `Sequence`.
 
-During a contest, the operator can reuse existing values from other QSO's field as an exchange. In such cases, there is no need to manually re-enter the exchange data. Instead, the operator can link the field by selecting `Main Menu` → `Contest` → `Link Exchange With` and specifying the field to use as the exchange.
+### Linking the Received Exchange
+
+During a contest, the operator can use a value from another QSO field as the received exchange. Select `Main Menu` → `Contest` → `Link Exchange With` and choose one of these options:
+
+- **Standard Linking** keeps `RcvExch` and the selected field linked. A change to either field is copied to the other. The received exchange must also be valid for the selected field.
+- **Flexible Linking** is available for the CQ and ITU zone fields. `RcvExch` can contain any contest exchange, including text. If the entered value is a valid zone number, QLog also updates the linked zone field. If it is not a valid zone number, the zone field is left unchanged. A manually entered exchange is not replaced by a later callsign lookup.
+
+For example, in a contest where a station may send either an ITU zone or an HQ abbreviation, use Flexible Linking with the ITU zone. Entering `28` updates both `RcvExch` and the ITU zone. Entering `DARC` stores `DARC` in `RcvExch` and keeps the ITU zone unchanged.
 
 At the end of the contest, the operator must stop contest mode by selecting `Main Menu` → `Contest` → `Stop`. This action will prompt the operator to decide whether to keep the contest QSO filter or remove it from the list of filters. It will also disable DUPE QSO checking and reset the sequences.
 

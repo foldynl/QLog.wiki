@@ -38,6 +38,7 @@ Each column can be moved by the operator to the order based on preferences. This
 |    Column Visibility | Logbook column visibility setting                            |
 |        Mark QSL RCVD | Mark QSO as QSL received                                     |
 |   Mark QSL Requested | Mark QSO as QSL Requested                                    |
+|        Mark QSL Sent | Mark QSO as QSL sent                                         |
 |               Delete | Delete currently selected logbook record                     |
 
 ### QSL Cards Management

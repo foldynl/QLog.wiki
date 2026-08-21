@@ -1,37 +1,10 @@
 This chapter is dedicated to helping to get the Tips & Tricks related to QLog. The chapter is aimed not only at beginners.
 
 # Table of Contents
-* [Distance Unit](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#distance-unit)
 * [Device ID and Path for Rig/ Rotor Control](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#device-id-and-path-for-rig-rotor-control)
 * [CSN S.A.T. Support](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#csn-sat-support)
 * [HamAward / HamConnect Connection](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#hamaward--hamconnect-connection)
 * [Controlling Icom 7300 via Flrig](https://github.com/foldynl/QLog/wiki/Tips-%26-Tricks#controlling-icom-7300-via-flrig)
-
-## Distance Unit
-
-The distance unit used by QLog is determined automatically based on system's locale settings, specifically the `LC_MEASUREMENT` environment variable.
-
- If locale uses the metric system (e.g., most European countries), distances will be shown in **kilometers (km)**.otherwise in **miles**.
-
-**How to check your current setting:**
-
-Open a terminal and run:
-
-`locale | grep LC_MEASUREMENT`
-
-result:
-
-`LC_MEASUREMENT="en_US.UTF-8"`
-
-In this example, `en_US` indicates the United States, so distances will be shown in **miles**.
-
-**How to override the setting (temporarily):**
-
- Start QLog with a different measurement locale like this:
-
-`LC_MEASUREMENT=cs_CZ.UTF-8 ./qlog`
-
-This will show distances in **kilometers**, regardless of your default system settings.
 
 ## Device ID and Path for Rig/ Rotor Control
 

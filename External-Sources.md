@@ -7,7 +7,7 @@ QLog uses following external online sources
 | Clublog            |                    https://clublog.org/*                     | Online Log                 |
 | DXCC Entities      |         https://www.country-files.com/bigcty/cty.csv         | CTY file                   |
 | eQSL               |                https://www.eQSL.cc/qslcard/*                 | Online QSLs                |
-| Grayline           |     https://unpkg.com/@joergdietrich/leaflet.terminator      | Online Map Grayline        |
+| Grayline           |      https://foldynl.github.io/QLog/js/L.Terminator.js       | Online Map Grayline        |
 | Grids              | https://foldynl.github.io/QLog/js/L.MaidenheadConfWorked.js  | Online Map Grids           |
 | HamQTH             |                http://www.hamqth.com/xml.php                 | Online Callbook            |
 | Heatmap            |         https://foldynl.github.io/QLog/js/heatmap.js         | Online Map Heatmap library |
@@ -21,8 +21,11 @@ QLog uses following external online sources
 | OpenStreetMap      |                https://www.openstreetmap.org                 | Online Maps                |
 | POTA               | https://github.com/foldynl/hamradio-value-lists/blob/main/lists/POTA/all_parks_ext.csv | POTA Records               |
 | POTA               |                    https://api.pota.app/                     | POTA Records               |
+| PSK Reporter       |                    mqtt.pskreporter.info                     | Heard Me feature           |
 | QRZ                |                 https://logbook.qrz.com/api                  | Online Log                 |
 | QRZ                |             https://xmldata.qrz.com/xml/current/             | Online Callbook            |
+| QSLInfo            |             https://www.qslinfo.de/api/v1/call/              | QSL Manager                |
+| RBN                |                   telnet.reversebeacon.net                   | Heard Me feature           |
 | Sat Info           | https://github.com/foldynl/hamradio-value-lists/blob/main/lists/satellites/satslist.csv | Satellite Data             |
 | Solar conditionals |             https://www.hamqsl.com/solarxml.php              | SFI, K-Index, A-Index      |
 | SOTA               | https://github.com/foldynl/hamradio-value-lists/blob/main/lists/SOTA/summitslist.csv | SOTA Summits               |

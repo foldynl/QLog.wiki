@@ -50,6 +50,8 @@
 
 `sudo apt install qlog`
 
+**Fedora** packages are available from the official Fedora repositories and can be installed with `sudo dnf install qlog trustedqsl`.
+
 **RPM packages** are available via GitHub [Releases](https://github.com/foldynl/QLog/releases/latest)
 
 **Flatpak** package is available via [Flathub](https://flathub.org/apps/io.github.foldynl.QLog). The package contains built-in TrustedQSL. 
