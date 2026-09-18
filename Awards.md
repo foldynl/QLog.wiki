@@ -2,28 +2,11 @@ The statistic about worked and confirmed award references can be shown via the `
 
 Currently following awards can be displayed:
 
-* DXCC
-* ITU
-* WAC
-* WAS
-* WAZ
-* WPX
-* IOTA
-* POTA Hunter
-* POTA Activator
-* SOTA
-* WWFF
-* Gridsquare 2-Chars
-* Gridsquare 4-Chars
-* Gridsquare 6-Chars
-* US Counties
-* Russian Districts
-* Japanese Cities/Ku/Guns
-* NZ Counties
-* Spanish DMEs
-* Ukrainian Districts
-* WAIP
-* WAAC
+* **General awards:** DXCC, ITU, WAC, WAS, WAZ, WPX, IOTA
+* **Activity programs:** POTA Hunter, POTA Activator, SOTA, WWFF
+* **Gridsquare awards:** Gridsquare 2-Chars, Gridsquare 4-Chars, Gridsquare 6-Chars
+* **County and district awards:** US Counties, Russian Districts, Japanese Cities/Ku/Guns, NZ Counties, Spanish DMEs, Ukrainian Districts
+* **Other regional awards:** WAIP, WAAC, Canada Award, Worked All North America (WANA), Worked All RAC (WARAC)
 
 Green color means confirmed record, yellow means worked record.
 
@@ -64,6 +47,9 @@ The `County` field must be filled in the QSO record for the contact to be counte
 | ----- | -------- |
 | **WAIP** | Italian provinces. Data is taken from the `State` ADIF field. |
 | **WAAC** | African DXCC entities. |
+| **Canada Award** | Canadian provinces and territories. Data is taken from the `State` ADIF field. |
+| **Worked All North America (WANA)** | North American DXCC entities from the official RAC WANA list. Contacts are matched using the `DXCC` ADIF field. |
+| **Worked All RAC (WARAC)** | RAC stations from the official RAC application form. Contacts are matched using the `Callsign` ADIF field. |
 
 ## DXCC Submission List
 

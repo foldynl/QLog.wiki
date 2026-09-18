@@ -58,7 +58,7 @@ QLog has 3 pre-defined filters
 * **Mode Filter** – only enabled modes are shown
 * **Country Filter** – only countries in the log
 * **Club** - only members of the selected club in the log 
-* **User-defined filter** can be defined via ``Logbook`` → ``QSO Filters`` setting.
+* **User-defined filter** can be defined via ``Logbook`` → ``QSO Filters`` setting. The parameters of a User-defined filter can then be quickly edited using the `...` button.
 
 All filters, callsign match, pre-defined and user-defined filters can be used in the same table. The result is computed as logical statement
 
@@ -74,7 +74,19 @@ QLog allows seamless navigation between individual fields  within the main windo
 
 The Callsign's `Enter` has two modes. The first mode is activated when a Callbook search is active (`File`→`Setting` → `Callbook` and icon ![](https://foldynl.github.io/QLog/screens/search-globe_green.svg) is shown above the Callsign field). In this scenario, pressing `Enter` in the Callsign field signifies "start searching in the Callbook." The second mode is applicable when Callbook search is inactive (![](https://foldynl.github.io/QLog/screens/search-globe_red.svg)) or temporary paused by the icon (![](https://foldynl.github.io/QLog/screens/search-globe_orange.svg)). In this case, pressing `Enter` saves the QSO. The first mode is useful if you want to quickly search for a Callsign in the active Callbook. On the other hand, the second mode is beneficial in situations where the speed of saving the QSO (especially in a pileup) takes precedence over obtaining information about DX. 
 
-If `POTA`, `SOTA` or `WWFF` is entered (`Enter` is pressed) then QLog fill/replace current QTH and Locator by `POTA`, `SOTA` or `WWFF `information. Focusing the given field and pressing enter, the `QTH` and `Locator` data are used from the xOTA definition. If there is both `POTA` and `SOTA` or `WWFF` for one connection, pressing enter in the corresponding field will use the given QTH or locator. In case of `SOTA` field, QLog shows and stores an altitude (if the altitude is available).
+### Frequency and Band Selection
+
+The `Band/Freq` field can contain either an exact frequency or only a band. Use the arrow inside the field to select `MHz` for exact frequency entry or one of the enabled bands when the exact frequency is not known. In `MHz` mode, QLog derives the band from the entered frequency. A frequency outside a known band is shown in red. In band mode, the QSO is saved with the `BAND` ADIF field while `FREQ` remains empty. Only bands enabled in `File` → `Settings` → `Band` are offered.
+
+Band selection is available when the rig is disconnected or Manual Entry mode is active. When a rig is connected, the selector is disabled and the frequency follows the rig. QLog remembers the selected input mode. Switching from a band back to `MHz` restores the last exact frequency if it belongs to that band; otherwise, it uses the band's starting frequency. The same behavior applies to the RX and TX fields when both are shown.
+
+### Manually Entered and Automatically Filled Fields
+
+QLog can fill callsign-related fields from previous QSOs, spots, callbooks, and POTA, SOTA, or WWFF directories. A value entered or changed manually by the operator takes precedence over these automatic sources. Typing, confirming, or correcting the Callsign therefore does not clear or replace manually edited `Name`, `Locator`, `QTH`, `DOK`, `IOTA`, `Email`, `County`, `Web`, `State`, or `QSL via` values. Other fields that were not edited manually continue to be cleared and filled for the current Callsign as usual.
+
+Clearing a manually edited field allows an automatic source to fill it again during a subsequent lookup or update. Clearing the entire Callsign or resetting, cancelling, or saving the QSO clears this manual-field protection for the next QSO.
+
+If `POTA`, `SOTA`, or `WWFF` is entered and `Enter` is pressed, QLog fills `QTH` and `Locator` from the corresponding directory unless those fields were edited manually. To replace a manually edited `QTH` or `Locator` with xOTA data, clear the field first and press `Enter` in the corresponding xOTA field. If more than one xOTA reference is present, pressing `Enter` in a particular field selects the data from that directory. For `SOTA`, QLog also shows and stores the altitude when it is available.
 
 Let's summarise the navigation and saving procedure
 
