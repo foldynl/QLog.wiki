@@ -5,7 +5,7 @@ Currently following awards can be displayed:
 * **General awards:** DXCC, ITU, WAC, WAS, WAZ, WPX, IOTA
 * **Activity programs:** POTA Hunter, POTA Activator, SOTA, WWFF
 * **Gridsquare awards:** Gridsquare 2-Chars, Gridsquare 4-Chars, Gridsquare 6-Chars
-* **County and district awards:** US Counties, Russian Districts, Japanese Cities/Ku/Guns, NZ Counties, Spanish DMEs, Ukrainian Districts
+* **County and district awards:** US Counties, Russian Districts, Japanese Cities/Ku/Guns, NZ Counties, Spanish DMEs, Ukrainian Districts, WAJA, Polish PGA
 * **Other regional awards:** WAIP, WAAC, Canada Award, Worked All North America (WANA), Worked All RAC (WARAC)
 
 Green color means confirmed record, yellow means worked record.

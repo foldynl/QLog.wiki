@@ -4,7 +4,7 @@ The `Rig` Widget is a very simple Rig Controller. It can change Band, Mode and R
 
 QLog remembers the last used frequency for each band. When you switch between bands, QLog automatically tunes to the previously used frequency for that band.
 
-You can fine-tune the frequency by scrolling the mouse wheel over the frequency display - each scroll step adjusts the frequency by 1 kHz.
+Scroll the mouse wheel over a digit in the frequency display to adjust the frequency by that digit's place value (for example, 1 kHz or 10 Hz per scroll step). When the pointer is over the frequency display but outside the digits, the default step is 10 Hz.
 
 The Rig widget can also show small frequency labels next to the mode information:
 

@@ -1,13 +1,13 @@
 ## Minimum Hardware Requirements
-* The recommended graphical resolution: 1920x1080
-* CPU and memory: minimum requirements the same as for your OS
-* Graphic Card with OpenGL support
+* Recommended display resolution: 1920 × 1080
+* CPU and memory: the same minimum requirements as the operating system
+* Graphics support for OpenGL
 * Serial/USB or network connection if radio control is used
 
 ### Supported OS
 * Linux
-* Windows 10 (64bit)
-* MacOS (experimental - only for developers)
+* Windows 10/11 (64-bit)
+* macOS (DMG builds are available)
 
 ### Supported Rigs
 * all supported by [Hamlib](https://hamlib.github.io/)
@@ -18,205 +18,118 @@
 
 ### Supported Rotators
 * all supported by [Hamlib](https://hamlib.github.io/)
+* all supported by [PSTRotator](https://pstrotator.com/)
 
 ### Supported Keyers
 
 - [CWDaemon](https://cwdaemon.sourceforge.net/)
-- [FLDigi](http://www.w1hkj.com/)
+- [fldigi](http://www.w1hkj.com/)
 - Morse Over CAT
-- WinKey v2 compatible hardware
+- WinKey v1/v2 compatible hardware
 
 ### Supported Secure Password Storage
 * Linux: LibSecretKeyring, GnomeKeyring, Kwallet4, Kwallet5
 * Windows: Windows Credential Store
-* MacOS: macOS Keychain
+* macOS: macOS Keychain
 
 ### Third-party software
 
-* [TQSL](http://www.arrl.org/tqsl-download) – optional, needed for LoTW support
+* [TrustedQSL](http://www.arrl.org/tqsl-download) – optional, needed for LoTW uploads; included in the Flatpak package
 
 ## Installation Steps - Users
 
 ### Linux
-**Prerequisites**
 
-- Installed Trusted QSL (Optional) - ``apt install trustedqsl``
+Use the Ubuntu PPA or Fedora repository for native installation on those distributions. Flatpak or AppImage are the recommended alternative for other distributions.
 
-**DEB packages** for currently supported Ubuntu versions are available for amd64 and arm64 platforms via [Ubuntu PPA](https://launchpad.net/~foldyna/+archive/ubuntu/qlog). Ubuntu users can use following commands:
+**Ubuntu — maintainer PPA**
 
-`sudo add-apt-repository ppa:foldyna/qlog`
+DEB packages for amd64 and arm64 are available from the [QLog PPA](https://launchpad.net/~foldyna/+archive/ubuntu/qlog). Check the PPA for available Ubuntu releases.
 
-`sudo apt update`
+```bash
+sudo add-apt-repository ppa:foldyna/qlog
+sudo apt update
+sudo apt install qlog
+```
 
-`sudo apt install qlog`
+**Fedora — distribution repository or GitHub Releases**
 
-**Fedora** packages are available from the official Fedora repositories and can be installed with `sudo dnf install qlog trustedqsl`.
+```bash
+sudo dnf install qlog
+```
 
-**RPM packages** are available via GitHub [Releases](https://github.com/foldynl/QLog/releases/latest)
+Alternatively, install an RPM from [GitHub Releases](https://github.com/foldynl/QLog/releases/latest) matching the Fedora release and architecture. See the [Fedora package page](https://packages.fedoraproject.org/pkgs/qlog/qlog/) for repository versions.
 
-**Flatpak** package is available via [Flathub](https://flathub.org/apps/io.github.foldynl.QLog). The package contains built-in TrustedQSL. 
+**Flatpak — Flathub**
 
-**Snap** is not planned at this moment.
+Install QLog from [Flathub](https://flathub.org/apps/io.github.foldynl.QLog). With Flathub configured:
 
-The above packages are maintained by the application maintainer. However, there are many other unofficial packages available for other distributions — see the [[Unofficial Repositories]].
+```bash
+flatpak install flathub io.github.foldynl.QLog
+```
 
+The Flatpak package includes TrustedQSL.
+
+**AppImage and RPM packages**
+
+AppImage builds and RPM packages are available from [GitHub Releases](https://github.com/foldynl/QLog/releases/latest). Choose an artifact matching the distribution and architecture. To run an AppImage, make the downloaded file executable and launch it.
+
+**Other distribution packages**
+
+| Distribution | Installation |
+| --- | --- |
+| [Debian forky](https://packages.debian.org/forky/qlog) | `sudo apt install qlog` |
+| [openSUSE Tumbleweed](https://software.opensuse.org/package/QLog) | `sudo zypper install QLog` |
+
+These packages are maintained by their respective distributions. Further packaging options are listed in [[Unofficial Repositories]] and on [Repology](https://repology.org/project/qlog/versions).
+
+**LoTW uploads**
+
+Install [TrustedQSL](http://www.arrl.org/tqsl-download) separately unless it is included in the selected package:
+
+- Ubuntu and Debian: `sudo apt install trustedqsl`
+- Fedora: `sudo dnf install trustedqsl`
 
 ### Windows
+
+Download the 64-bit installer from [GitHub Releases](https://github.com/foldynl/QLog/releases/latest).
+
 **Prerequisites**
 
-- Installed [Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version)
-- Installed [TQSL](http://www.arrl.org/tqsl-download) (Optional)
-- Installed [Omnirig v1](https://www.dxatlas.com/omnirig/) (Optional)
-- Installed [Omnirig v2](https://www.hb9ryz.ch/omnirig/) (Optional)
+- Install the [Microsoft Visual C++ Redistributable for x64](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version).
+- Install [TrustedQSL](http://www.arrl.org/tqsl-download) if LoTW uploads are used.
+- Install [OmniRig v1](https://www.dxatlas.com/omnirig/) or [v2](https://www.hb9ryz.ch/omnirig/) only if the corresponding rig-control backend is selected.
 
-**WIN64** Installation .exe packages are available via GitHub [Releases](https://github.com/foldynl/QLog/releases/latest).
+### macOS
 
-### MacOS
+DMG builds are published in [aa5sh/QLog Releases](https://github.com/aa5sh/QLog/releases). Build and packaging issues for those DMGs should be reported to their maintainer.
 
-MacOS DMG: https://github.com/aa5sh/QLog/releases
+For installation or packaging problems with distribution or community builds, contact the package maintainer.
+
+After installation, continue with [[Initial Setup]] to configure station and device profiles.
 
 ## Installation Steps - Developers
 
-### Prerequisites
+QLog uses C++11, Qt5 or Qt6, and qmake. The build instructions are maintained in [Building QLog](https://github.com/foldynl/QLog/blob/master/BUILDING.md) in the source repository:
 
-- Installed Qt
-- Installed [qtkeychain-devel](https://github.com/frankosterfeld/qtkeychain) library and headers
-- Installed [OpenSSL-devel](https://wiki.openssl.org/index.php/Binaries) libraries and headers
-- Installed [HamLib-devel](https://github.com/Hamlib/Hamlib/releases/latest) libraries and headers
+- [Dependencies](https://github.com/foldynl/QLog/blob/master/BUILDING.md#dependencies)
+- [Linux](https://github.com/foldynl/QLog/blob/master/BUILDING.md#linux) — Debian, Ubuntu and Fedora dependencies; configuration and compilation in a separate build directory
+- [Windows](https://github.com/foldynl/QLog/blob/master/BUILDING.md#windows) — MSVC and Qt6, dependency paths, Qt Creator and command-line builds
+- [macOS](https://github.com/foldynl/QLog/blob/master/BUILDING.md#macos) — Xcode command line tools, Homebrew and Qt Creator
+- [qmake options](https://github.com/foldynl/QLog/blob/master/BUILDING.md#qmake-options) — library paths, Hamlib version overrides and installation prefix
 
-`qmake` supports listed input parameters that affect the compilation process.
+For container builds, AppImage and RPM packaging, and Windows installer generation, see [Packaging](https://github.com/foldynl/QLog/blob/master/packaging/README.md).
 
-- `HAMLIBINCLUDEPATH` - the path to Hamlib Includes 
-- `HAMLIBLIBPATH` - the path to Hamlib Library 
-- `HAMLIBVERSION_MAJOR` - Hamlib version - major number (must be present if `pkg-config` cannot determine Hamlib version)
-- `HAMLIBVERSION_MINOR` - Hamlib version - minor number (must be present if `pkg-config` cannot determine Hamlib version)
-- `HAMLIBVERSION_PATCH` - Hamlib version - patch number (must be present if `pkg-config` cannot determine Hamlib version)
-- `PTHREADINCLUDEPATH`  - the path to pthread Includes - needed for Windows Hamlib 4.5 and later. Leave empty if system libraries should be used.
-- `PTHREADLIBPATH` - the path to pthread Library - needed for Windows Hamlib 4.5 and later. Leave empty if system libraries should be used.
-- `QTKEYCHAININCLUDEPATH` - the path to QtKeyChain Includes 
-- `QTKEYCHAINLIBPATH`- the path to QtKeyChain Library
+### macOS development builds
 
-Leave variables empty if system libraries and Hamlib version autodetect (calling `pkg-config`) should be used during compilation (for Windows, the parameter must be present)
+For local macOS builds, add `QLOG_MACOS_ADHOC_SIGN=1` to the qmake arguments in Qt Creator or on the command line to enable automatic ad hoc signing. This allows macOS to authorize native alert notifications. Signing is disabled by default and requires no certificate.
 
-An example of use:
+Re-run qmake and rebuild after changing the option. When enabled, `qlog.app` is signed after each link.
 
-`
-C:/Qt/6.4.1/msvc2019_64/bin/qmake.exe C:\Users\devel\development\QLog\QLog.pro -spec win32-msvc "CONFIG+=qtquickcompiler" "HAMLIBINCLUDEPATH = C:\Users\devel\development\hamlib\include" "HAMLIBLIBPATH =  C:\Users\devel\development\hamlib\lib\gcc" "HAMLIBVERSION_MAJOR = 4" "HAMLIBVERSION_MINOR = 5" "HAMLIBVERSION_PATCH = 0" "QTKEYCHAININCLUDEPATH = C:\Users\devel\development\qtkeychain_build\include" "QTKEYCHAINLIBPATH = C:\Users\devel\development\qtkeychain_build\lib" && C:/Qt/Tools/QtCreator/bin/jom/jom.exe qmake_all
-`
+To sign an existing build manually, run these commands from its build directory:
 
-### Linux
-
-for Debian:
-
-`sudo apt-get -y install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools libsqlite3-dev libhamlib++-dev libqt5charts5-dev qttools5-dev-tools libqt5keychain1 qt5keychain-dev qtwebengine5-dev build-essential libqt5serialport5-dev pkg-config libqt5websockets5-dev libssl-dev`
-
-for Debian (QT6):
-
-`sudo apt-get -y install libhamlib-dev build-essential pkg-config qt6-base-dev qtkeychain-qt6-dev qt6-webengine-dev libqt6charts6-dev libqt6serialport6-dev libqt6webenginecore6-bin libqt6svg6-dev libgl-dev libqt6websockets6-dev libssl-dev`
-
-for Fedora:
-
-`dnf install qt5-qtbase-devel qt5-qtwebengine-devel qt5-qtcharts-devel hamlib-devel qtkeychain-qt5-devel qt5-qtserialport-devel pkg-config qt5-qtwebsockets-devel libsqlite3x-devel openssl-devel`
-
-for all:
-
-`git clone https://github.com/foldynl/QLog.git`
-
-`cd  QLog`
-
-for Debian:
-
-`qmake QLog.pro`
-
-for Debian (QT6):
-
-`qmake6 QLog.pro`
-
-for Fedora:
-
-`/usr/bin/qmake-qt5`
-
-NOTE: if it is necessary then use `qmake` input parameters described above to affect compilation. The input parameter must be use in case when Hamlib or qtkeychain are compiled from their source code repos.
-
-for all:
-
-`make`
-
-### Windows
-
-Prerequisites
-
-- [Visual Studio 2022](https://visualstudio.microsoft.com/vs/community/)
-- QT with source codes (6.x, Qt Webengine, OpenSSL Toolkit)
-- [Omnirig v1](https://www.dxatlas.com/omnirig/) 
-- [Omnirig v2](https://www.hb9ryz.ch/omnirig/)
-- [Hamlib](https://github.com/Hamlib/Hamlib/releases) 
-  - hamlib-w64-4.5.5.exe is the latest 
-    - Need to run the following commands to "fix" the library *** Fix Paths if necessary ***
-      CD "C:\Program Files\hamlib-w64-4.5.5\lib\msvc"
-      "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\bin\Hostx64\x64\link.exe" /lib /machine:X64 /def:libhamlib-4.def
-      copy libhamlib-4.lib hamlib.lib
-- Install C++ Module - https://learn.microsoft.com/en-us/vcpkg/get_started/get-started-vscode?pivots=shell-powershell
-
-	cd C:\Program Files\Microsoft Visual Studio\2022\Community\VC\vcpkg
-	vcpkg install pthreads
-	vcpkg install qtkeychain-qt6
-
-System Environmental Path Settings
-	C:\Program Files\hamlib-w64-4.5.5\bin
-	C:\QTTools\vcpkg\packages\qtkeychain-qt6_x64-windows\bin
-
-Clone QLog Master Branch
-In QT Creator Projects->Desktop Qt 6.8.0 MSVC2022 64Bit->Build Steps->Additional Arguments
-	**** You need to update the paths accordingly ****
-	**** Need to be on same line seperated by spaces ****
-	"HAMLIBINCLUDEPATH='C:\Program Files\hamlib-w64-4.5.5\include'" 
-	"HAMLIBLIBPATH='C:\Program Files\hamlib-w64-4.5.5\lib\msvc'" 
-	"HAMLIBVERSION_MAJOR=4" 
-	"HAMLIBVERSION_MINOR=5" 
-	"HAMLIBVERSION_PATCH=5" 
-	"QTKEYCHAININCLUDEPATH=C:\QTTools\vcpkg\packages\qtkeychain-qt6_x64-windows\include" 
-	"QTKEYCHAINLIBPATH=C:\QTTools\vcpkg\packages\qtkeychain-qt6_x64-windows\lib" 
-	"PTHREADLIBPATH=C:\QTTools\vcpkg\packages\pthreads_x64-windows\lib" 
-	"PTHREADINCLUDEPATH=C:\QTTools\vcpkg\packages\pthreads_x64-windows\include"
-
-### MacOS
-
-In order to build QLog on MacOS, following prerequisites must be satisfied.
-
-1. [Xcode](https://github.com/foldynl/QLog/tree/master#xcode) command line tools
-2. [Homebrew](https://brew.sh)
-3. [Qt](https://www.qt.io) with QtCreator
-
-##### Xcode
-
-Xcode command line tools can be installed by issuing a command in command terminal:
-
+```bash
+codesign --force --sign - qlog.app
+codesign --verify --strict --verbose=2 qlog.app
+open qlog.app
 ```
-xcode-select --install
-```
-
-**N.B.:** This command doesn't install Xcode itself, however It will take some time to download and
- install the tools anyway.
-
-##### MacOS build
-
-Dependencies before building QLog are:
-
-```
- brew install qt6
- brew link qt6 --force
- brew install hamlib
- brew link hamlib --force
- brew install qtkeychain
- brew install dbus-glib
- brew install brotli
- brew install icu4c
- brew install pkg-config
-```
-
-As soon as the steps above are finished, QLog source can be opened in QtCreator, configured, built and run.
-QLog app (qlog.app) from the build artifacts folder can be later copied (`installed`) to `~/Applications` and
-accessed via Spotlight search bar.
-
-NOTE: if it is necessary then use `qmake` input parameters described above to affect compilation. The input parameter must be use in case when Hamlib or qtkeychain are compiled from their source code repos.

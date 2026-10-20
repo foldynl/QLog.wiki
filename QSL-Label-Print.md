@@ -17,6 +17,12 @@ QSOs are grouped by callsign. If there are more QSOs for one callsign than the s
 
 After printing or PDF export, QLog can mark the matching QSOs as sent.
 
+**QSL Ordering and Routing**
+
+- **Order** sorts labels by **Callsign** or **QSL Route**. QSL Route uses the QSL manager's destination when available, otherwise the contacted station's destination.
+- **QSL Manager** prints `via <callsign>` next to the station callsign, using a valid manager callsign from the QSO's QSL Via field.
+- **Route Prefix** prints the destination DXCC prefix in the footer of each label or card.
+
 **Print Mode**
 The dialog has two print modes:
 

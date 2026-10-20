@@ -122,6 +122,7 @@ it is possible to choose the type of interface from these options.
 * **TX Offset** – Manually entered TX offset for the rig or transverter.
 * **Default PWR** – Manually entered a rig PWR value. Used in cases when a rig is disconnected or does not support "GET PWR" function. For TCI interface, this value represents the maximum transmitter power output (100%). The actual transmitted power is then calculated as a percentage of this value.
 * **Assigned CW Key** - the key profile that will be automatically connected when the rig will be connected. Keep in mind that there will be present only CW Key profiles that can be handled by selected rig model. Example: in case when rig does not support Morse over CAT then the profiles with such key model will be omitted. 
+* **Output** - Defines which output is used for keying. Available only with WinKey version 2.1 and newer.
 * **Port Type** - some Rigs support a dual connection type (Serial/Network attached). QLog gives you the option to choose between these two connection types.
 * **Port** – Port definition depends on platform. For Windows, there is expected string in format COMx, where x is the number of the COM port (ex. COM1, COM2 etc.). For Linux, the full path to device must be defined (ex. /dev/ttyUSB0)
 * **Baudrate** – supported values are 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200
@@ -297,6 +298,16 @@ QLog has two groups of keyboard shortcuts:
 The recording of the shortcut is initiated when the Shortcut column receives focus and ends one second after the user releases the last key. QLog checks if the new shortcut is not in conflict with an already used shortcut or fixed shortcuts. If a conflict is detected, the new shortcut is not applied.
 
 The `DXCC Entity Flags` option can be disabled in countries where displaying certain flags may be considered controversial.
+
+## Backup
+
+QLog automatically backs up QSOs in ADX format at startup when seven days have passed since the last backup, and before a database upgrade. ADX preserves accented characters. These backups contain QSOs, not all QLog settings.
+
+- **Keep an additional copy in another folder** - enables extra copies while keeping the internal backups. Changes take effect at the next startup.
+- **Folder** - selects where the extra copies are saved. Use **Browse** to choose a folder.
+- **Copies to keep** - sets how many extra backups are kept (default: 10). Older copies are removed after a successful copy.
+
+The tab shows the date of the last successful internal backup and any backup error. A warning also appears in the main window if a backup fails.
 
 ## Danger Zone
 

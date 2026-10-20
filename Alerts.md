@@ -10,6 +10,15 @@ The alerts are
 
 2. sent as the Spot Alert Notification message (see [[Notifications]] for more details).
 
+3. shown as native operating system notifications when **Notification Popup** is enabled for the rule.
+
+**Notification Popup**
+
+- **Enable** - shows a native OS notification when the rule matches.
+- **Sound** - requests the OS notification sound when checked, or a silent notification when unchecked. QLog does not offer a custom sound. The OS controls the sound, volume, and Do Not Disturb.
+- **Test** - sends a test notification using the current Sound setting.
+- **Notification Dedup** - sets the time in minutes before the same rule can notify again for the same callsign, band, and mode. A spot on another band or mode can notify immediately. The default is 5 minutes. This only limits OS notifications; matching spots still appear in the Alert Window.
+
 The rule can define matching parameters for these fields from **DX Station**:
 
 | Field        | Comment                                                      |
@@ -19,7 +28,7 @@ The rule can define matching parameters for these fields from **DX Station**:
 | Source       | From which source spots are evaluated.<br>Currently supported are: `DX Cluster`, `WSJTX` |
 | DX Callsign  | Regular expression for matching DX Callsign. <br>The field implements Perl-compatible regular expressions<br>See more detail in [QRegularExpression](https://doc.qt.io/qt-5/qregularexpression.html). You can also use [Online RegExp Editor](https://regex101.com/) to validate your regular expression. |
 | Country      | Specifies the DX callsign's country                          |
-| Log Status   | specified the status in the log (new Entity, new Band etc.)  |
+| Log Status   | Filters spots by DXCC status in the log (see below).          |
 | Spot Comment | Regular expression for matching DX Comment. <br/>The field implements Perl-compatible regular expressions<br/>See more detail in [QRegularExpression](https://doc.qt.io/qt-5/qregularexpression.html). You can also use [Online RegExp Editor](https://regex101.com/) to validate your regular expression. |
 | ITU          | ITU Zone - Empty field means inactive                        |
 | CQZ          | CQ Zone - Empty field means inactive                         |
@@ -39,3 +48,21 @@ The rule can also define matching parameters for **Spotter**:
 | Country   | Specifies the Spotter's country                              |
 | Continent | If the main checkbox is unchecked then continent information is not evaluated. |
 
+**Log Status**
+
+Enable **Log Status** to filter by DXCC progress in your log. When disabled, log status is ignored.
+
+- **DXCC has not been worked** - matches a DXCC entity you have not worked for the selected `Band / mode` options.
+- **DXCC has not been confirmed** - matches a DXCC entity you have not confirmed for those options. Confirmation sources are selected in Settings.
+- **Band / mode**  - checks all bands and modes, the spot's band, the spot's mode, or the spot's band and mode.
+
+For a custom selection, choose **Selected DXCC statuses...**. The **Custom Log Status Condition** dialog lets you select:
+
+- **New Entity** - DXCC entity not worked yet.
+- **New Band** - DXCC entity not worked on the spot's band.
+- **New Mode** - DXCC entity not worked in the spot's mode.
+- **New Slot** - DXCC entity not worked on the spot's band and mode combination.
+- **Worked** - worked, but not confirmed for that band and mode.
+- **Confirmed** - confirmed for that band and mode.
+
+A spot matches if it has any selected status. Use **OK** to apply the selection or **Cancel** to keep the previous settings. Use **Edit...** to change a custom selection, or choose a standard condition to return to the band and mode options.

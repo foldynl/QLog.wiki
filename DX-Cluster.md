@@ -20,13 +20,24 @@ The DX Cluster views that are supported are:
 
 The supported pre-defined commands that can be sent to DX Cluster servers are:
 
-* **Spot Last QSO** - sends last saved spot to DX Cluster
+* **Spot QSO / Last QSO** - prepares a spot for the current QSO when its callsign is filled in, otherwise for the last saved QSO.
 * **Show HF Stats** - shows HF statistics collected by server
 * **Show VHF Stats** - shows VHF statistics collected by server
 * **Show WCY** - shows WCY messages collected by server
 * **Show WWV** - shows WWV messages collected by server
 
 All mentioned commands are available only if the connected DX Cluster is DXSpider.
+
+**Spot Comment Template**
+
+- **Comment Template** in the command menu sets an automatic spot comment. Use plain text and macros such as `<MODE>`, `<RST>`, or `<DXLOCATOR>`. Leave it empty for no automatic comment.
+- **Test Macro** previews the comment using the current QSO, or the last saved QSO if no callsign is entered in **New QSO**. The test does not save or send anything.
+- The prepared spot appears in the command field, where it can be edited before sending.
+- Missing callsign or exact frequency is shown by a warning icon and tooltip. If a macro needs missing QSO data, the spot is prepared without the comment and a warning explains why.
+
+Example: `<MODE> <RST> in <DXLOCATOR>` becomes `FT8 -10 in JO70AB` when the QSO mode is FT8, the sent report is -10, and the DX gridsquare is JO70AB.
+
+For the common DX Cluster format, `<DXLOCATOR><PROP><MYLOCATOR>` becomes `JO70AB<ES>JN89EF` when the DX gridsquare is JO70AB, propagation mode is ES, and your gridsquare is JN89EF. `<PROP>` adds the angle brackets around the propagation mode.
 
 Each column can be moved by the operator to the order based on preferences. This column layout is saved for future use so the operator only needs to drag the column and move it to the desired position.
 
