@@ -30,6 +30,8 @@ All mentioned commands are available only if the connected DX Cluster is DXSpide
 
 **Spot Comment Template**
 
+See [Macros in Initial Setup](Initial-Setup#macros) for the full list of QSO macros, including `<COMMENT>` and `<MYNOTES>`.
+
 - **Comment Template** in the command menu sets an automatic spot comment. Use plain text and macros such as `<MODE>`, `<RST>`, or `<DXLOCATOR>`. Leave it empty for no automatic comment.
 - **Test Macro** previews the comment using the current QSO, or the last saved QSO if no callsign is entered in **New QSO**. The test does not save or send anything.
 - The prepared spot appears in the command field, where it can be edited before sending.
@@ -38,6 +40,20 @@ All mentioned commands are available only if the connected DX Cluster is DXSpide
 Example: `<MODE> <RST> in <DXLOCATOR>` becomes `FT8 -10 in JO70AB` when the QSO mode is FT8, the sent report is -10, and the DX gridsquare is JO70AB.
 
 For the common DX Cluster format, `<DXLOCATOR><PROP><MYLOCATOR>` becomes `JO70AB<ES>JN89EF` when the DX gridsquare is JO70AB, propagation mode is ES, and your gridsquare is JN89EF. `<PROP>` adds the angle brackets around the propagation mode.
+
+## Reading Incoming Spots
+
+Move the mouse over a spot to make its row bold. When the list is long enough to scroll, the spot under the mouse stays in the same place as new spots arrive. The alternating row backgrounds also stay steady, making the spot easier to read.
+
+Move the mouse outside the table to return to the newest spots at the top. New spots are received normally while reading.
+
+## Comment Takeover
+
+Enable `Comment Takeover` in the DX Cluster menu to copy a spot's comment into the `New QSO` comment field when clicking a spot in DX Cluster or the [Bandmap](Band-Map). This option is off by default. QLog remembers the setting.
+
+The copied comment replaces any text already in the QSO comment field. If the spot has no comment, the field is cleared.
+
+Personal [Bandmap notes](Band-Map#spot-notes) have their own choice: `Save locally`, `Save to My Notes`, or `Save to Comment`. This choice works independently of Comment Takeover. With `Save to Comment`, the note is added after any copied spotter comment.
 
 Each column can be moved by the operator to the order based on preferences. This column layout is saved for future use so the operator only needs to drag the column and move it to the desired position.
 

@@ -41,9 +41,14 @@ The above example configuration results in a simple field entry area that looks 
 ![Screenshot 2024-11-23 at 5 02 03 PM](https://foldynl.github.io/QLog/screens/pota_new_contact.png)
 
 # Logging QSOs
-Nothing special here. Following on from the example configuration above: enter the remote station's callsign and press tab to focus the signal report fields, then tab again to the POTA field and other fields. If you'd like to focus directly to the POTA field after entering the callsign, press space. Pressing enter at any time or clicking on Save will save the contact to your log database.
 
-You may wish to add POTA and My POTA Ref to the log history columns for better visibility on park to park contacts and to differentiate between POTA vs other contacts in your log. This can be done by right clicking on the column headers, allowing you to choose new columns to show or remove columns currently visible.
+Enter the other station's callsign in **New Contact**. QLog looks for that station in the latest POTA.app spots. QLog downloads the list when it starts and checks for updates once a minute. If it finds the station on or near the frequency you're listening on, it fills in the **POTA** field with the park reference. If you've set only a band, QLog looks for the station on that band.
+
+With the layout shown above, press **Tab** to move through the signal reports or press **Space** after the callsign to go straight to **POTA**. For a park-to-park contact, check the other station's park reference and fill it in or correct it if needed. QLog takes your own park reference from your station profile. Click **Save** to log the contact.
+
+You may also see a note like `[+] POTA CA-5166` in a **DX Cluster** comment or next to a CQ call in **WSJT-X**. The `[+]` means QLog found the park on POTA.app and added it to the display.
+
+To see both parks in your logbook, right-click a column header and show **POTA** for the other station's park and **My POTA Ref** for your own.
 
 ![Screenshot 2024-11-23 at 5 02 03 PM](https://foldynl.github.io/QLog/screens/pota_logbook.png)
 

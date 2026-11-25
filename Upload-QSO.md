@@ -8,6 +8,37 @@ After a successful upload, the status of each QSO is updated accordingly to refl
 
 It is also possible to send QSOs that are currently marked as "do not send" or "ignore". By selecting `Included QSO with Sent Status` = `No`/`Ignore`, these QSOs will be sent. Under normal circumstances, there is no need to use this option, but some log applications, including earlier versions of QLog (up to v0.19), may have mistakenly marked the Sent status.
 
+## Monitoring
+
+Monitoring helps keep track of QSOs waiting to be uploaded. **It does not upload QSOs automatically.** It uses the upload status saved in QLog and does not check the online logbooks.
+
+### Set up monitoring
+
+1. Open **Upload QSOs** and tick the services to watch, such as LoTW and Clublog.
+2. Open the **Monitoring** menu and choose:
+
+   - **Watch all QSOs without filter** to watch the whole logbook for the ticked services.
+   - **Watch QSOs matching the selected filter** to watch only QSOs for the selected callsign and locator, or Station Profile. Select the filter in the dialog before choosing this option.
+
+3. The choice is saved immediately and is remembered after restarting QLog. The dialog can be closed without starting an upload.
+
+The **Monitoring** menu shows the saved services and filter. Changing the service checkboxes or filter in the dialog does not change monitoring until a watch option is chosen again. The new choice replaces the previous one.
+
+### Read the upload indicators
+
+When monitoring is on, **Uploads** appears in the bottom bar of the main window, with one indicator for each watched service:
+
+- **Green dot**: no QSOs are waiting to be uploaded within the saved filter.
+- **Orange dot**: some QSOs are waiting to be uploaded.
+- **Grey circle**: QLog is updating the counts. Wait a moment.
+- **Red cross**: QLog cannot show a reliable count. Hold the mouse over **Uploads** to read the reason. If the saved Station Profile no longer exists, select another filter and save the monitoring choice again.
+
+Hold the mouse over **Uploads** to see the service names, QSO counts and saved filter. The counts update automatically as the logbook changes. For services that support it, the counts also include edited QSOs that need to be uploaded again.
+
+Click **Uploads** to open the upload dialog. Check the services and filter, then click **Upload** to send the QSOs. After a successful upload, the counts update automatically.
+
+To turn monitoring off, open **Monitoring** in the upload dialog and choose **Stop watching**. The **Uploads** indicators disappear.
+
 ## eQSL
 
 **Settings**: `File` → `Setting`→ `Sync & QSL`→ `eQSL`

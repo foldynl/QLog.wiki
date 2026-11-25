@@ -4,6 +4,8 @@ QLog is an amateur radio logging application for Linux, MacOS, Windows. It is ba
 
 QLog aims to stay simple, but still provide the tools expected from a daily station log. It is focused on general logging, station operation, awards, QSL workflows, and service integration. It is not primarily a contest logger.
 
+Which DXCC entities have I worked on 20 m but still need on 15 m? With the optional [QLog-MCP](https://github.com/foldynl/QLog-MCP) server, you can ask an AI assistant questions like this about your own logbook. The project page includes setup instructions and more questions to try.
+
 ## Features
 
 ### Station Operation

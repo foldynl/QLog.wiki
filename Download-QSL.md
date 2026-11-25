@@ -1,10 +1,17 @@
 <img src="https://foldynl.github.io/QLog/screens/downloadqsl.png" width="40%" height="40%">
 
-The **Download QSLs** function only retrieves the confirmation status of QSOs from particular services (i.e., whether a QSL card has been received or not).
+Use `Service` → `Download QSLs` to update QSL information for contacts already in your logbook.
+
+On the first download after upgrading to QLog 0.55.0, QLog may suggest January 1, 1900 to cover the full history. You can choose a later date before clicking **Download**.
 
 ## eQSL
 
 **Settings**: `File` → `Setting`→ `Sync & QSL`→ `eQSL`
+
+* **QSLs Since** selects confirmations added to eQSL on or after the chosen date. Use this for regular downloads. After a successful download, QLog updates the suggested date.
+* **QSOs Since** selects confirmations for contacts made on or after the chosen date. After a successful download, QLog remembers the date you entered. The next download can pick up late confirmations for contacts in the same period.
+
+QLog keeps the dates separately for each eQSL account and QTH profile.
 
 eQSL images can be downloaded manually from the **Main Window** by double-clicking the `eQSL Rcvd` field, as shown in the figure below.
 
@@ -16,9 +23,12 @@ The image will be downloaded and displayed **only if** the value of the `eQSL Rc
 
 **Settings**: `File` → `Setting`→ `Sync & QSL`→ `LoTW`
 
-Only QSL Status is downloaded.
+* **QSLs Since** selects confirmations created or updated on LoTW on or after the chosen date.
+* **QSOs Since** selects contacts uploaded to LoTW on or after the chosen date.
 
-QLog can download QSLs for every callsign in the logbook by selecting the **“All Log Callsigns”** option.
+QLog updates the date after a successful download and keeps it separately for each LoTW account, station callsign, and date option.
+
+Select **All Log Callsigns** to check every callsign in the logbook. QLog suggests the earliest start date across those callsigns for the current account and date option. If you cancel, results already imported for completed callsigns stay in your logbook.
 
 ## LoTW DXCC Credits
 

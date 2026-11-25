@@ -68,30 +68,46 @@ It can be defined:
 
 Keyer Macro can contain a plain text that is send when function key is pressed but it can also contain build-in tags that represent current QSO data.
 
+#### Macros
+
+These macros work in CW messages and DX Cluster spot comment templates. CW uses the current QSO. DX Cluster uses the current QSO, or the last saved QSO if no callsign is entered in `New QSO`.
+
+For the current QSO, your station details come from the selected profile. For a saved QSO, macros use the values stored with that QSO, including your station details and transmit power.
+
 | Tag           | Description                                                  |
 | ------------- | ------------------------------------------------------------ |
-| `<DXCALL>`    | DX Callsign from `Main` window                               |
-| `<NAME>`      | DX Operator Name from `Main` window                          |
-| `<RST>`       | Report from `Main` window (RSTs)                             |
-| `<RSTN>`      | Report from `Main` window (RSTs), 9 is mapped to N (ex. 5NN) |
-| `<GREETING>`  | Greeting based on DX local hour (`GM`/`GA`/`GE`)             |
+| `<DXCALL>`    | DX Callsign                               |
+| `<NAME>`      | DX Operator Name                          |
+| `<RST>`       | Report (RSTs)                             |
+| `<RSTN>`      | Report (RSTs), 9 is mapped to N (ex. 5NN) |
+| `<GREETING>`  | Greeting based on DX local hour (`GM`/`GA`/`GE`); current QSO only |
 | `<QTH>` | DX QTH |
-| `<MYCALL>`    | My callsign from the current station profile                 |
-| `<MYNAME`     | My name from the current station profile                     |
-| `<MYQTH>`     | My QTH from the current station profile                      |
-| `<MYLOCATOR>` | My Locator from the current station profile                  |
-| `<MYSIG>`     | My SIG from the current station profile                      |
-| `<MYSIGINFO>` | My SIG Info from the current station profile                 |
-| `<MYIOTA>`    | My IOTA from the current station profile                     |
-| `<MYSOTA>`    | My SOTA from the current station profile                     |
-| `<MYWWFT>`    | My WWFT from the current station profile                     |
-| `<MYWVUCC>`   | My VUCC  from the current station profile                    |
-| `<MYPWR>`     | My current Power in Watts - from `Main` window               |
+| `<COMMENT>` | Text from the QSO Comment field |
+| `<MYNOTES>` | Text from My Notes |
+| `<MYCALL>`    | My callsign                 |
+| `<MYNAME>`     | My name                     |
+| `<MYQTH>`     | My QTH                      |
+| `<MYLOCATOR>` | My Locator                  |
+| `<MYGRID>` | Same as `<MYLOCATOR>` |
+| `<MYSIG>`     | My SIG                      |
+| `<MYSIGINFO>` | My SIG Info                 |
+| `<MYIOTA>`    | My IOTA                     |
+| `<MYSOTA>`    | My SOTA                     |
+| `<MYWWFT>`    | My WWFT                     |
+| `<MYVUCC>`   | My VUCC                     |
+| `<MYPWR>`     | My transmit power in watts               |
 | `<EXCHSTR>` | Contest Exchange Message                                     |
 | `<EXCHNR>`    | Contest Exchange Serial Number                               |
 | `<EXCHNRN>`   | Contest Exchange Serial Number (9→N, 0→T)                    |
+| `<DXLOCATOR>` | DX Gridsquare |
+| `<DXGRID>` | Same as `<DXLOCATOR>` |
+| `<MODE>` | QSO Mode |
+| `<PROPMODE>` | Propagation Mode, such as ES |
+| `<PROP>` | Propagation Mode with angle brackets, such as `<ES>` |
 | `<+>` | Speed +5 WPM (`<++>` = +10 WPM, etc.) |
-| `<->` | Speed -5 WPM (`<-->` = +10 WPM, etc.) |
+| `<->` | Speed -5 WPM (`<-->` = -10 WPM, etc.) |
+
+`<COMMENT>` and `<MYNOTES>` replace line breaks with spaces for both CW and DX Cluster. The original QSO fields stay unchanged. The speed controls `<+>` and `<->` are for CW only.
 
 Key macro example:
 
@@ -122,7 +138,13 @@ it is possible to choose the type of interface from these options.
 * **TX Offset** – Manually entered TX offset for the rig or transverter.
 * **Default PWR** – Manually entered a rig PWR value. Used in cases when a rig is disconnected or does not support "GET PWR" function. For TCI interface, this value represents the maximum transmitter power output (100%). The actual transmitted power is then calculated as a percentage of this value.
 * **Assigned CW Key** - the key profile that will be automatically connected when the rig will be connected. Keep in mind that there will be present only CW Key profiles that can be handled by selected rig model. Example: in case when rig does not support Morse over CAT then the profiles with such key model will be omitted. 
-* **Output** - Defines which output is used for keying. Available only with WinKey version 2.1 and newer.
+* **Output Setup** - Opens the CW output and PTT timing settings for this Rig Profile. Select an **Assigned CW Key** first. Each rig can have its own settings, even when several rigs share the same keyer.
+  * **Output** - Select **A** or **B**, or leave **Unchanged** to keep the keyer's current output. If rigs share a WinKeyer, select the correct output in each Rig Profile. Output selection requires WinKeyer 2 firmware version 21 or later.
+  * **Set PTT timing for this rig** - Enable this to apply the rig's lead-in and tail values. When disabled, QLog leaves the keyer's current timing unchanged; values set by another rig or application may remain active.
+  * **PTT lead-in** - Delay between activating PTT and starting CW, for example to allow an external amplifier to switch to transmit. WinKey supports 0–2500 ms in steps of 10 ms. CWDaemon supports 0–50 ms; zero disables its automatic PTT.
+  * **PTT tail** - Delay before releasing PTT after CW. Available for WinKey, with values of 0–2500 ms in steps of 10 ms. WinKey adds three dot lengths at the current speed; paddle hang time is configured separately.
+
+  For FLDigi and Morse over CAT, configure timing in FLDigi or the transceiver. If a value does not match the selected keyer's limits, the dialog explains what to enter.
 * **Port Type** - some Rigs support a dual connection type (Serial/Network attached). QLog gives you the option to choose between these two connection types.
 * **Port** – Port definition depends on platform. For Windows, there is expected string in format COMx, where x is the number of the COM port (ex. COM1, COM2 etc.). For Linux, the full path to device must be defined (ex. /dev/ttyUSB0)
 * **Baudrate** – supported values are 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200

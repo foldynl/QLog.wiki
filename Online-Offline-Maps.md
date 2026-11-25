@@ -41,7 +41,18 @@ Online map shows additional layers:
 
 - **Chat** -  Show all Callsigns in User list from ON4KST Chat Window. The maps shows currently selected Char Room User List. Double-click selects the Callsign for the chat.
 
-- **Grids**
+- **Grid** - Shows Maidenhead grid lines and labels.
+
+- **Grid Status** - Open **Layers** on the Online Map and select **Grid Status**. It is off by default, and QLog remembers your choice. You can use it with or without the **Grid** layer.
+
+    - **Yellow** - You worked a station in the square, and none of the contacts is confirmed.
+    - **Green** - At least one contact in the square is confirmed.
+
+    In **New QSO**, set **Propagation Mode** to **SAT** to see grids worked or confirmed via satellite across all bands. With any other setting, Grid Status shows grids from non-satellite contacts on the current receive band.
+
+    In both cases, Grid Status counts contacts logged from the same DXCC entity as your active Station Profile and skips SWL reports. For example, a contact logged with locator `JO70ML` counts toward square `JO70`.
+
+    Choose which confirmations count in **Settings → Other**. Grid Status uses the same settings as DXCC for LoTW, eQSL, and paper QSL.
 
 - **Gray-line**
 
