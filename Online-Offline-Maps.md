@@ -2,7 +2,7 @@ In general, the Online or Offline map show the path to the station, which is ent
 
 The user can choose from two possible maps
 
-1. Online - internet connection is required. The maps uses [OpenStreetMap](https://www.openstreetmap.org) service
+1. Online - uses maps based on [OpenStreetMap](https://www.openstreetmap.org) data and requires an internet connection. QLog can fall back to a simpler map when the vector map is unavailable.
 
 2. Offline - no internet connection is required.
 
@@ -20,7 +20,7 @@ Both maps display signal path between My Location and DX Location.
 
 Online map shows additional layers:
 
-- **Aurora Probability** - from the low probability (blue color), through green, yellow and red color with the highest probability.
+- **Aurora** - shows the probability of aurora, from low in blue through green and yellow to high in red.
 
 - **Beam** - Shows the antenna beam while the rotator is connected. The orange dashed lines represent the actual rotator azimuth. Their angle is taken from `Azimuth Beam Width` in the active Antenna Profile.
 
@@ -39,11 +39,22 @@ Online map shows additional layers:
 
     The antenna actions are enabled only when an antenna path is available from a connected rotator and a valid station locator. The QSO actions are shown only while a purple QSO path is displayed.
 
-- **Chat** -  Show all Callsigns in User list from ON4KST Chat Window. The maps shows currently selected Char Room User List. Double-click selects the Callsign for the chat.
+- **Chat** - shows the stations in the selected ON4KST chat room. Double-click a callsign to select it for the chat.
 
-- **Grids**
+- **Grid** - Shows Maidenhead grid lines and labels.
 
-- **Gray-line**
+- **Grid Status** - colors worked and confirmed Maidenhead squares. It is off by default, and QLog remembers your choice. You can use it with or without the **Grid** layer.
+
+    - **Yellow** - You worked a station in the square, and none of the contacts is confirmed.
+    - **Green** - At least one contact in the square is confirmed.
+
+    In **New QSO**, set **Propagation Mode** to **SAT** to see grids worked or confirmed via satellite across all bands. With any other setting, Grid Status shows grids from non-satellite contacts on the current receive band.
+
+    Grid Status counts contacts logged from the same DXCC entity as your active Station Profile and skips SWL reports. A contact with locator `JO70ML` counts toward `JO70`. If the QSO has a valid **VUCC Grids** list, QLog counts the squares in that list.
+
+    Grid Status uses the DXCC confirmation sources selected under **Settings → Sync & QSL → Others**.
+
+- **Gray-Line** - shades the night side of the Earth and shows the civil, nautical and astronomical twilight boundaries.
 
 - **Heard Me** - This option shows where the operator's transmitted signal has been heard. Reception reports from [PSK Reporter](https://www.mqtt.pskreporter.info/) and [RBN](https://www.reversebeacon.net/) (Reverse Beacon Network) are currently supported. The option is disabled by default.
 
@@ -78,22 +89,12 @@ Online map shows additional layers:
     - PSK Reporter: `SNR > -15 dB`
     - RBN: `SNR > 15 dB`
 
-- **IBP** -  [International Beacon Project](https://www.ncdxf.org/beacon/). The map shows two places. Yellow, which is currently active, and green, which will follow. If the place is marked in red, it is temporary off. A beacon is always displayed depending on the currently tuned band. IBP frequencies are 14.100, 18.110, 21.150, 24.930, 28.200. Double-click of the Callsign tunes the appropriate IBP frequency and mode.
+- **IBP** - shows the beacons scheduled to transmit now (yellow) and next (green) on the current band. Red means the beacon is off. QLog checks the [International Beacon Project](https://www.ncdxf.org/beacon/) status at startup and every hour, and uses its built-in status if the download fails. The beacon frequencies are 14.100, 18.110, 21.150, 24.930 and 28.200 MHz. Double-click a beacon to tune to its frequency in CW.
 
 - **MUF** - shows the Maximum Usable Frequency. It is the highest frequency that is expected to bounce off of the ionosphere on a path 3000km long. The data displays MUF with a maximum age of 45 minutes. If no current information is available, the point is not displayed.
 
-- **WSJTX - CQ** - shows all received WSJTX CQ spots which are displayed in the `WSJTX` widget. Spots are colored according to their status in the log. They gradually disappear based on the time they were received, following this algorithm:
+- **WSJTX - CQ** - shows CQ spots from the WSJTX widget that pass its filters and have a valid locator. The label background shows the log status, and a ring marks reports above −15 dB. Double-click a spot to tune to that callsign in WSJT-X.
 
-  1. The spot is displayed upon reception.
-  2. If a new callsign message is not received within 30 seconds, the spot's transparency changes to 75%.
-  3. After another 15 seconds, the transparency changes to 50% of the original value.
-  4. After a total of 60 seconds of inactivity, the spot is removed from the map.
+    Each marker begins to fade after 30 seconds, fades further at 45 seconds and disappears after one minute.
 
-  Users can click on a spot to tune to the callsign.
-
-  If a spot circle has an additional ring around it (halo), the reported signal strength exceeds a predefined threshold:
-
-  - PSK Reporter: `SNR > -15 dB`
-  - RBN: `SNR > 15 dB`
-
-Online maps use the national version of maps if available. The variant is selected based on the language setting of the operating system and the current supported variants are: English, German, French.
+QLog uses its interface language for map labels where translated place names are available.

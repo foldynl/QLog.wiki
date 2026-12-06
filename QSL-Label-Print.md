@@ -15,13 +15,11 @@ Users can choose which QSOs will be used. The dialog can filter by:
 
 QSOs are grouped by callsign. If there are more QSOs for one callsign than the selected maximum, QLog creates more labels or cards for that callsign. The QSL column shows `TNX` when a QSL was received by paper QSL, LoTW, eQSL, or DCL. Otherwise it shows `PSE`.
 
-After printing or PDF export, QLog can mark the matching QSOs as sent.
-
 **QSL Ordering and Routing**
 
 - **Order** sorts labels by **Callsign** or **QSL Route**. QSL Route uses the QSL manager's destination when available, otherwise the contacted station's destination.
 - **QSL Manager** prints `via <callsign>` next to the station callsign, using a valid manager callsign from the QSO's QSL Via field.
-- **Route Prefix** prints the destination DXCC prefix in the footer of each label or card.
+- **Route Prefix** prints the destination DXCC prefix in the footer of each label or card. When routing or manager information is used, QSOs for the same callsign can appear on separate labels for different destinations or managers.
 
 **Print Mode**
 The dialog has two print modes:
@@ -68,4 +66,6 @@ The number of QSOs per label can be changed. Partly used label sheets can be han
 The built-in preview shows how labels or cards will be rendered. Users can zoom in or out, use `Ctrl` + mouse wheel to zoom, and move between pages.
 
 **Output**
-Labels or cards can be sent directly to a printer or exported to a PDF file.
+Labels and cards can be printed or exported as PDF. In **QSL Card** mode, **Export as Images** saves each card as a separate JPEG in the selected folder.
+
+After printing or a successful export, QLog asks whether to mark the matching QSOs as sent. Confirming sets the paper QSL sent status to `Y` and records the current UTC date as the sent date.

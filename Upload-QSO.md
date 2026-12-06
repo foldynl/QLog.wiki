@@ -1,18 +1,51 @@
 <img src="https://foldynl.github.io/QLog/screens/uploadqso.png" width="40%" height="40%">
 
-The **Upload QSOs** function uploads selected QSOs to the chosen online services. QLog uploads all QSOs for selected callsign and locator or for selected Station profile that have not yet been uploaded and all QSOs that have been modified since the last upload (exclude eQSL and LoTW).
+Open **Upload QSOs** from `Service` → `Upload`. You can filter logbook contacts by your station callsign and locator, or by Station Profile. The dialog shows how many QSOs are queued for each selected service.
 
-If the selected service requires additional configuration QLog will display additional settings directly in the dialog.
+Each service has its own upload status. QLog includes queued contacts and previously uploaded contacts whose edits require another upload. Ordinary Wavelog uploads skip contacts marked **Modified**. Use **Reupload All** in the Wavelog section to include modified and previously uploaded contacts.
 
-After a successful upload, the status of each QSO is updated accordingly to reflect that it has been uploaded.
+When several services are selected, HRDLog also receives QSOs queued for LoTW or eQSL so that it gets the updated sent fields. QRZ.com also receives QSOs queued for LoTW, eQSL, Club Log or HRDLog. QLog updates the status for each service after a successful upload.
 
-It is also possible to send QSOs that are currently marked as "do not send" or "ignore". By selecting `Included QSO with Sent Status` = `No`/`Ignore`, these QSOs will be sent. Under normal circumstances, there is no need to use this option, but some log applications, including earlier versions of QLog (up to v0.19), may have mistakenly marked the Sent status.
+To include QSOs whose service status is `No` (do not send) or `Ignore`, select the matching checkbox under `Include QSOs Status`.
+
+## Monitoring
+
+Monitoring helps keep track of QSOs waiting to be uploaded. **It does not upload QSOs automatically.** It uses the upload status saved in QLog and does not check the online logbooks.
+
+### Set up monitoring
+
+1. Open **Upload QSOs** and tick the services to watch, such as LoTW and Clublog.
+2. Open the **Monitoring** menu and choose:
+
+   - **Watch all QSOs without filter** to watch the whole logbook for the ticked services.
+   - **Watch QSOs matching the selected filter** to watch only QSOs for the selected callsign and locator, or Station Profile. Select the filter in the dialog before choosing this option.
+
+3. The choice is saved immediately and is remembered after restarting QLog. The dialog can be closed without starting an upload.
+
+The **Monitoring** menu shows the saved services and filter. Changing the service checkboxes or filter in the dialog does not change monitoring until a watch option is chosen again. The new choice replaces the previous one.
+
+### Read the upload indicators
+
+When monitoring is on, **Uploads** appears in the bottom bar of the main window, with one indicator for each watched service:
+
+- **Green dot**: no QSOs are waiting to be uploaded within the saved filter.
+- **Orange dot**: some QSOs are waiting to be uploaded.
+- **Grey circle**: QLog is updating the counts. Wait a moment.
+- **Red cross**: QLog cannot show a reliable count. Hold the mouse over **Uploads** to read the reason. If the saved Station Profile no longer exists, select another filter and save the monitoring choice again.
+
+Hold the mouse over **Uploads** to see the service names, QSO counts and saved filter. The counts update automatically as the logbook changes. For services that support it, the counts also include edited QSOs that need to be uploaded again.
+
+Click **Uploads** to open the upload dialog. Check the services and filter, then click **Upload** to send the QSOs. After a successful upload, the counts update automatically.
+
+To turn monitoring off, open **Monitoring** in the upload dialog and choose **Stop watching**. The **Uploads** indicators disappear.
 
 ## eQSL
 
-**Settings**: `File` → `Setting`→ `Sync & QSL`→ `eQSL`
+**Settings**: `File` → `Settings` → `Sync & QSL` → `eQSL`
 
-**Uploaded ADIF Fields**
+The upload dialog lets you choose the eQSL QTH profile and the text to use as the QSL message.
+
+**Logbook fields included in the upload**
 
 | Field Name   | Field Name | Field Name      | Field Name |
 | ------------ | ---------- | --------------- | ---------- |
@@ -23,11 +56,13 @@ It is also possible to send QSOs that are currently marked as "do not send" or "
 
 ## LoTW
 
-**Settings**: `File` → `Setting`→ `Sync & QSL`→ `LoTW`
+**Settings**: `File` → `Settings` → `Sync & QSL` → `LoTW`
 
-For successful uploading to LoTW it is necessary to have the [TQSL](http://www.arrl.org/tqsl-download) utility installed and define a correct path in `File` → `Setting`→ `Sync & QSL`→ `TQSL Path` (the utility is executed by QLog during the upload process).
+QLog uses TrustedQSL (TQSL) to sign and upload QSOs. Set the executable under `TQSL Path`. The Flatpak includes TQSL and uses its bundled executable. [TrustedQSL download](http://www.arrl.org/tqsl-download)
 
-**Uploaded ADIF Fields:**
+Select the **TQSL Station Location** that matches the QSOs being uploaded, or leave **Unspecified** to let TQSL choose. QLog warns if the selected location's callsign or grid does not match the upload filter.
+
+**Logbook fields included in the upload**
 
 | Field Name | Field Name   | Field Name         | Field Name |
 | ---------- | ------------ | ------------------ | ---------- |
@@ -35,12 +70,13 @@ For successful uploading to LoTW it is necessary to have the [TQSL](http://www.a
 | `freq`     | `start_time` | `operator`         | `rst_rcvd` |
 | `band`     | `prop_mode`  | `my_state`         | `my_cnty`  |
 | `freq_rx`  | `sat_name`   | `station_callsign` | `mode`     |
+| `band_rx`  |              |                    |            |
 
 ## QRZ.com
 
-**Settings**: `File` → `Setting`→ `Sync & QSL`→ `QRZ.com`
+**Settings**: `File` → `Settings` → `Sync & QSL` → `QRZ.com`
 
-In the service settings, it is possible to define multiple API keys for each callsign. These API keys are automatically selected based on the **station callsign** first. If the station callsign is not available in the QSO record, QLog then tries to use the **operator callsign**. If neither callsign is present or matched, the **default API key** is used.
+You can set one API key per additional callsign. QLog looks up the key by the QSO's **station callsign**, using the **operator callsign** if the station callsign is empty. If no additional key matches, QLog uses the **default API key**.
 
 This mechanism allows users to manage multiple callsigns (such as personal, portable, or club callsigns) and ensures that the correct credentials are applied during upload.
 
@@ -50,22 +86,18 @@ Full export - [QRZ lossless ADIF](https://www.qrz.com/docs/logbook30/lossless-ad
 
 ## Clublog
 
-**Settings**: `File` → `Setting`→ `Sync & QSL`→ `Clublog`
+**Settings**: `File` → `Settings` → `Sync & QSL` → `ClubLog`
 
-**The current My Callsign value is used as the upload callsign to Clublog**. 
+For a manual upload, QLog uses the callsign chosen in the filter or the callsign of the selected Station Profile.
 
-Real-time upload can be enabled in `Settings` → `Sync & QSL` →`Clublog`. The current station callsign is used as the upload callsign. Real-Time upload currently support `Add`, `Update` and `Delete` QSOs with following limitations:
+Enable **Immediately Upload** in the ClubLog settings to send new QSOs as you log them. Real-time upload uses the station callsign stored in each QSO, or the operator callsign if the station callsign is empty.
 
-* Operation `Add` - no limitation, every added QSO is sent to Clublog if QLog is online and has a connection to Clublog;
-* Operation batch `Update` - it does not send updated QSOs to Clublog due to Clublog Interface restrictions;
-* Operation single `Update` (edited via QSO Detail dialog) - no limitation, updated QSO is sent to Clublog if QLog has a connection to Clublog;
-* Operation `Delete` - The delete operation is synchronised with Clublog only if the number of deleted records does not exceed 5. If there are more records to be deleted, then due to Clublog restrictions, this request is not sent to clublog, but is executed in QLog. 
+* In **QSO Detail**, changing the worked callsign, date or time, band, mode or upload callsign can replace the entry on Club Log. Ordinary edits wait for the next manual upload. Batch edits from the logbook also wait for a manual upload. Corrections saved in [[Check Logbook]] can update Club Log immediately.
+* When deleting up to five QSOs from the logbook, QLog also attempts to remove the matching Club Log entries. For larger deletions, QLog asks whether to continue with the deletion in the local logbook only.
 
-Keep in mind that real-time upload is not 100% reliable due to various restrictions from the Clublog site. Therefore, Clublog itself recommends uploading all QSOs to Clublog one at a time. For this purpose, use the `Clear Clublog and reupload QSOs` option. This option deletes all QSOs in the Clublog log and based on the filter, it uploads all QSOs regardless of their status.
+`Clear Clublog and reupload QSOs` clears the entire Club Log logbook for the selected callsign. QLog then uploads the QSOs allowed by the current filters and status options, including previously uploaded ones. QSOs outside that selection are lost from the online logbook.
 
-It is also possible to upload QSOs that are currently marked as "do not upload". In this case, by selecting "Included QSO with Upload Status" = No, these QSOs will be uploaded. Under normal circumstances, there is no need to use this option, but some log applications (and QLog up to version v0.19) mistakenly set Upload status.
-
-**Uploaded ADIF Fields:**
+**Logbook fields included in the upload**
 
 | Field Name   | Field Name       | Field Name      | Field Name   |
 | ------------ | ---------------- | --------------- | ------------ |
@@ -78,11 +110,11 @@ It is also possible to upload QSOs that are currently marked as "do not upload".
 
 ## HRDLog
 
-**Settings**: `File` → `Setting`→ `Sync & QSL`→ `HRDLog`
+**Settings**: `File` → `Settings` → `Sync & QSL` → `HRDLog`
 
-Additionally, QLog supports sending an On-Air message to HRDLog. To  enable this feature, navigate to `File`→ `Settings`→ `Sync & QSL`→ `HRDLog`.  QLog will then send the message if the feature is enabled and  Rig  is connected. By default, On-Air notifications are turned off.
+Enter the registered callsign and the **Upload Code** from HRDLog. **Send On-Air** is off by default. When enabled, QLog sends periodic On-Air messages while the rig is connected.
 
-**Uploaded ADIF Fields:**
+**Logbook fields included in the upload**
 
 | Field Name   | Field Name | Field Name      | Field Name      |
 | ------------ | ---------- | --------------- | --------------- |
@@ -93,12 +125,13 @@ Additionally, QLog supports sending an On-Air message to HRDLog. To  enable this
 | `mode`       | `distance` | `dxcc`          | `operator`      |
 | `submode`    | `comment`  | `sat_mode`      | `sat_name`      |
 | `rst_rcvd`   | `qslmsg`   | `prop_mode`     |                 |
+| `eqsl_qslrdate` |         |                 |                 |
 
 ## Cloudlog/Wavelog
 
-**Settings**: `File` → `Setting`→ `Sync & QSL`→ `Wavelog`
+**Settings**: `File` → `Settings` → `Sync & QSL` → `Wavelog`
 
-Cloudlog/Wavelog server of version 2.x or higher is required.
+Enter the server endpoint and API key. In the upload dialog, **Station Profile ID** identifies the destination station profile on the server.
 
 **Uploaded ADIF Fields:**
 

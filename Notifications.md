@@ -1,4 +1,4 @@
-QLog can notify a third-party application(s) via UDP messages. Exchanged information include QSO operation (insert/update/delete), DX Cluster Spots, WSJTX Spots etc.
+QLog can send logbook changes, spots, alerts, and rig status to other applications as JSON over UDP. Configure destinations under `Settings` → `Network` → `Notifications`. Enter each destination as `IP:PORT` and separate multiple destinations with spaces.
 
 Message Format
 --------------
@@ -8,7 +8,7 @@ A basic message structure is shown below
 ```
 {
    "appid":"QLog",
-   "msgtype":"QSO",
+   "msgtype":"qso",
    "time":1647197319251,
    "data":{},
    "logid":"{2046e323-b340-4634-8d52-4e70a4231978}"
@@ -18,21 +18,17 @@ A basic message structure is shown below
 | Field Identifier |    Type     | Description                                                  |
 | ---------------- | :---------: | ------------------------------------------------------------ |
 | `appid`          |   String    | an application ID of the sender. Always "QLog"               |
-| `msgtype`        |   String    | the Message Type.<br>Values:<br>`dxspot` - the message is sent when QLog receives a new DX Spot from DX Cluster<br>`QSO` - the message is sent when QSO (Contact) is created/updated/deleted<br/>`spotalert` - the message is sent when an incoming spot matches an user-defined Alert rule(s).<br>`rigstatus` - the message is sent when Rig Status Changed<br>`toallspot` - the message is sent when QLog receives a new TO ALL announcement from DX Cluster<br/>`wcyspot` - the message is sent when QLog receives a new WCY message from DX Cluster<br>`wsjtxcqspot` - the message is sent when QLog receives a new WSJTX Spot with the CQ messages<br>`wwvspot` - the message is sent when QLog receives a new WWV message from DX Cluster<br/> |
+| `msgtype`        |   String    | Message type. Values are `dxspot`, `qso`, `spotalert`, `rigstatus`, `toallspot`, `wcyspot`, `wsjtxcqspot`, and `wwvspot`. |
 | `time`           |   Number    | time when the message was sent from QLog. The field contains a number of milliseconds from 1.1.1970. |
 | `data`           | JSON Object | specific data depends on the Message Type.See chapter below for detailed description of                     the field structure. |
 | `logid`          |   String    | UUID of the log database. The Unique number for the log file |
 
 QSO Notification
 -----------------
-**Message Type** : "QSO"
-**Description:** QSO Notification message is sent in following cases:
+**Message Type**: `qso`
+QLog sends this notification when a contact is logged directly or received from a logging integration, when a contact is edited or deleted in the logbook, and when changes are applied in `Check Logbook`.
 
-   1) when a new QSO is inserted to the log
-   2) when QSO is updated by the operator
-   3) when QSO is deleted by the operator
-
-**Destination IP Address**: `Settings` → `Network` → `QSO Changes`
+**Destination IP Address**: `Settings` → `Network` → `Notifications` → `QSO Changes`
 
 **"Data" Field Structure:**
 
@@ -41,7 +37,7 @@ QSO Notification
 | `operation`      | String | QSO operation description. <br>The following operations are emitted: <br>`insert` - when a new QSO is inserted to the log <br>`update` - when QSO is updated by the operator <br>`delete` - when QSO is deleted by the operator |
 | `rowid`            | Number | a unique ID of the record in the log file                    |
 | `type`             | String | the type of the "value" field.  Currently, only `adif` type is supported. |
-| `value`            | String | a contact record in the format defined by "type" format. <br>if operator = `insert` then  the field contains a new record <br>if operation = `update` then the field contains an updated record. <br>if operation = `delete` then the field contains an old(deleted) record.<br><br> If a contact record is updated and multiple contact fields are updated then QLog generates 1 Notification message to 1 updated contact field. It means that if an operator updates 2 contact's fields (or 1 field on which another field depends) then 2 Notifications messages are generated |
+| `value`            | String | The contact record in the format given by `type`. For `insert` and `update`, this is the record supplied with the change. For `delete`, it is the record before deletion. |
 
 **An example:**
 
@@ -63,9 +59,9 @@ QSO Notification
 DX Spot Notification
 --------------------
 **Message Type** :"dxspot"
-**Description**: DX Spot Notification message is sent when QLog is connected to DX Cluster and DX Spot is received from the server.  Log resends all received messages - user filter has no impact on the notification messages.
+QLog sends this notification when it receives a DX spot from the connected cluster. The display filter does not affect these notifications.
 
-**Destination IP Address**: `Settings` → `Network` → `DX Spots`
+**Destination IP Address**: `Settings` → `Network` → `Notifications` → `DX Spots`
 
 **"Data" Field Structure:**
 
@@ -74,11 +70,20 @@ DX Spot Notification
 | `band`           |   String    | Spot Band                                                    |
 | `comment`        |   String    | The comment from the spot                                    |
 | `dx`             | JSON Object | JSON object contains details about the reported DX. Details below. |
-| `freq`           |   Number    | The post frequency                                           |
-| `mode`           |   String    | The spot modes <br>Values:<br>`PHONE`<br>`DIGI`<br>`CW`<br>`FT8` |
+| `freq`           |   Number    | Spot frequency in MHz, rounded to 100 Hz. |
+| `mode`           |   String    | Mode group (`PHONE`, `DIGITAL`, `CW`, or `FTx`). |
 | `rcvtime`        |   String    | time when spot was received in format `YYYYMMDD HH:MI:SS` (in UTC) |
 | `spotter`        | JSON Object | JSON object contains details about the spotter. Details below |
-| `status`         |   String    | DX Spot status based on the record in the log.<br>Following statuses can be emitted:<br>`newentity` - totally new DXCC in the log<br>`newbandmode` - DXCC worked but a totally new band and totally new mode.<br>`newband` - DXCC worked with particular mode but a new band<br>`newmode` - DXCC worked on the band but a new mode in the log<br>`newslot` - DXCC worked on the band but a new mode not the band<br>`worked`  - already worked<br>`confirmed` - confirmed by paper QSL or LoTW<br>`unknown` - an internal query error |
+| `status`         |   String    | DXCC log status. Values are listed below. |
+
+- `newentity` — The entity has yet to be worked.
+- `newbandmode` — Both the band and the mode group are new for this entity.
+- `newband` — The band is new for this entity.
+- `newmode` — The mode group is new for this entity.
+- `newslot` — Both have been worked for this entity in other combinations.
+- `worked` — The combination has been worked.
+- `confirmed` — The combination is confirmed by an enabled **Status Confirmed By** source.
+- `unknown` — The status is unavailable.
 
 **DX/Spotter Fields Structure:**
 
@@ -109,11 +114,11 @@ DX Spot Notification
             "cqz": 28,
             "dxcc": 327,
             "ituz": 54,
-            "member": ["LoTW", "eQSLAG"]
+            "member": ["LoTW", "eQSLAG"],
             "pfx": "YB",
             "utcoffset": -7
         },
-        "freq": "7.1880",
+        "freq": 7.188,
         "mode": "PHONE",
         "rcvtime": "20220316 20:04:30",
         "spotter": {
@@ -138,9 +143,9 @@ Spot Alert Notification
 --------------------
 
 **Message Type** :"spotalert"
-**Description**: Spot Alert Notification message is sent when incoming spot (WSJTX or DXC) matches user-defined Alert rules.
+QLog sends this notification when a WSJT-X or DX Cluster spot matches at least one alert rule.
 
-**Destination IP Address**: `Settings` → `Network` → `Spots Alert`
+**Destination IP Address**: `Settings` → `Network` → `Notifications` → `Spot Alerts`
 
 **"Data" Field Structure:**
 
@@ -149,12 +154,12 @@ Spot Alert Notification
 | `band`           |   String    | Spot Band                                                    |
 | `comment`        |   String    | The comment from the spot                                    |
 | `dx`             | JSON Object | JSON object contains details about the reported DX. Details below. |
-| `freq`           |   Number    | The post frequency                                           |
-| `mode`           |   String    | The spot modes <br>Values:<br>`PHONE`<br>`DIGI`<br>`CW`<br>`FT8` |
+| `freq`           |   Number    | Spot frequency in MHz, rounded to 100 Hz. |
+| `mode`           |   String    | Mode group (`PHONE`, `DIGITAL`, `CW`, or `FTx`). |
 | `rcvtime`        |   String    | time when spot was received in format `YYYYMMDD HH:MI:SS` (in UTC) |
-| `rules`          | JSON Array  | JSON Array contains the names of all the rules for which the match was evaluated. |
+| `rules`          | JSON Array  | Names of the alert rules that matched the spot. |
 | `spotter`        | JSON Object | JSON object contains details about the spotter. Details below.<br>In case of of spots from `WSJTX` source, the field contains information about your own station. |
-| `status`         |   String    | DX Spot status based on the record in the log.<br>Following statuses can be emitted:<br>`newentity` - totally new DXCC in the log<br>`newbandmode` - DXCC worked but a totally new band and totally new mode.<br>`newband` - DXCC worked with particular mode but a new band<br>`newmode` - DXCC worked on the band but a new mode in the log<br>`newslot` - DXCC worked on the band but a new mode not the band<br>`worked`  - already worked<br>`confirmed` - confirmed by paper QSL or LoTW<br>`unknown` - an internal query error |
+| `status`         |   String    | DXCC log status. Uses the same values as `dxspot`. |
 
 **DX/Spotter Fields Structure:**
 
@@ -185,7 +190,7 @@ Spot Alert Notification
          "cqz":32,
          "dxcc":170,
          "ituz":60,
-         "member": ["LOTW", "eQSLAG"]
+         "member": ["LOTW", "eQSLAG"],
          "pfx":"ZL",
          "utcoffset":-12
       },
@@ -221,9 +226,9 @@ WSJTX CQ Spot Notification
 --------------------
 
 **Message Type** : "wsjtxcqspot"
-Description: WSJTX CQ Spot Notification message is sent when QLog receives the CQ Spot from WSJT-X application. QLog sends only CQ Spot, the rest of WSJT-X information are not resent. Please, use WSJTX Forward option to obtain a full set of raw             WSJTX messages.
+QLog sends a JSON notification for received CQ spots. To forward raw WSJT-X UDP messages, use `Settings` → `Network` → `Wsjtx` → `Raw UDP Forward`.
 
-**Destination IP Address**: `Settings` → `Network` → `WSJTX CQ Spots`
+**Destination IP Address**: `Settings` → `Network` → `Notifications` → `Wsjtx CQ Spots`
 
 **"Data" Field Structure:**
 
@@ -232,10 +237,10 @@ Description: WSJTX CQ Spot Notification message is sent when QLog receives the C
 | `band`           |   String    | Spot Band                                                    |
 | `comment`        |   String    | The comment from the spot                                    |
 | `dx`             | JSON Object | JSON object contains details about the reported DX. Details below. |
-| `freq`           |   Number    | The post frequency                                           |
+| `freq`           |   Number    | WSJT-X dial frequency in MHz, rounded to 100 Hz. |
 | `mode`           |   String    | Mode string from WSJTX                                       |
 | `rcvtime`        |   String    | time when spot was received in format `YYYYMMDD HH:MI:SS` (in UTC) |
-| `status`         |   String    | DX Spot status based on the record in the log.<br>Following statuses can be emitted:<br>`newentity` - totally new DXCC in the log<br>`newbandmode` - DXCC worked but a totally new band and totally new mode.<br>`newband` - DXCC worked with particular mode but a new band<br>`newmode` - DXCC worked on the band but a new mode in the log<br>`newslot` - DXCC worked on the band but a new mode not the band<br>`worked`  - already worked<br>`confirmed` - confirmed by paper QSL or LoTW<br>`unknown` - an internal query error |
+| `status`         |   String    | DXCC log status. Uses the same values as `dxspot`. |
 
 **"dx" Fields Structure:**
 
@@ -246,6 +251,7 @@ Description: WSJTX CQ Spot Notification message is sent when QLog receives the C
 | `country`        |   String   | the DX country                                               |
 | `cqz`            |   Number   | the DX CQ Zone                                               |
 | `dxcc`           |   Number   | the DX DXCC Entity number                                    |
+| `grid`           |   String   | The gridsquare from the CQ message, or an empty string.        |
 | `ituz`           |   Number   | the DX ITU Zone                                              |
 | `member`         | JSON Array | JSON Array contains the names of club DX is a member of. (Only for DX Field) |
 | `pfx`            |   String   | the DX prefix                                                |
@@ -262,16 +268,16 @@ Description: WSJTX CQ Spot Notification message is sent when QLog receives the C
       "dx":{
          "call":"OK1MLG",
          "cont":"EU",
-         "country":"Europe",
+         "country":"Czech Republic",
          "cqz":15,
          "dxcc":503,
          "grid":"JO70",
          "ituz":28,
-         "member":["LOTW", "eQSLAG"]
+         "member":["LOTW", "eQSLAG"],
          "pfx":"OK",
          "utcoffset":-2
       },
-      "freq":"3.5730",
+      "freq":3.573,
       "mode":"FT8",
       "rcvtime":"20220318 17:04:29",
       "status":"newband"
@@ -288,7 +294,7 @@ WCY Spot Notification
 **Message Type** : "wcyspot"
 Description: WCY Spot Notification message is sent when QLog receives the WCY Spot from currently connected DX Cluster. 
 
-**Destination IP Address**: `Settings` → `Network` → `DX Spots`
+**Destination IP Address**: `Settings` → `Network` → `Notifications` → `DX Spots`
 
 **"Data" Field Structure:**
 
@@ -299,7 +305,7 @@ Description: WCY Spot Notification message is sent when QLog receives the WCY Sp
 | `GMF`            | String | Geomagnetic Field <br>`qui` - quiet<br>`act` - active<br>`min` - minor storm<br>`maj` - major storm <br>`sev` - severe storm<br>`mag` - magstorm in progress<br>`war` - warning conditions<br>`nil` - no info available |
 | `K`              | Number | K Index                                                      |
 | `R`              | Number | Sunspot Number                                               |
-| `SA`             | String | San Activity<br>`qui` - quiet<br>`eru` - eruptive<br>`act` - active<br>`maj` - major flare<br>`pro` - proton flare<br>`war` - warning conditions<br>`nil` - no info available |
+| `SA`             | String | Solar Activity<br>`qui` - quiet<br>`eru` - eruptive<br>`act` - active<br>`maj` - major flare<br>`pro` - proton flare<br>`war` - warning conditions<br>`nil` - no info available |
 | `SFI`            | Number | Solar Flux Index                                             |
 | `expK`           | Number | expected K Index for next hour                               |
 | `rcvtime`        | String | time when spot was received in format `YYYYMMDD HH:MI:SS` (in UTC) |
@@ -332,7 +338,7 @@ WWV Spot Notification
 **Message Type** : "wwvspot"
 Description: WWV Spot Notification message is sent when QLog receives the WWV Spot from currently connected DX Cluster. 
 
-**Destination IP Address**: `Settings` → `Network` → `DX Spots`
+**Destination IP Address**: `Settings` → `Network` → `Notifications` → `DX Spots`
 
 **"Data" Field Structure:**
 
@@ -367,18 +373,19 @@ Description: WWV Spot Notification message is sent when QLog receives the WWV Sp
 To ALL Spot Notification
 --------------------
 
-**Message Type** : "wwvspot"
-Description: To ALL Spot Notification message is sent when QLog receives to ALL announcement from currently connected DX Cluster. 
+**Message Type**: `toallspot`
 
-**Destination IP Address**: `Settings` → `Network` → `DX Spots`
+QLog sends this notification when it receives a TO ALL announcement from the connected DX Cluster.
+
+**Destination IP Address**: `Settings` → `Network` → `Notifications` → `DX Spots`
 
 **"Data" Field Structure:**
 
 | Field Identifier |    Type     | Description                                                  |
 | ---------------- | :---------: | ------------------------------------------------------------ |
-| `message`        |   QString   | annoncement                                                  |
+| `message`        |   String    | The announcement.                                            |
 | `rcvtime`        |   String    | time when spot was received in format `YYYYMMDD HH:MI:SS` (in UTC) |
-| `spotter`        | JSON Object | JSON object contains details about the spotter. Details below.<br>In case of of spots from `WSJTX` source, the field contains information about your own station. |
+| `spotter`        | JSON Object | The station that posted the announcement.                     |
 
 **Spotter Fields Structure:**
 
@@ -422,31 +429,34 @@ RIG Status Notification
 --------------------
 
 **Message Type** : "rigstatus"
-Description: Rig Status Notification message is sent when Rig Status Changed or periodically every 1 second.
+QLog sends rig status when it changes and once per second while the rig is connected.
 
-**Destination IP Address**: `Settings` → `Network` → `Rig Status`
+**Destination IP Address**: `Settings` → `Network` → `Notifications` → `Rig Status`
 
 **"Data" Field Structure:**
 
 | Field Identifier |    Type     | Description                            |
 | ---------------- | :---------: | -------------------------------------- |
 | `profile`        |   String    | Rig Profile Name                       |
-| `connected`      |   boolean   | Connection status between QLog and Rig |
-| `txvfo`          |   String    | TX VFO Name in `vfostate`              |
-| `rxvfo`          |   String    | RX VFO Name in `vfostate`              |
-| `txpower`        |   Number    | Current TX power (if supported) in [W] |
-| `keyspeed`       |   Number    | Current Morse Key Speed                |
-| `vfostates`      | JSON Object | VFO Statuses                           |
+| `connected`      |   Boolean   | Connection status between QLog and Rig |
+| `txvfo`          |   String    | Same reported VFO name as `rxvfo`, when available. |
+| `rxvfo`          |   String    | Reported VFO name, when available.     |
+| `split`          |   Boolean   | Whether split operation is active.    |
+| `txfreq`         |   Number    | Transmit frequency in MHz, when available in split operation. |
+| `txpower`        |   Number    | Current TX power in W, when reported as a positive value. |
+| `keyspeed`       |   Number    | Current Morse keyer speed in WPM, when reported as a positive value. |
+| `vfostates`      | JSON Array  | One VFO record, included when VFO details are available. |
 
 **VFOStates Fields Structure:**
 
-Currently, QLog does not support multiple VFOs. Therefore, the VFOState array will contain only one VFO
+The VFO record contains available values. Empty strings and zero frequency, offsets, or bandwidth are omitted. `ptt` is omitted when its state is unknown.
 
 | Field Identifier |  Type   | Description                                           |
 | ---------------- | :-----: | ----------------------------------------------------- |
 | `vfo`            | String  | VFO Name                                              |
 | `freq`           | String  | Frequency in [MHz] (always 5 decimals)                |
 | `mode`           | String  | Mode                                                  |
+| `submode`        | String  | Submode, when available.                              |
 | `rawmode`        | String  | Raw Mode from a back-end library (TCI/Hamlib/Omnirig) |
 | `ptt`            | Boolean | On/Off PTT Status                                     |
 | `rit`            | Number  | VFO RIT in [MHz]                                      |
@@ -465,21 +475,21 @@ Currently, QLog does not support multiple VFOs. Therefore, the VFOState array wi
              "connected" : true,
              "txvfo" : "CURR",
              "rxvfo" : "CURR",
-             "txpower" : 0.01 
-             "keyspeed" : 23
-             "vfostates" :
-              [
-                  {
+             "split" : true,
+             "txfreq" : 7.190,
+             "txpower" : 25,
+             "keyspeed" : 23,
+             "vfostates" : [
+                 {
                      "vfo" : "CURR",
-                     "freq" : "7.18800"
-                     "mode" : "FM",
-                     "rawmode" : "FM",
+                     "freq" : "7.18800",
+                     "mode" : "SSB",
+                     "submode" : "LSB",
+                     "rawmode" : "LSB",
                      "ptt" : false,
-                     "rit" : 0.1      
-                     "xit" : 0.0      
                      "bandwidth" : 2400
-                  }
-              ]
+                 }
+             ]
           },
    "logid":"{2046e323-b340-4634-8d52-4e70a4231978}"
 }

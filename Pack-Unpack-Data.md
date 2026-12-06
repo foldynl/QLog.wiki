@@ -1,51 +1,36 @@
-The **Pack Data & Settings** and **Unpack Data & Settings** functions allow transferring the complete QLog database - including all QSOs, configuration, and service credentials - to another computer. This is the recommended way to migrate QLog between machines, even across different operating systems.
+**Pack Data & Settings** and **Unpack Data & Settings** transfer your QLog database to another computer, including QSOs, stored QSL cards, settings saved in the database and supported service credentials. You can use them to move between operating systems.
 
 ## Pack Data & Settings
 
-`File` → `Pack Data && Settings`
+`File` → `Pack Data & Settings`
 
 <img src="https://foldynl.github.io/QLog/screens/pack_password_dialog.png" width="40%" height="40%">
 
-Before saving the file, QLog asks for a password. This password is used to **encrypt the stored service credentials** (passwords for LoTW, ClubLog, eQSL, QRZ.com, HamQTH, etc.) embedded in the export file. The password will be required when importing the file on another machine.
+QLog compresses the database into a `.dbe` file and uses the password you choose to encrypt the service credentials inside it. Keep the password with your backup records. QLog checks it before loading a file that contains encrypted credentials. The rest of the database, including the QSOs, is readable without decryption.
 
-- Enter a password and confirm it, or click **Random** to generate a strong random password.
-- Optionally check **Delete passwords from Credential Store after export** to remove all stored credentials from the current installation after a successful export — useful when decommissioning a machine or handing it over.
+- **Random** generates a password for the file.
+- **Delete passwords from Credential Store after export** removes supported credentials from this QLog installation after the export succeeds.
 
-After confirming the password, a file save dialog appears. The resulting file has the `.dbe` extension and contains the full compressed database including encrypted credentials.
-
-> **Note:** If you lose the password, QSOs and settings can still be imported — only the service credentials will not be restored. The database itself (e.g., QSOs and other non-sensitive data) is not encrypted.
-
-This export includes all data, settings and passwords except for the following:
-
-- Passwords for individual DX Cluster servers [[DX-Cluster]]
+The file includes passwords for saved [[DX Cluster]] servers and other supported services. After unpacking on another machine, review any settings stored locally on that machine.
 
 ## Unpack Data & Settings
 
-`File` → `Unpack Data && Settings`
+`File` → `Unpack Data & Settings`
 
 <img src="https://foldynl.github.io/QLog/screens/unpack_dialog.png" width="40%" height="40%">
 
 > **Warning**
 >
-> - The current database will be **permanently deleted**.
-> - All currently stored passwords will be **deleted**.
-> - The application will **restart automatically** after loading.
->
-> To preserve existing data, use `Pack Data && Settings` or `Logbook` → `Export` before proceeding.
+> Unpacking replaces the current database and restores the packaged service credentials. Pack your current data first if you need to keep it. Use `Logbook` → `Import` if you want to add QSOs from an ADIF file to the existing logbook.
 
-**Steps:**
+Select the `.dbe` file and check the validation message. If the file contains encrypted credentials, enter the password used when it was packed. **Load & Restart** prepares the import. QLog loads the database and restores credentials as it starts again.
 
-1. Click **Browse...** and select a `.dbe` file.
-2. QLog validates the file. The status is shown immediately below the file path.
-3. If the file contains encrypted credentials, the **Decrypt Credentials** section becomes active — enter the password used during export.
-4. Click **Load & Restart**.
-
-QLog replaces the current database with the imported one and restarts. After restart, all QSOs, settings, and (if the correct password was provided) service credentials are fully restored.
+If loading fails before the new database is in use, QLog can offer to retry or cancel the import and start with the previous logbook. If the database has already been loaded but password recovery needs attention, you can retry, continue logging and decide at the next startup, or stop password recovery and enter missing credentials yourself.
 
 ### Cross-Platform Import
 
-If the `.dbe` file was created on a **different operating system** (e.g., Windows → Linux), QLog detects this automatically and displays a warning next to the file status.
+QLog warns if the `.dbe` file was created on a different platform, such as Windows or the Linux Flatpak.
 
 <img src="https://foldynl.github.io/QLog/screens/platform_settings_dialog.png" width="40%" height="40%">
 
-An additional dialog appears, listing all platform-specific settings that need to be adjusted — typically serial port paths (e.g., `COM3` on Windows becomes `/dev/ttyUSB0` on Linux). These settings must be reviewed and corrected before the import proceeds but they can also be modified later after the import if needed via `File` → `Settings`.
+If the file contains platform-specific settings, QLog also offers to review them. For example, a Windows serial port such as `COM3` may need to change to a Linux path such as `/dev/ttyUSB0`. You can also adjust these settings after import under `File` → `Settings`.

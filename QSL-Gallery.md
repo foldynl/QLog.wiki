@@ -5,7 +5,7 @@ The **QSL Card Gallery** provides a visual overview of all QSL card images store
 QSL cards are stored in the database via the [[QSO Detail]] dialog:
 
 - **Paper QSL cards** are imported manually using the `Manage QSL Card` button in the QSL tab of the QSO Detail dialog.
-- **eQSL cards** are downloaded manually  - see [[Download QSL]] process.
+- **eQSL cards** are saved when you open the image from a confirmed QSO in the logbook. See [[Download QSL]].
 
 ## Browsing
 
@@ -22,7 +22,7 @@ The left panel provides a filter tree to narrow down the displayed cards:
 | **All QSL Cards** | Shows all cards in the database |
 | **Favorites** | Shows only cards marked as favorite |
 | **By Country** | Filters cards by DXCC entity |
-| **By Date** | Filters by year, expandable to individual months |
+| **By Date** | Filters by QSO year, expandable to individual months |
 | **By Band** | Filters by band |
 | **By Mode** | Filters by mode |
 | **By Continent** | Filters by continent |
@@ -40,7 +40,7 @@ Use the **Sort by** dropdown to change the order of displayed cards:
 
 ## Exporting
 
-The **Export Filtered...** button saves all currently visible cards (matching the active filter and search) as individual files to a selected directory. 
+**Export Filtered** saves all cards matching the active filter and search using their stored file names. A card replaces an existing file with the same name in the selected folder.
 
 | Context Menu Field | Description |
 | ------------------ | ----------- |

@@ -1,6 +1,6 @@
-It is a very simple window with a clock in UTC. It shows also a sunrise and sunset for the user's location.
+The **Clock** shows the current UTC time and today's sunrise and sunset in UTC. QLog uses the locator in your active station profile and refreshes the sun times every minute.
 
-There is a line under the clock. The line represents the course of the day from the perspective of the sun. The yellow part represents the time interval when the sun is above the horizon, the blue part represents the night. Red line is a current time.
+The bar under the clock shows the UTC day. Yellow marks daylight, blue marks nighttime, and the red line shows the current time. During polar day or night, the whole bar takes that color and both sun times show **N/A**. A missing or invalid station locator also gives **N/A**.
 
 ![Screenshot](https://foldynl.github.io/QLog/screens/clock.png)
 

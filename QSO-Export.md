@@ -1,11 +1,11 @@
 <img src="https://foldynl.github.io/QLog/screens/qsoexport.png" width="40%" height="40%">
 
-QLog can export QSOs in two ways: 
+QLog can export QSOs in two ways.
 
-1. Directly from the Logbook via the context menu. Only marked QSOs are exported.
-2. Menu `Logbook`→`Export`. This option contains 2 export sub-options 
-   - `Generic` Export based on the filter, all QSOs that meet the filter settings are exported from the log
-   - `QSLs` Export - QSOs are exported that have set conditions as specified in the filters, and at the same time, the QSL Sent status is Requested (`R`) or Queued (`Q`). 
+1. Use `Export Selected` in the logbook's context menu to export the highlighted QSOs.
+2. Use `Logbook` → `Export` to export QSOs by filter.
+   - `Generic` exports QSOs that match the selected filters.
+   - `QSLs` applies the selected filters and includes paper QSLs marked Requested (`R`) or Queued (`Q`). You can include No (`N`), Ignore (`I`) or Already Sent (`Y`), filter by `QSL Send Via`, and choose to mark exported QSOs as sent.
 
 The following export formats are supported:
 
@@ -25,7 +25,7 @@ It is possible to specify exported values (Exported Columns) from the log. QLog 
 
 ## POTA Export Format
 
-The POTA Formatter exports selected QSOs that are POTA-related, meaning they have the POTA fields filled in. The exported QSOs are then sorted into two groups:
+The POTA format includes contacts with POTA references and selects the `POTA` column set automatically. It writes two kinds of log files.
 
 1. **Hunter Export**
    This includes QSOs that do not have the "My POTA" field filled in but were conducted with a POTA station.
@@ -36,8 +36,8 @@ The POTA Formatter exports selected QSOs that are POTA-related, meaning they hav
 
 The export process generates multiple files:
 
-- The primary file, selected by the user, will contain the Hunter Export QSOs.
-- If any QSOs are exported as activator, these files will be created in the same directory but will have different file names to distinguish the POTA reference (more [Submitting Logs to POTA](https://docs.pota.app/docs/activator_reference/submitting_logs.html))
+- The main file contains hunter QSOs. In Flatpak, choose a folder and QLog uses `pota.adi` as the default main file name.
+- Activator files are saved in the same folder, with separate files for each station callsign and park. A QSO with several park references can appear in more than one file. [Submitting Logs to POTA](https://docs.pota.app/docs/activator_reference/submitting_logs.html)
 
 The export process also involves modifying ADIF fields according to the specifications outlined in the [POTA ADIF documentation](https://docs.pota.app/docs/activator_reference/ADIF_for_POTA_reference.html). 
 

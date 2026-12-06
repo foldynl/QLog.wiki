@@ -14,19 +14,41 @@ The blue bar next to each frequency indicates the selected operating mode and it
 
 If the operator clicks on a callsign, QLog tunes to the spot frequency.
 
-The callsign's tooltip contains Callsign, Frequency, Mode and DX Cluster comment - if a mouse position is on a callsign then the tooltip is shown.
+Move the mouse over a callsign to see the spot details, including the spotter, frequency, mode, comment and any personal note. The callsign becomes bold and the line connecting it to its frequency becomes thicker. When a spot is within 1 kHz of the current receive frequency, the nearest one is shown in bold with a green line.
 
 QLog can add a mark to the current Bandmap. Enter mark text into the Callsign field and press `CTRL`+`M`. The rig can be tuned by clicking on a mark or callsign.
 
-Currently tuned RX frequency is marked with a green triangle, the TX frequency is marked with a red triangle. 
+The current RX frequency is marked with a green arrow and the TX frequency with a red arrow beside the frequency scale.
 
-Use `Ctrl` + mouse wheel on the Bandmap to zoom in or out.
+Hold the left mouse button and drag to move around the Bandmap. Dragging does not change the rig frequency. Click a callsign to tune to the spot.
+
+Use `Ctrl` + mouse wheel or the zoom slider to zoom in or out. With `Center RX` enabled, the receive frequency stays in the center when zooming. Otherwise, the view stays centered on the frequency currently in the middle of the window.
+
+## Spot Notes
+
+Add a personal note to a spot as a reminder, such as “Try at 08:00” or “Too weak — try calling again in 10 minutes”. You can keep it in the Bandmap or carry it over to `New QSO` when you choose the spot.
+
+Use the bookmark icon or `Add note` in the callsign's context menu to open the editor. `Ctrl` + `Shift` + `N` opens the note for the spot nearest the receive frequency in the main Bandmap. You can change this shortcut under `Settings` → `GUI` → `Shortcuts`.
+
+The menu beside the Save button controls where the note goes.
+
+- `Save locally` keeps the note in the Bandmap. This is the initial choice.
+- `Save to My Notes` adds it to `My Notes` in `New QSO` after any notes copied from earlier QSOs.
+- `Save to Comment` adds it to `Comment` in `New QSO`. If [Comment Takeover](DX-Cluster#comment-takeover) is enabled, the note follows the spotter's comment.
+
+Save the note with the main part of the button or `Ctrl` + `Enter`. QLog remembers the chosen destination as the default for new notes in all Bandmap windows, even after a restart. Existing notes keep the destination saved with each note.
+
+The bookmark stays visible on spots with notes. Hover over the spot to read the note and see its destination. You can use `Edit note` or `Remove note` from any Bandmap window showing that spot.
+
+Clicking a spot or using the Whisperer shortcut (`Alt` + `Enter` by default) copies its note to `New QSO` if you chose a QSO field. That copy is saved when you log the QSO. Bandmap notes are temporary and disappear when their spot is removed or QLog closes.
+
+Select `Focus on Notes` in the right-click menu to make spots with notes easier to find. Other spots appear fainter but can still be clicked. If there are no notes on the displayed band, all spots appear as usual.
 
 ## Bandmap Guide
 
 The Bandmap Guide shows colored frequency ranges on the left side of the Bandmap. It can be used as a visual guide for mode or band plan areas. The default guide is `IARU Region 1`.
 
-The guide can be selected in the Bandmap context menu or in `File` →`Settings` →  `Band`. A guide profile contains a name and one or more frequency ranges. Each range has:
+The guide can be selected in the Bandmap context menu or in `File` → `Settings` → `Bands`. A guide profile contains a name and one or more frequency ranges. Each range has:
 
 - Start frequency
 - End frequency
@@ -65,6 +87,7 @@ Emergency frequency markers can be enabled/disabled via the context menu (**Show
 | ------------------ | ----------- |
 | Show Band | Changes the displayed band. The current band is checked. |
 | Center RX | Keeps the Bandmap centered on the RX frequency. |
+| Focus on Notes | Makes spots with notes stand out by showing other spots more faintly. |
 | Show Emergency Frequencies | Shows or hides emergency frequency **SOS** markers. |
 | Show IBP Frequencies | Shows or hides International Beacon Project **IBP** markers. |
 | Show Guide | Selects a Bandmap Guide profile or turns the guide off. |

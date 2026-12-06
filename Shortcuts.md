@@ -1,7 +1,7 @@
 QLog has two groups of keyboard shortcuts:
 
 1. **Fixed Keyboard Shortcuts**: These keyboard shortcuts are statically assigned and cannot be changed.
-2. **Changeable Keyboard Shortcuts**: These keyboard shortcuts can be modified in the Settings menu `Settings` → `Shortcuts` 
+2. **Changeable Keyboard Shortcuts**: These keyboard shortcuts can be modified under `Settings` → `GUI` → `Shortcuts`.
 
 The Fixed Keyboard Shortcuts are listed in the table below
 

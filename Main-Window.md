@@ -9,9 +9,9 @@ The main windows is divided into the following sections:
 ## QSO Table
 QSO table is a core component of the main windows where all user’s QSO are shown. The default setting of the table shows only selected QSO information such as Time, Call, RST, Frequency etc. 
 
-The QSO information can be edited when user presses CTRL+E on the selected value. It is also possible to start Field Edit mode via window Context Menu (Right-click). It is also possible to double-click on the QSO record, that will launch the [[QSO-Detail]] dialog.
+To edit a value directly in the table, right-click it and choose `Edit Value`. Double-click a callsign to open the [[QSO-Detail]] dialog.
 
-QSO Table implements full set of [ADIF](https://www.adif.org/312/ADIF_312.htm) fields and one additional field ``Additional Fields``. The ``Additional Field`` contains all non-ADIF field or [ADIF Application-Defined](https://www.adif.org/312/ADIF_312.htm#Application_defined_Fields) fields in [JSON](https://www.json.org/json-en.html) form. It is up to the user to decide what to store here, but the field is limited by the fact that it must be in [JSON](https://www.json.org/json-en.html) format and the fields have to have format described as [ADIF's Application-Defined](https://www.adif.org/312/ADIF_312.htm#Application_defined_Fields) Fields .
+The table shows standard [ADIF](https://www.adif.org/) fields and has an `Additional Fields` column. This column stores fields from an ADIF file that have no dedicated column, including fields written by other logging applications. Edit it only if you are familiar with JSON and ADIF field names.
 
 Example of the Additional Fields format
 ``
@@ -21,7 +21,7 @@ Example of the Additional Fields format
 }
 ``
 
-The additional fields are exported to the files but they are not sent to the external services LoTW, eQSL etc.
+ADI and ADX exports can include additional fields. Each online service has its own list of fields for uploads. See [[Upload QSO]] for details.
 
 The QSO summary information can be displayed as a tooltip of the Callsign column.
 
@@ -33,7 +33,7 @@ Each column can be moved by the operator to the order based on preferences. This
 |      Export Selected | Export currently selected logbook record                     |
 | Update from Callbook | For selected QSOs, add missing information from the callbook |
 |      Filter Callsign | Use currently selected callsign as a callsign filter         |
-|        Lookup on Web | Search callsign on web. The URL can be changed in `File`→`Setting` → `Callbook`→ `Web Lookup Button` |
+|        Lookup on Web | Search for the callsign on the web. Set the URL under `Settings` → `Callbook` → `Web Lookup Button`. |
 |         Send DX Spot | Prepare DX Spot report in the [[DX Cluster]]                 |
 |    Column Visibility | Logbook column visibility setting                            |
 |        Mark QSL RCVD | Mark QSO as QSL received                                     |
@@ -50,19 +50,9 @@ If user wants to import/show a paper QSL then it is possible via double-clicking
 In both cases the field must have the value 'Y'
 
 ## QSO Filters
-The QSO Table can be filtered via callsign, pre-defined or user-defined filters.
+Use the search menu to look for a callsign, gridsquare or a reference such as a POTA park. You can combine the search with the band, mode, country, club and user-defined filters. QLog shows contacts that match all active filters.
 
-QLog has 3 pre-defined filters
-
-* **Band Filter** – only enabled bands are shown
-* **Mode Filter** – only enabled modes are shown
-* **Country Filter** – only countries in the log
-* **Club** - only members of the selected club in the log 
-* **User-defined filter** can be defined via ``Logbook`` → ``QSO Filters`` setting. The parameters of a User-defined filter can then be quickly edited using the `...` button.
-
-All filters, callsign match, pre-defined and user-defined filters can be used in the same table. The result is computed as logical statement
-
-``callsign AND band AND mode AND Country AND user-defined``
+Create or edit saved filters under `Logbook` → `QSO Filters`. Use the `...` button beside a selected filter to change its values temporarily. QLog keeps the saved filter as it is.
 
 ## New QSO
 
@@ -70,13 +60,13 @@ An user can insert many QSO parameters (``Details`` Tab). Some of them are compu
 
 QSO time can be manually started by pressing ![](https://foldynl.github.io/QLog/screens/play.svg) or stopped by pressing ![](https://foldynl.github.io/QLog/screens/stop.svg). Time is automatically started when `RSTs` is focused. The time can be restarted by pressing `F8` (or stopped by `F9`). Time-off is flashing green when QSO Time is running.
 
-QLog allows seamless navigation between individual fields  within the main window by utilizing the tab bar. Additionally, a feature enhances the user experience: when the operator  presses a `Spacebar` in the Callsign field, the application automatically  shifts the focus to the first field following the RSTr field. If the QSO timer is active, you can save the QSO data by pressing either `Enter` or `CTRL + s`. However, it's not possible to use `Enter` for saving the QSO in the POTA, SOTA, and WWFT fields, as `Enter` serves a different purpose in these fields.
+Use `Tab` to move through the fields. After entering a callsign, press `Space` to skip both reports and go straight to the next field in your layout. If the timer is running, `Enter` saves the QSO from the report fields and most quick-entry fields. Use `Save` or `F10` to log a contact from any field. `Ctrl` + `S` is the default keyboard shortcut for `Save`.
 
-The Callsign's `Enter` has two modes. The first mode is activated when a Callbook search is active (`File`→`Setting` → `Callbook` and icon ![](https://foldynl.github.io/QLog/screens/search-globe_green.svg) is shown above the Callsign field). In this scenario, pressing `Enter` in the Callsign field signifies "start searching in the Callbook." The second mode is applicable when Callbook search is inactive (![](https://foldynl.github.io/QLog/screens/search-globe_red.svg)) or temporary paused by the icon (![](https://foldynl.github.io/QLog/screens/search-globe_orange.svg)). In this case, pressing `Enter` saves the QSO. The first mode is useful if you want to quickly search for a Callsign in the active Callbook. On the other hand, the second mode is beneficial in situations where the speed of saving the QSO (especially in a pileup) takes precedence over obtaining information about DX. 
+In `Callsign`, `Enter` starts a lookup when the callbook is active ![](https://foldynl.github.io/QLog/screens/search-globe_green.svg). When the callbook is inactive ![](https://foldynl.github.io/QLog/screens/search-globe_red.svg) or paused ![](https://foldynl.github.io/QLog/screens/search-globe_orange.svg), `Enter` saves the QSO. In `POTA`, `SOTA` and `WWFF`, `Enter` looks up the reference.
 
 ### Frequency and Band Selection
 
-The `Band/Freq` field can contain either an exact frequency or only a band. Use the arrow inside the field to select `MHz` for exact frequency entry or one of the enabled bands when the exact frequency is not known. In `MHz` mode, QLog derives the band from the entered frequency. A frequency outside a known band is shown in red. In band mode, the QSO is saved with the `BAND` ADIF field while `FREQ` remains empty. Only bands enabled in `File` → `Settings` → `Band` are offered.
+The `Band/Freq` field can contain either an exact frequency or only a band. Use the arrow inside the field to select `MHz` for exact frequency entry or one of the enabled bands when the exact frequency is not known. In `MHz` mode, QLog derives the band from the entered frequency. A frequency outside a known band is shown in red. When you enter only a band, QLog saves the band and leaves the frequency empty. The list shows bands enabled under `Settings` → `Bands`.
 
 Band selection is available when the rig is disconnected or Manual Entry mode is active. When a rig is connected, the selector is disabled and the frequency follows the rig. QLog remembers the selected input mode. Switching from a band back to `MHz` restores the last exact frequency if it belongs to that band; otherwise, it uses the band's starting frequency. The same behavior applies to the RX and TX fields when both are shown.
 
@@ -87,16 +77,6 @@ QLog can fill callsign-related fields from previous QSOs, spots, callbooks, and 
 Clearing a manually edited field allows an automatic source to fill it again during a subsequent lookup or update. Clearing the entire Callsign or resetting, cancelling, or saving the QSO clears this manual-field protection for the next QSO.
 
 If `POTA`, `SOTA`, or `WWFF` is entered and `Enter` is pressed, QLog fills `QTH` and `Locator` from the corresponding directory unless those fields were edited manually. To replace a manually edited `QTH` or `Locator` with xOTA data, clear the field first and press `Enter` in the corresponding xOTA field. If more than one xOTA reference is present, pressing `Enter` in a particular field selects the data from that directory. For `SOTA`, QLog also shows and stores the altitude when it is available.
-
-Let's summarise the navigation and saving procedure
-
-* Press `CTRL + s` always saves the QSO
-* if Callsign field is focused
-  * Press `Spacebar`  to focus the first field following the RSTr field.
-  * If Callbook search is active ![](https://foldynl.github.io/QLog/screens/search-globe_green.svg) then press `Enter` to "start searching in the Callbook".
-  * If Callbook is inactive ![](https://foldynl.github.io/QLog/screens/search-globe_red.svg) or temporary paused ![](https://foldynl.github.io/QLog/screens/search-globe_orange.svg)then press `Enter` to save the QSO.
-* If `POTA`, `SOTA` or `WWFF` field is focused, press `Enter` to fill information from POTA, SOTA or WWFF directories.
-* If focus is on other fields, press `Enter` save the QSO.
 
 ``DXCC`` Tab shows DXCC information related to the current callsign.
 
@@ -111,7 +91,7 @@ If a new QSO is saved then additional information are stored or computed:
 * value of SFI, k-index, a-index
 * etc.
 
-QLog can present Callsign information through a web browser (by clicking the `Web` button). The URL used for the lookup can be configured using  the `File`→`Setting` → `Callbook`→ `Web Lookup Button` option. 
+The `Web` button opens a callsign lookup in your browser. Set the URL under `Settings` → `Callbook` → `Web Lookup Button`.
 
 ### New QSO Area Layout - Activity
 
@@ -142,14 +122,15 @@ In addition to defining the layout, it is also possible to define Rig, Rotator, 
   | State Name                       | Description |
   | -------------------------------- | ----------- |
   | $$\color{red}{New Entity}$$      | This DXCC entity has not been worked before. |
-  | $$\color{green}{New Band/Mode}$$ | This DXCC entity has been worked before, but neither this band nor this mode group has been worked for it. |
+  | $$\color{green}{New Band/Mode}$$ | The entity has been worked before. This band, this mode group, or both are new for it. |
   | $$\color{blue}{New Slot}$$       | This DXCC entity has already been worked on this band and in this mode group, but not in this exact band + mode combination. |
   | $$\color{orange}{Worked}$$       | This DXCC entity, band, mode group, and band/mode slot have already been worked, but not confirmed. |
-  | $$\color{lightgray}{Worked}$$    | Contest dupe. The QSO is considered a duplicate according to the active contest dupe rules. |
+  | $$\color{lightgray}{Duplicate}$$ | The QSO is a duplicate under the active contest dupe rules. |
   | $${Confirmed}$$                  | This DXCC entity, band, mode group, and band/mode slot have already been confirmed by one of the enabled DXCC confirmation sources. |
 
-  One important detail: Confirmed depends on the enabled confirmation sources in settings. According to the function, it may use paper QSL, LoTW, and/or eQSL depending on
-  configuration.
+  The table shows the default colors. Change them under `Settings` → `GUI`. Choose which confirmations count under `Settings` → `Sync & QSL` → `Others`.
+
+  When you select `SAT` as the propagation mode, QLog checks Satellite DXCC across all bands and modes. For other propagation modes, it checks band and mode using contacts made outside satellite operation.
 
 
 ### Club Member Status Color
@@ -162,25 +143,19 @@ QLog uses different colors to indicate status depending on the state of Club Mem
 | $$\color{green}{New Band/Mode}$$ | New Band Mode for the club                          |
 | $$\color{blue}{New Slot}$$       | Club has already been worked on this band and in this mode group, but not in this exact band + mode combination. |
 | $$\color{orange}{Worked}$$       | Already Worked                                      |
-| $${Confirmed}$$                  | Confirmed by paper QSL or LoTW                      |
+| $${Confirmed}$$                  | A contact with a club member on this band and in this mode group is confirmed by one of the enabled confirmation sources. |
 
 ### QSY Wiping
 
-QSO fields are automatically cleared when the frequency changes. This QSY-Wiping can be enabled or disabled via`Setting`→ `Equipment`→`Rig`  Rig Feature: `QSY Wiping`. QSO fields are delete when all conditions below are met:
+Enable `QSY Wiping` for the rig profile under `Settings` → `Equipment` → `Rigs`. If you have started filling in a contact and the timer is stopped, QLog clears the entry when you tune far enough from its frequencies. The tuning distance depends on the rig's filter width or QLog's normal filter width for the mode. In split operation, switching between the two frequencies keeps the entry.
 
-1) `QSY Wiping` setting is enabled
-2) Rig is online (connected)
-3) At least one QSO field has been filled/modified
-4) QSO has not been started (QSO Time is not running)
-5) The difference between the QSO Frequency and the current frequency is greater than the Rig filter bandwidth for the given mode (CW, SSB etc). If it is possible, the Rig filter bandwidth is taken from the rig. If it is not possible, QLog contain pre-defined bandwidths. 
-
-This feature is not available for rigs that do not provide an information about the current frequency - Rig Feature `Freq` is not active or it is disabled by user.
+QSY Wiping needs a connected rig that reports its frequency. It is inactive during Manual Entry.
 
 ### Callsign Whisperer
 
-Callsign Whisperer is a little thing that can make the operator's work more pleasant.
+When you tune close to a Bandmap spot, Callsign Whisperer shows its callsign beside the `Callsign` label. Move to `RSTs` with the callsign field empty to use the suggestion and start the timer.
 
-If the operator tunes and his/her rig is tuned to the frequency where a station is being announced (via DX Cluster), then the Callsign of spotted station is shown next to the Callsign label. If the operator wants to begin QSO with the spotted station, he/she does not need  to write anything in the Callsign field, just needs to move the focus to the RSTs field. Callsign will be filled automatically . The callsign will be filled without starting QSO - by pressing `ALT + Return` (the main `Enter` button - no numlock's `Enter` button)
+Press `Alt` + `Return` on the main keyboard to use the suggestion without starting the timer. The shortcut also applies [Comment Takeover](DX-Cluster#comment-takeover) and copies any [Bandmap note](Band-Map#spot-notes) set to go into the QSO. You can change the shortcut under `Settings` → `GUI` → `Shortcuts`.
 
 <img src="https://raw.githubusercontent.com/foldynl/foldynl.github.io/b765187dd9f6c0af1ab925c4b6c27ad4c2c6c904/QLog/screens/whisperer.gif" width="40%" height="40%">
 

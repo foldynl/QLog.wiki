@@ -28,7 +28,7 @@
 - WinKey v1/v2 compatible hardware
 
 ### Supported Secure Password Storage
-* Linux: LibSecretKeyring, GnomeKeyring, Kwallet4, Kwallet5
+* Linux: a system keyring such as GNOME Keyring or KWallet, depending on the desktop and package
 * Windows: Windows Credential Store
 * macOS: macOS Keychain
 

@@ -1,24 +1,32 @@
 <img src="https://foldynl.github.io/QLog/screens/downloadqsl.png" width="40%" height="40%">
 
-The **Download QSLs** function only retrieves the confirmation status of QSOs from particular services (i.e., whether a QSL card has been received or not).
+Use `Service` → `Download QSLs` to update QSL information for contacts already in your logbook.
+
+If QLog has no saved date for the current selection, it suggests January 1, 1900 to cover the full history. This can happen on the first download after upgrading to QLog 0.55.0. You can choose a later date.
 
 ## eQSL
 
-**Settings**: `File` → `Setting`→ `Sync & QSL`→ `eQSL`
+**Settings**: `File` → `Settings` → `Sync & QSL` → `eQSL`
 
-eQSL images can be downloaded manually from the **Main Window** by double-clicking the `eQSL Rcvd` field, as shown in the figure below.
+* **QSLs Since** selects confirmations added to eQSL on or after the chosen date. Use this for regular downloads. After a successful download, QLog suggests the date when that download started (UTC).
+* **QSOs Since** selects confirmations for contacts made on or after the chosen date. After a successful download, QLog remembers the date you entered. The next download can pick up late confirmations for contacts in the same period.
 
-The image will be downloaded and displayed **only if** the value of the `eQSL Rcvd` field is `Y` (Yes).
+Each eQSL account, QTH profile and date option has its own saved date.
+
+When `eQSLr` is `Y` (Yes), double-click that cell in the logbook to open the eQSL image. QLog downloads it if needed and keeps a copy in the [[QSL Gallery]].
 
 <img src="https://raw.githubusercontent.com/foldynl/foldynl.github.io/master/QLog/screens/eqsl_image.gif" width="40%" height="40%">
 
 ## LoTW
 
-**Settings**: `File` → `Setting`→ `Sync & QSL`→ `LoTW`
+**Settings**: `File` → `Settings` → `Sync & QSL` → `LoTW`
 
-Only QSL Status is downloaded.
+* **QSLs Since** selects confirmations created or updated on LoTW on or after the chosen date.
+* **QSOs Since** selects contacts uploaded to LoTW on or after the chosen date.
 
-QLog can download QSLs for every callsign in the logbook by selecting the **“All Log Callsigns”** option.
+After a successful download for a callsign, QLog remembers the date when the download started (UTC). Each LoTW account, station callsign and date option has its own saved date.
+
+Select **All Log Callsigns** to check every callsign in the logbook. QLog suggests the earliest start date across those callsigns for the current account and date option. If you cancel, results already imported for completed callsigns stay in your logbook.
 
 ## LoTW DXCC Credits
 
@@ -64,7 +72,7 @@ A local QSO is a potential match only if it matches all available information in
 * **Local DXCC entity:** The QSO's `My DXCC Entity` must match the DXCC Record selected for the download.
 * **QSO date:** The logged date may be the reported date, the day before it, or the day after it. QSO time is not used.
 * **Band:** If LoTW supplies a band, the QSO band must match.
-* **Worked DXCC entity:** The QSO's worked DXCC entity must match.
+* **Worked DXCC entity:** If the credit specifies the worked entity, the QSO's worked DXCC entity must match it.
 * **Propagation mode:** If supplied, it must match. A `DXCC_SATELLITE` credit is treated as `SAT`. A non-satellite credit without a propagation mode will not be matched to a QSO whose propagation mode is `SAT`.
 
 Satellite name is not part of the match because it is not supplied by this LoTW credit report.
@@ -104,9 +112,7 @@ After processing, QLog displays four totals:
 * **Unmatched:** Credit records for which QLog could not find a local QSO.
 * **Errors:** Credit records that could not be processed, or database updates that failed.
 
-Records that already contain all of the downloaded credit tokens are counted as downloaded but not updated. Updated and unmatched records appear in the Details area. When a credit updates more than one QSO, the matching QSO date and time are included with each update.
-
-The summary shows the error count but does not list individual error records in the Details area. If errors occur, enable or review the QLog debug log for the underlying parser or database messages.
+Records that already contain all of the downloaded credit tokens are counted as downloaded but not updated. The Details area lists updates, unmatched records and errors. When a credit updates more than one QSO, the matching QSO date and time are included with each update.
 
 An unmatched record is not necessarily a problem with LoTW. Common reasons include:
 
@@ -131,6 +137,6 @@ No local QSO is created for an unmatched credit. Correct or import the QSO, then
 | `Incomplete LoTW DXCC credit response` | The download ended without LoTW's end-of-file marker. No credits from that response are imported. Retry the download. |
 | `Cannot open temporary file` | QLog could not create a temporary file for the downloaded report. Check available disk space and access to the operating system's temporary directory, then retry. |
 | `Unmatched` is greater than zero | One or more downloaded credit records could not be matched to a local QSO. Review the Details area and the matching rules above. |
-| `Errors` is greater than zero | A downloaded record was missing required `QSO_DATE`, `CREDIT_GRANTED`, or `CALL/DXCC` information, or QLog encountered a database query/update error. Check the QLog debug log for additional information. |
+| `Errors` is greater than zero | A downloaded record was missing required `QSO_DATE`, `CREDIT_GRANTED`, or `CALL/DXCC` information, or QLog encountered a database query or update error. Review the Details area. |
 
 Selecting `Cancel` while the progress dialog is open stops the operation. If the operation is canceled, QLog does not display an import summary.

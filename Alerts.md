@@ -2,22 +2,22 @@ An operator can define rules that will trigger an alert in QLog. The rules can b
 
 <img src="https://foldynl.github.io/QLog/screens/alertdetail.png" width="40%" height="40%">
 
-The alerts are
+Matching spots appear in the **Alerts** window. When another spot for the same callsign and mode group arrives within 5 kHz, QLog updates the existing row and increases its **Updated** count. The default sort puts the most frequently updated alerts first. You can sort by another column, clear selected alerts or let old alerts expire.
 
-1. shown in the Alert Window; Callsign order is given by this approach. If the Callsign does not exist in the list then it is added to the  first position. If it already exists, only the "Updated" count is  updated (its position is not changed). The sorting in the window can be chosen by the user. Double-clicking will tune the DX frequency as requested. The specific tune process depends on the information source. When using a DX Cluster as the source, only the frequency and Callsign are used. When using WSJTX, tune is made within the WSJTX application.
+Double-click an alert to tune to its spot. QLog handles DX Cluster spots and passes WSJTX spots back to WSJT-X.
 
-   <img src="https://foldynl.github.io/QLog/screens/alerts_main.png" width="40%" height="40%">
+<img src="https://foldynl.github.io/QLog/screens/alerts_main.png" width="40%" height="40%">
 
-2. sent as the Spot Alert Notification message (see [[Notifications]] for more details).
-
-3. shown as native operating system notifications when **Notification Popup** is enabled for the rule.
+QLog can also send a Spot Alert Notification message when configured. See [[Notifications]].
 
 **Notification Popup**
+
+Enable **Notification Popups** in the bell menu and **Notification Popup** for the rule to show alerts as desktop notifications.
 
 - **Enable** - shows a native OS notification when the rule matches.
 - **Sound** - requests the OS notification sound when checked, or a silent notification when unchecked. QLog does not offer a custom sound. The OS controls the sound, volume, and Do Not Disturb.
 - **Test** - sends a test notification using the current Sound setting.
-- **Notification Dedup** - sets the time in minutes before the same rule can notify again for the same callsign, band, and mode. A spot on another band or mode can notify immediately. The default is 5 minutes. This only limits OS notifications; matching spots still appear in the Alert Window.
+- **Notification Dedup** - sets how soon the same rule can show another popup for the same callsign, band and mode group. The default is 5 minutes. A spot on a different band or in a different mode group can show a popup immediately. Matching spots continue to appear in the Alerts window.
 
 The rule can define matching parameters for these fields from **DX Station**:
 
@@ -53,7 +53,7 @@ The rule can also define matching parameters for **Spotter**:
 Enable **Log Status** to filter by DXCC progress in your log. When disabled, log status is ignored.
 
 - **DXCC has not been worked** - matches a DXCC entity you have not worked for the selected `Band / mode` options.
-- **DXCC has not been confirmed** - matches a DXCC entity you have not confirmed for those options. Confirmation sources are selected in Settings.
+- **DXCC has not been confirmed** - matches a DXCC entity you have not confirmed for those options. Choose which confirmations count in **Settings → Sync & QSL → Others**.
 - **Band / mode**  - checks all bands and modes, the spot's band, the spot's mode, or the spot's band and mode.
 
 For a custom selection, choose **Selected DXCC statuses...**. The **Custom Log Status Condition** dialog lets you select:

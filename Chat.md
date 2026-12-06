@@ -1,14 +1,8 @@
-The `Chat` Widget can be use to connect to Hamradio Chat Server. Currently supported chat server is ON4KST.
+The `Chat` widget connects to ON4KST. Set your login under `Settings` → `Chat` → `ON4KST`.
 
 <img src="https://foldynl.github.io/QLog/screens/on4kstchat.png" width="60%" height="60%">
 
-A specific tab will open for each selected chat room. This chat tab is then divided into three basic panes. 
-
-1) The main pane where messages are displayed as they are sent from the server;
-2) User List pane contains a list of Callsigns in chat room;
-3) Pane where messages are displayed that may have a some value for the operator. 
-
-Let's describe the individual pane in detail.
+Each connected room opens in its own tab, with the main chat pane, the user list, and the valuable messages pane.
 
 ## Main Chat Pane
 
@@ -21,12 +15,12 @@ The primary chat pane serves as the central hub for displaying chat  messages re
 |$$\color{red}{Red}$$| Highlighted messages, which meet specific conditions for emphasis (more about these conditions will be explained later)|
 |$$\color{lightgray}{Light Gray}$$| messages you've sent|
 
-To send a command or message to the chat, you can utilize the command  line field located at the bottom of the chat window. However, please  note that the `/chat` command is suppressed. To direct a  message to a specific Callsign, simply double-click the desired Callsign from the User List. The selected Callsign will appear at the start of  the command line, and all subsequent messages will be sent as `/cq selected_callsign message`."
+Use the message field to chat or send a command. Open a room from the room selector to switch rooms. Double-click a callsign in the user list or a message in the main pane to address that station. QLog sends messages as `/cq selected_callsign message` while the recipient is shown beside the field. Clear the recipient to return to general chat.
 
 | Context Menu Field    | Description                                                  |
 | --------------------- | ------------------------------------------------------------ |
-| Show About Me Only    | Selecting this option will display messages containing only your Callsign in the main chat window. |
-| Suppress User to User | Enabling this option suppresses all messages exchanged between individual users. |
+| Show About Me Only    | Keep messages mentioning your callsign. Highlighted messages, messages from the selected recipient, and server responses also stay visible. |
+| Suppress User To User | Hide messages between individual users. Highlighted messages and messages from the selected recipient also stay visible. |
 | Highlight             | Toggle message Highlighting on or off based on predefined rules. |
 | Highlight Rules       | Access and edit the rules governing message Highlighting.    |
 
@@ -36,15 +30,16 @@ An operator has an option to define a series of rules that, when met,  message w
 
 ## User List
 
-The User List is a table displaying information about connected users,  including their Callsigns,  Gridsquare etc. Callsigns are colored in accordance with  QLog's standard conventions (e.g., red for a new entity, green for New Band where band is selected based on the currently tuned band, and so on). To initiate a  private chat with a specific user, simply double-click on their Callsign.
+The User List shows the callsigns, gridsquares, and other details of the stations in the room. Callsign colors reflect the station's log status for the band and mode in **New QSO**.
 
 The User List and Callsign Colors are refreshed every 3 minutes which means the information can be delayed.
 
-All Callsigns from the currently opened chat are displayed on the Online Map in the Chat layer ([[Online/Offline Maps]]).
+The Chat layer on the [[Online/Offline Maps]] shows stations from the selected room at their reported gridsquares.
 
 | Context Menu Field | Description                                             |
 | ------------------ | ------------------------------------------------------- |
 | Prepare QSO        | Callsign and grid is transferred to the new QSO window. |
+| Beam               | Aim the antenna at the selected station when a rotator is connected and the station has a valid grid. |
 | Column Visibility  | Column visibility setting                               |
 
 ## Valuable Messages
@@ -54,6 +49,7 @@ This is a pane where important messages for the operator are displayed. It is ac
 - Messages where your Callsign is mentioned 
 - Messages from the selected Callsign from the User List
 - All highlighted messages
+- Messages you send
 
 | Context Menu Field | Description      |
 | ------------------ | ---------------- |

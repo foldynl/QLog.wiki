@@ -7,18 +7,16 @@ QLog uses following external online sources
 | Clublog            |                    https://clublog.org/*                     | Online Log                 |
 | DXCC Entities      |         https://www.country-files.com/bigcty/cty.csv         | CTY file                   |
 | eQSL               |                https://www.eQSL.cc/qslcard/*                 | Online QSLs                |
-| Grayline           |      https://foldynl.github.io/QLog/js/L.Terminator.js       | Online Map Grayline        |
-| Grids              | https://foldynl.github.io/QLog/js/L.MaidenheadConfWorked.js  | Online Map Grids           |
-| HamQTH             |                http://www.hamqth.com/xml.php                 | Online Callbook            |
-| Heatmap            |         https://foldynl.github.io/QLog/js/heatmap.js         | Online Map Heatmap library |
-| Heatmap            |     https://foldynl.github.io/QLog/js/leaflet-heatmap.js     | Online Map Heatmap library |
+| HamQTH             |                https://www.hamqth.com/xml.php                | Online Callbook            |
 | HRDLog.net         |                  https://robot.hrdlog.net/*                  | Online Log                 |
 | IOTA               | https://www.iota-world.org/islands-on-the-air/downloads/download-file.html | IOTA Refs                  |
+| IBP beacon status  | https://www.ncdxf.org/beacon/IBPStatus.csv                    | Beacon availability on the Online Map |
 | Leafletjs          |                    https://leafletjs.com/                    | Online Maps Framework      |
 | LoTW               |        https://lotw.arrl.org/lotwuser/lotwreport.adi         | Online QSL / Log           |
 | Club Membership    |     https://github.com/foldynl/hamradio-membeship-lists      | Member lists               |
 | MUF                |           https://prop.kc2g.com/api/stations.json            | Online Map MUF             |
 | OpenStreetMap      |                https://www.openstreetmap.org                 | Online Maps                |
+| OpenFreeMap        | https://tiles.openfreemap.org/styles/liberty                  | Online Map vector tiles    |
 | POTA               | https://github.com/foldynl/hamradio-value-lists/blob/main/lists/POTA/all_parks_ext.csv | POTA Records               |
 | POTA               |                    https://api.pota.app/                     | POTA Records               |
 | PSK Reporter       |                    mqtt.pskreporter.info                     | Heard Me feature           |
@@ -32,19 +30,21 @@ QLog uses following external online sources
 | Trend - DX         |                https://api.ure.es/v2/heatmap                 | 15-min Trend               |
 | WWFF               | https://github.com/foldynl/hamradio-value-lists/blob/main/lists/WWFF/wwff_directory.csv | WWFF Directory             |
 
+QLog includes the Online Map scripts for the gray line, grid and heatmap in the application.
+
 ## Value List Refresh
 
-QLog prepares expired value-list updates in the background and applies them at the next startup. On the first startup, missing lists are downloaded immediately. `--force-update` or `-f` also downloads and applies all lists during startup.
+QLog prepares value-list updates in the background when they are due and applies them at the next startup. It checks for missing lists at startup and tries to download them immediately. Use `--force-update` (or `-f`) to request a refresh of all lists at startup.
 
 | Value list              | Source                                                                 | Refresh interval | What is updated |
 | ----------------------- | ---------------------------------------------------------------------- | ---------------- | --------------- |
 | DXCC Entities           | `https://www.country-files.com/bigcty/cty.csv`                         | 7 days           | AD1C DXCC entities and prefixes used for callsign DXCC, country, CQ zone and ITU zone lookup |
 | ClubLog CTY             | `https://cdn.clublog.org/cty.php`                                      | 7 days           | ClubLog DXCC entities, prefixes and zone exceptions |
 | Satellite Data          | `https://raw.githubusercontent.com/foldynl/hamradio-value-lists/main/lists/satellites/satslist.csv` | 10 days | Satellite names, numbers, frequencies, modes and status |
-| SOTA Summits            | `https://raw.githubusercontent.com/foldynl/hamradio-value-lists/main/lists/SOTA/summitslist.csv.gz` | 30 days | SOTA summit references, names, positions, altitude, points and validity dates |
-| WWFF Directory          | `https://raw.githubusercontent.com/foldynl/hamradio-value-lists/main/lists/WWFF/wwff_directory.csv.gz` | 21 days | WWFF references, names, locations, IOTA, locator, coordinates and validity dates |
+| SOTA Summits            | `https://raw.githubusercontent.com/foldynl/hamradio-value-lists/main/lists/SOTA/summitslist.csv` | 30 days | SOTA summit references, names, positions, altitude, points and validity dates |
+| WWFF Directory          | `https://raw.githubusercontent.com/foldynl/hamradio-value-lists/main/lists/WWFF/wwff_directory.csv` | 21 days | WWFF references, names, locations, IOTA, locator, coordinates and validity dates |
 | IOTA Records            | `https://www.iota-world.org/islands-on-the-air/downloads/download-file.html?path=groups.json` | 30 days | IOTA reference numbers and island or group names |
-| POTA Records            | `https://raw.githubusercontent.com/foldynl/hamradio-value-lists/main/lists/POTA/all_parks_ext.csv.gz` | 30 days | POTA park references, names, active flag, entity, location, coordinates and grid |
+| POTA Records            | `https://raw.githubusercontent.com/foldynl/hamradio-value-lists/main/lists/POTA/all_parks_ext.csv` | 30 days | POTA park references, names, active flag, entity, location, coordinates and grid |
 | Club Membership Directory | `https://raw.githubusercontent.com/foldynl/hamradio-membeship-lists/main/lists/content.csv` | 7 days | The list of available club membership lists shown in Settings |
 
 For club membership, the table above describes only the directory of available lists. The selected club member lists are downloaded separately when enabled and when QLog sees that the stored version is older than the directory version.

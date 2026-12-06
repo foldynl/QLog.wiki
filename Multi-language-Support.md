@@ -4,6 +4,7 @@ Currently, the following languages are supported:
 
 - English
 - Czech
+- French
 - German
 - Spanish
 - Italian
@@ -36,16 +37,9 @@ The language can also be set via QLog's input parameters. QLog contains two inpu
 
 The `-l` parameter can set a language. If the parameter is set, then the OS environment setting is ignored, e.g., `-l cs` or `-l cs_CZ`.
 
-QLog includes built-in translation files. It is also possible to place the translation files outside of QLog. QLog searches the following directories for translation files.
+QLog looks for a translation in the `i18n` folder next to the executable and in the `i18n` folders under its application data locations. These locations depend on the operating system and package. If QLog finds no matching file there, it tries the translations included with the app.
 
-| OS Type         | Directories                                                  |
-| --------------- | ------------------------------------------------------------ |
-| Linux           | `application folder/i18n`<br/>`~/.local/share/hamradio/QLog/i18n`<br/>`/usr/local/share/hamradio/QLog/i18n`<br>`/usr/share/hamradio/QLog/i18n`<br/>`build-in QLog translation files` |
-| Linux (flatpak) | effectively only `~/.var/app/io.github.foldynl.QLog/data/hamradio/QLog/i18n` |
-| Windows         | `<APPDIR>/i18n`<br/>`C:/Users/<USER>/AppData/Local/hamradio/QLog/i18n`<br/> `C:/ProgramData/hamradio/QLog/i18n`<br/>`<APPDIR>/data/i18n`<br/> `<APPDIR>/data/hamradio/QLog/i18n` |
-| MacOS           | TODO - must be confirmed<br/>`<APPDIR>/i18n`<br/>`~/Library/Application Support/hamradion/QLog/i18n`<br/>`/Library/Application Support/hamradio/QLog/i18n`<br/>`<APPDIR>/../Resources/i18n` |
-
-The external translation files must be named in this format: `qlog_<lang code>.qm`, where `<lang code>` can be in short or long form, e.g., `cs` or `cs_CZ`.
+Name an external file `qlog_<language>.qm`, for example `qlog_cs.qm` or `qlog_cs_CZ.qm`. Use `-t` to load a specific file from another folder.
 
 ## How to Create a Translation File
 
@@ -69,6 +63,8 @@ QLog is a community project. Sharing your translations with the  community helps
 TRANSLATIONS = i18n/qlog_cs.ts \
                i18n/qlog_de.ts \
                i18n/qlog_es.ts \
+               i18n/qlog_fr.ts \
+               i18n/qlog_it.ts \
                i18n/qlog_zh_CN.ts \
                i18n/qlog_<<LANG CODE>>.ts
 ```
