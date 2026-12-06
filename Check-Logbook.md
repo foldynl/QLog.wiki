@@ -12,7 +12,7 @@ Each QSO appears once, even with several issues. A warning does not always mean 
 
 You can close this window while checking. Leave QLog running and open **Check Logbook** again later to see the progress or results.
 
-<!-- Screenshot: Main dialog with one QSO selected. Highlight the QSO list, the issue explanation, Original value, New value and Save & Validate. -->
+<img src="https://foldynl.github.io/QLog/screens/checklog.png" width="60%" height="60%">
 
 ## Correct your first QSO
 
@@ -47,7 +47,7 @@ For example, two listed QSOs need their band changed to **20m**:
 
 If QLog cannot apply the same edits to the whole selection, it explains why. Review those contacts individually.
 
-<!-- Screenshot: Bulk change preview showing several QSOs with different current values and the same proposed new value. -->
+<img src="https://foldynl.github.io/QLog/screens/checklogbatch.png" width="60%" height="60%">
 
 ### Save different corrections together
 
@@ -69,7 +69,9 @@ Use the search and filters above the list to find a callsign or show only errors
 
 **Rules** are the checks QLog runs. Open **Rules** to read their descriptions and turn checks on or off. Your choices are remembered; saving them starts a new check. Finish running operations and save or discard edits before changing rules.
 
-For a possible duplicate, choose a related QSO on the right to compare the contacts. Differences are shown; other compared fields match. **No differences** means all compared fields match. You can mark an unwanted QSO for deletion and undo the mark before saving. At least one contact in the group must remain. QLog asks before permanent deletion. Review deletions separately from bulk corrections.
+For a possible duplicate, choose a related QSO on the right to compare the contacts. **No differences** means all compared fields match. If either contact has QSL cards stored in QLog, the comparison shows which contact has them.
+
+You can mark an unwanted QSO for deletion and undo the mark before saving. At least one contact in the group must remain. QLog asks before permanent deletion. Deleting a QSO also deletes its stored QSL cards.
 
 ## If saving stops or the logbook changes
 

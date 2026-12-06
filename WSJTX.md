@@ -6,9 +6,9 @@ The window lists stations calling CQ and tracks their later messages in the **Ac
 
 **Interaction with WSJT-X**
 
-The operator can double-click the station and QLog will tune the station with WSJTX interface (this requires enabling WSJTX setting `File` → `Settings` → `Reporting` → `Accept UDP Requests` ). 
+Send WSJT-X's UDP messages to QLog's listening port under `Settings` → `Network` → `Wsjtx` (default `2237`). Double-clicking a station in QLog asks WSJT-X to reply to the CQ. Enable `File` → `Settings` → `Reporting` → `Accept UDP Requests` in WSJT-X to use this feature.
 
-The receiving of ADIF formatted log messages is also supported. For some applications, this type of logging needs to be turned on explicitly in the applications (JTDX etc.)
+QLog also saves contacts logged in WSJT-X. If your application has a separate option to send ADIF log messages, enable it there.
 
 **Multiple WSJT-X Instances**
 
@@ -16,8 +16,8 @@ QLog can receive data from several WSJT-X instances at the same time. Each insta
 
 - Spots from each instance are kept separate, even when several instances receive the same callsign. **Frequency** shows the instance's dial frequency; hover over it to see the instance ID.
 - Double-clicking a station sends the reply to the instance that received it.
-- **New QSO** follows the instance where you select a DX station. If a rig is connected, frequency and mode still come from the rig.
-- Changing band or mode clears only that instance's spots. Logging a QSO keeps spots for the same callsign on other bands.
+- **New QSO** follows the instance that reports the selected DX station. If a rig is connected, frequency and mode still come from the rig.
+- Changing dial frequency or mode clears only that instance's spots. Logging a QSO keeps spots for the same callsign on other bands.
 
 **Activity Column**
 
@@ -36,14 +36,14 @@ Color meaning is the same as it is described in [[Main Window]].
 
 **POTA Integration**
 
-Based on information from [pota.app](https://pota.app/#/), QLog can add details about [POTA](https://parksontheair.com/index.html). If a spot is not reported as a POTA spot via WSJTX but is listed as POTA spot on pota.app, QLog will add POTA information to the received **Message** field and mark it with `[+]`. The POTA information is added only in case of CQ-message.
+When a CQ callsign matches a POTA spot near the dial frequency, QLog adds `[+] POTA` and the park reference to **Message**. The park information comes from [pota.app](https://pota.app/#/).
 
 **WSJTX Color CQ Spot**
 
-When enabled in QLog Setting (`File` → `Settings` → `Network` → `Color CQ Spot`), QLog sends color-coded status indicators back to WSJT-X for each callsign calling CQ, providing visual feedback about each station's status (e.g., new DXCC, needed band, worked before). 
+Enable `Color CQ Spots` under `Settings` → `Network` → `Wsjtx` to send QLog's callsign colors back to WSJT-X for CQ spots that pass the QLog filter. These colors show log status, such as a new DXCC entity or a new band.
 
 | Context Menu Field | Description                       |
 | ------------------ | --------------------------------- |
 | Filter             | CQ Spot Filtering                 |
-| Column Visibility  | Logbook column visibility setting |
+| Column Visibility  | Choose which columns the WSJTX window shows. |
 

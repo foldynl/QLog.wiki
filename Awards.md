@@ -17,10 +17,12 @@ Most awards are calculated for the selected `My DXCC Entity`. This means through
 The result can be limited by:
 
 - **User Filter**
-- Confirmation source: **LoTW**, **eQSL**, **Paper**
+- Confirmation source (**LoTW**, **eQSL**, **Paper**) where supported by the award
 - Mode group: **CW**, **Phone**, **Digi**
 - **Not-Worked Only**
 - **Not-Confirmed Only**
+
+The available filters depend on the award. For example, WAZ does not count eQSL confirmations, and Polish PGA shows worked and own-operation progress.
 
 The **Rules** button opens award rules in the default web browser when QLog knows the rules URL for the selected award.
 
@@ -53,30 +55,14 @@ The `County` field must be filled in the QSO record for the contact to be counte
 
 ## DXCC Submission List
 
-This feature directly follows the Awards overview and represents the next practical step; preparing contacts for an actual DXCC submission.
+Use `Logbook` → `DXCC Submission List` to find confirmed QSOs for a DXCC application. **My DXCC Entity** selects which of your logged station entities to use, including all callsigns you logged from that entity.
 
 <img src="https://foldynl.github.io/QLog/screens/dxccsubmissionlist.png" width="40%" height="40%">
 
-The (`Logbook` → `DXCC Submission List`) dialog allows to identify QSOs relevant for a DXCC application. The primary parameter is **My DXCC Entity**, which defines from which entity the contacts are evaluated. This follows the same principle as the Awards window; all callsigns belonging to the selected entity are included.
+Use `Service` → `Download LoTW DXCC Credits` to update the granted credits on matching QSOs. The submission list uses those credits.
 
-Granted DXCC credits can be imported from LoTW by using `Service` → `Download LoTW DXCC Credits`. Imported credits update matching QSOs and are then used by the submission list.
+**DXCC Scope** determines which contacts are considered. **Any Band (Entity Level)** shows one candidate per entity. **Satellite DXCC** shows one satellite contact per entity across all modes and bands. The 5-band, all-band and custom scopes show one candidate per entity and band.
 
-Filtering can be further refined using:
+Use **Category** to limit the mode for non-satellite scopes, **Confirmed by** to choose LoTW or paper confirmations, and **User Filter** to limit the log. Under **Show**, choose whether to include contacts for credits that are **Not Yet Submitted**, **Submitted (Not Granted)** or **Already Granted**.
 
-- **User Filter** – limits the selection to a specific subset of the log
-- **Category (Mixed / CW / Phone / Digital)** – corresponds to DXCC award categories
-- **Confirmation method (LoTW / Paper)** – restricts QSOs based on how they are confirmed
-- **Record status**:
-  - Not Yet Submitted
-  - Submitted (Not Granted)
-  - Already Granted
-
-This enables clear separation of:
-
-- new entities ready for submission
-- already submitted but not yet granted entries
-- entities that have already been credited
-
-Additional control is provided through **Band Scope** and explicit band selection. 
-
-The result is a dynamically updated table showing all matching QSOs in a read-only form. 
+The table updates as you change the options. **Export** opens the ADIF export for the contacts currently listed.

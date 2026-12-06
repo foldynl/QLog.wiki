@@ -12,7 +12,7 @@ If you are a club station rotating through multiple operators during the activat
 If you are activating with a friend and exchanging multiple callsigns over the air (multiple contacts per remote station) you should not log these multiple contacts in the same QLog instance. Your friend should log their own contacts in their own logging program.
 
 # QSO field set up: POTA specific
-The only requirement for logging a contact is to enter in the remote station's callsign. If you need to log a park to park contact, use the QSO's POTA field (comma separated list of park IDs can be used if the remote station is activating multiple parks at the same time).
+For a park-to-park contact, record the other station's park in the QSO's **POTA** field. If the other station is activating several parks, enter their IDs separated by commas.
 
 The example below sets up a basic POTA activity configuration.
 
@@ -42,9 +42,9 @@ The above example configuration results in a simple field entry area that looks 
 
 # Logging QSOs
 
-Enter the other station's callsign in **New Contact**. QLog looks for that station in the latest POTA.app spots. QLog downloads the list when it starts and checks for updates once a minute. If it finds the station on or near the frequency you're listening on, it fills in the **POTA** field with the park reference. If you've set only a band, QLog looks for the station on that band.
+Enter the other station's callsign in **New QSO**. QLog looks for that station in the latest POTA.app spots. QLog downloads the list when it starts and checks for updates once a minute. If it finds the station on or near the frequency you're listening on, it fills in the **POTA** field with the park reference. If you've set only a band, QLog looks for the station on that band.
 
-With the layout shown above, press **Tab** to move through the signal reports or press **Space** after the callsign to go straight to **POTA**. For a park-to-park contact, check the other station's park reference and fill it in or correct it if needed. QLog takes your own park reference from your station profile. Click **Save** to log the contact.
+For a park-to-park contact, check the other station's park reference before saving the QSO. QLog takes your own park reference from your station profile.
 
 You may also see a note like `[+] POTA CA-5166` in a **DX Cluster** comment or next to a CQ call in **WSJT-X**. The `[+]` means QLog found the park on POTA.app and added it to the display.
 
@@ -67,11 +67,11 @@ The POTA export type in QLog takes care of the transformation steps needed, allo
 &nbsp;&nbsp;&nbsp;
 ![Screenshot 2024-11-23 at 5 02 03 PM](https://foldynl.github.io/QLog/screens/pota_export2.png)
 
-Within the Export window, use `Browse` to define your main export file name. Change the export type to "POTA" and set your log filters if necessary. Click on Export at the bottom to start the export process.
+Select `POTA` as the export format, then use `Browse` to choose where the files will go. On Flatpak, choose a folder and QLog uses `pota.adi` as the main filename if you have not already entered a name. Apply any filters needed for your activation and start the export.
 
 ![Screenshot 2024-11-23 at 5 02 03 PM](https://foldynl.github.io/QLog/screens/pota_export3.png)
 
-Selecting the POTA export type will auto-set the `Column set` to POTA. Do not change this value.
+QLog automatically selects `POTA` in `Column set`. It includes the fields needed for the park logs.
 
 QLog will split each park's contacts into specific files named correctly for import into the pota.app website. 
 

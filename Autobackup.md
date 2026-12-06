@@ -1,36 +1,26 @@
-QLog automatically performs a database backup at each run if the interval of 7 days has passed since the last backup, or if the backup is forced (application database scheme upgrade). The backup ADX file is saved in the following directories:
+QLog backs up QSOs at startup when at least seven days have passed since the last backup. Before upgrading an existing database, QLog makes a safety copy and uses it to create an ADX backup of the pre-upgrade logbook.
+
+The automatic `.adx` backup contains QSOs in ADIF XML format. It preserves accented characters and can be imported into QLog or another logger that supports ADX. Use [[Pack-Unpack-Data]] to back up or migrate the logbook database, its settings and supported service credentials together. QLog stores service credentials in the operating system's secure store. Packing the database includes an encrypted copy of supported credentials.
+
+## Backup settings
+
+Under `File` → `Settings` → `Backup`, you can see the last successful backup and any error, and open the internal backup folder. QLog normally keeps the ten most recent internal ADX backups.
+
+Enable **Keep an additional copy in another folder** to keep copies in a folder of your choice. **Copies to keep** controls how many ADX files QLog keeps there. The default is ten and changes take effect at the next startup.
+
+## File locations
+
+The internal backup files are stored alongside the `qlog.db` database. These are the usual locations.
 
 * **Linux** - `$HOME/.local/share/hamradio/QLog`
-* **Linux - flatpak** - `$HOME/.var/app/io.github.foldynl.QLog/data/hamradio/QLog`
+* **Linux (Flatpak)** - `$HOME/.var/app/io.github.foldynl.QLog/data/hamradio/QLog`
 * **Windows** - `C:/Users/<USER>/AppData/Local/hamradio/QLog`
-* **MacOS** - `$HOME/library/Application support/hamradio/qlog`
+* **macOS** - `$HOME/Library/Application Support/hamradio/QLog`
 
-Old backup files are automatically deleted based on the following rules:
-
-- Keep a minimum number of backup files, set to 10.
-
-QLog Database is located:
-
-* **Linux** - `$HOME/.local/share/hamradio/QLog`
-* **Linux - flatpak** - `$HOME/.var/app/io.github.foldynl.QLog/data/hamradio/QLog`
-* **Windows** - `C:/Users/<USER>/AppData/Local/hamradio/QLog`
-* **MacOS** - `$HOME/library/Application support/hamradio/qlog`
-
-QLog Internal Settings:
+QLog stores some local settings outside the database.
 
 * **Linux** - `$HOME/.config/hamradio/QLog.conf`
-* **Linux - flatpak** - `$HOME/.var/app/io.github.foldynl.QLog/config/hamradio/QLog.conf`
-* **Windows** - in Windows Registry
-* **MacOS** - `$HOME/Library/Preferences/com.hamradio.qlog.plist`
+* **Linux (Flatpak)** - `$HOME/.var/app/io.github.foldynl.QLog/config/hamradio/QLog.conf`
+* **Windows** - Windows Registry
+* **macOS** - `$HOME/Library/Preferences/com.hamradio.qlog.plist`
 
-Please keep in mind that even though the database contains all settings and data, passwords are stored in the operating system’s Secure Store. Therefore, it is not possible to migrate to another PC simply by copying the database file. For this purpose, it is necessary to use [[Pack-Unpack-Data]]. In this case, Qlog exports the data together with the encrypted passwords.
-
-Qlog does not include the database backup in this export for two reasons:
-
-1. A password must be entered to perform the export.
-2. This export is application-dependent. In case the database becomes corrupted, it would not be possible to recover QSO data from such a file.
-
-Therefore, Qlog creates a backup of QSOs in an ADX file, which:
-
-1. Can be imported into other applications.
-2. Preserves international characters.

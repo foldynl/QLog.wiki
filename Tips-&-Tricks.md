@@ -67,7 +67,7 @@ For the purists and those wanting to learn a little about the Terminal Shell.
    ![QLog Setting](https://foldynl.github.io/QLog/wikiscreens/ic7300settings.png)
 
 8. Click “Modify” and “Save”
-9. In the Menu bar click "Equipment" and then "Connect"
+9. Use the power button in the **Rig** or **Rotator** window to connect the device.
 10. If all is correct your device should connect and keep the same path between reboots.
 
 **Graphical Method:**

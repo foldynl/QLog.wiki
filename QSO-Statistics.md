@@ -1,8 +1,8 @@
-Various data from the log can be displayed via the `Statistics` window.
+Open `Logbook` → `Statistics` to see charts or map your contacts. You can limit the results by date, band, station callsign, locator, rig, antenna or a saved **User Filter**.
 
 <img src="https://foldynl.github.io/QLog/screens/statistics.png" width="40%" height="40%">
 
-or QSOs or grids can be shown on the maps
+Under **Show on Map**, **QSOs** plots contacts with known locations and **ODX** shows the longest contact distance in the selected log. **Confirmed/Worked Grids** shows four-character Maidenhead squares. Yellow squares are worked and green squares are confirmed. Use **Confirmed by** to choose which QSL sources count on the maps.
 
 <img src="https://foldynl.github.io/QLog/screens/showonmappoints.png" width="40%" height="40%">
 

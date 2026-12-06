@@ -14,7 +14,7 @@ The blue bar next to each frequency indicates the selected operating mode and it
 
 If the operator clicks on a callsign, QLog tunes to the spot frequency.
 
-Move the mouse over a callsign to see the spot details, including the spotter, frequency, mode, comment and any personal note. The callsign becomes bold and the line connecting it to its frequency becomes thicker, making it easier to follow. The spot nearest the current receive frequency is shown in bold with a green line.
+Move the mouse over a callsign to see the spot details, including the spotter, frequency, mode, comment and any personal note. The callsign becomes bold and the line connecting it to its frequency becomes thicker. When a spot is within 1 kHz of the current receive frequency, the nearest one is shown in bold with a green line.
 
 QLog can add a mark to the current Bandmap. Enter mark text into the Callsign field and press `CTRL`+`M`. The rig can be tuned by clicking on a mark or callsign.
 
@@ -26,33 +26,29 @@ Use `Ctrl` + mouse wheel or the zoom slider to zoom in or out. With `Center RX` 
 
 ## Spot Notes
 
-Add a personal note to a spot as a reminder, such as “Try at 08:00” or “Too weak — try calling again in 10 minutes”. You can keep it in the Bandmap only or copy it into New Contact when you click the spot's callsign.
+Add a personal note to a spot as a reminder, such as “Try at 08:00” or “Too weak — try calling again in 10 minutes”. You can keep it in the Bandmap or carry it over to `New QSO` when you choose the spot.
 
-Move the mouse over the callsign and click the bookmark icon, or right-click the callsign and select `Add note…`. Enter your note, then use the arrow beside the Save button to choose:
+Use the bookmark icon or `Add note` in the callsign's context menu to open the editor. `Ctrl` + `Shift` + `N` opens the note for the spot nearest the receive frequency in the main Bandmap. You can change this shortcut under `Settings` → `GUI` → `Shortcuts`.
 
-- `Save locally`: keep the note in the Bandmap only. This is the initial choice.
-- `Save to My Notes`: copy the note to `My Notes` in New Contact when you click the spot's callsign.
-- `Save to Comment`: copy the note to `Comment` in New Contact when you click the spot's callsign.
+The menu beside the Save button controls where the note goes.
 
-Choosing an option only changes the button. Click the main part of the button, or press `Ctrl` + `Enter`, to save the note. `Cancel` leaves the note and your saved choice unchanged.
+- `Save locally` keeps the note in the Bandmap. This is the initial choice.
+- `Save to My Notes` adds it to `My Notes` in `New QSO` after any notes copied from earlier QSOs.
+- `Save to Comment` adds it to `Comment` in `New QSO`. If [Comment Takeover](DX-Cluster#comment-takeover) is enabled, the note follows the spotter's comment.
 
-After you save a new choice, QLog remembers it for new notes in all Bandmap windows, even after a restart. Existing notes keep their own choice.
+Save the note with the main part of the button or `Ctrl` + `Enter`. QLog remembers the chosen destination as the default for new notes in all Bandmap windows, even after a restart. Existing notes keep the destination saved with each note.
 
-- The bookmark icon stays visible on spots with notes. Move the mouse over the spot to read the note and see where it will be copied.
-- Click the bookmark icon or select `Edit note…` to change a note or its destination. Use `Remove Note` in the editor or `Remove note` in the right-click menu to delete it.
-- A note is visible in all open Bandmap windows showing that spot.
+The bookmark stays visible on spots with notes. Hover over the spot to read the note and see its destination. You can use `Edit note` or `Remove note` from any Bandmap window showing that spot.
 
-Bandmap notes are temporary. They are lost when the spot is removed or QLog closes, and are not sent to DX Cluster. A note copied into New Contact is saved with the QSO when you log it. In My Notes, the spot note is added after any notes copied from earlier QSOs.
+Clicking a spot or using the Whisperer shortcut (`Alt` + `Enter` by default) copies its note to `New QSO` if you chose a QSO field. That copy is saved when you log the QSO. Bandmap notes are temporary and disappear when their spot is removed or QLog closes.
 
 Select `Focus on Notes` in the right-click menu to make spots with notes easier to find. Other spots appear fainter but can still be clicked. If there are no notes on the displayed band, all spots appear as usual.
-
-To copy the spotter's comment into a QSO when tuning a spot, enable [Comment Takeover](DX-Cluster#comment-takeover) in the DX Cluster menu. If your note also uses `Save to Comment`, it is added after the spotter's comment.
 
 ## Bandmap Guide
 
 The Bandmap Guide shows colored frequency ranges on the left side of the Bandmap. It can be used as a visual guide for mode or band plan areas. The default guide is `IARU Region 1`.
 
-The guide can be selected in the Bandmap context menu or in `File` →`Settings` →  `Band`. A guide profile contains a name and one or more frequency ranges. Each range has:
+The guide can be selected in the Bandmap context menu or in `File` → `Settings` → `Bands`. A guide profile contains a name and one or more frequency ranges. Each range has:
 
 - Start frequency
 - End frequency

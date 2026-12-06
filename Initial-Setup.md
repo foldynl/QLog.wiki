@@ -1,21 +1,12 @@
-<img src="https://foldynl.github.io/QLog/screens/setup.png" width="40%" height="40%">
+<img src="https://foldynl.github.io/QLog/screens/setup.png" width="50%" height="50%">
 
-If the program is started for the first time, the user is automatically redirected to the `Settings` dialog where at least one Station profile must be filled. This is done in the next steps:
-* fill in the **Profile Name**
-* fill in the **Callsign**
-* fill in **ITU**, **CQZ** and **Gridsquare**
-* the rest of fields are optional
-* Press the **Add** button to enter your first profile.
-
-Defining the first station profile meets the prerequisites of the first setting, which can be saved with the Save dialog button. 
-
-Other settings are not required to run the QLog but it is recommended to go through the whole setting in the first step. The configuration include following Tabs and possible settings
+When you first start QLog, it opens the `Settings` dialog so you can create a station profile. In the `Station` tab, enter a **Profile Name**, **Callsign** and **Gridsquare**. Check the **Country**, **ITU** and **CQZ** suggested for your callsign. Fill in any of these details if QLog could not find them. Use **Add** to create the profile, then **Save** to finish setup.
 
 ## Station Tab
 The Tab contains all things related to setting of own station.
 
 ## Equipment Tab
-<img src="https://foldynl.github.io/QLog/screens/equipment.png" width="40%" height="40%">
+<img src="https://foldynl.github.io/QLog/screens/equipment.png" width="50%" height="50%">
 
 Antennas Rigs and Rotators profiles can be defined the same way as the Station profile.
 
@@ -33,7 +24,7 @@ The Antennas Profile contains parameters below:
 
 - **Assigned Rotator** - The rotator that is automatically selected and connected when this antenna is in use.
 
-- **Auto-Select on Bands** - The antenna is automatically selected when the band changes to one of the selected bands.
+- **Auto-Select on Bands** - QLog selects the antenna when the transmit band matches one of the selected bands. An antenna set by the current Activity takes priority.
 
 ### CW Keyers
 
@@ -137,8 +128,8 @@ it is possible to choose the type of interface from these options.
 * **RX Offset** – Manually entered RX offset for the rig or transverter.
 * **TX Offset** – Manually entered TX offset for the rig or transverter.
 * **Default PWR** – Manually entered a rig PWR value. Used in cases when a rig is disconnected or does not support "GET PWR" function. For TCI interface, this value represents the maximum transmitter power output (100%). The actual transmitted power is then calculated as a percentage of this value.
-* **Assigned CW Key** - the key profile that will be automatically connected when the rig will be connected. Keep in mind that there will be present only CW Key profiles that can be handled by selected rig model. Example: in case when rig does not support Morse over CAT then the profiles with such key model will be omitted. 
-* **Output Setup** - Opens the CW output and PTT timing settings for this Rig Profile. Select an **Assigned CW Key** first. Each rig can have its own settings, even when several rigs share the same keyer.
+* **Assigned CW Keyer** - QLog connects this keyer when the rig connects. The list shows keyers compatible with the selected rig.
+* **Output Setup** - Opens the CW output and PTT timing settings for this Rig Profile. Select an **Assigned CW Keyer** first. Each rig can have its own settings, even when several rigs share the same keyer.
   * **Output** - Select **A** or **B**, or leave **Unchanged** to keep the keyer's current output. If rigs share a WinKeyer, select the correct output in each Rig Profile. Output selection requires WinKeyer 2 firmware version 21 or later.
   * **Set PTT timing for this rig** - Enable this to apply the rig's lead-in and tail values. When disabled, QLog leaves the keyer's current timing unchanged; values set by another rig or application may remain active.
   * **PTT lead-in** - Delay between activating PTT and starting CW, for example to allow an external amplifier to switch to transmit. WinKey supports 0–2500 ms in steps of 10 ms. CWDaemon supports 0–50 ms; zero disables its automatic PTT.
@@ -188,10 +179,12 @@ Rig Sharing allows QLog to start a `rigctld` daemon process that exposes the con
 
 The following settings are available:
 
-* **Share Rig via port** – Enable the checkbox to activate rig sharing. Enter the TCP port number on which `rigctld` will listen. The default port is `4532`.
+* **Share Rig** – Turns on sharing for this rig profile. The default TCP port is `4532`.
 * **Advanced** – Opens the advanced settings dialog with the following options:
   * **Rigctld Path** – Path to the `rigctld` executable. Leave empty for automatic detection. Use **Auto-Detect** to locate the executable automatically or **Browse** to select it manually. The detected version is shown for reference.
   * **Additional Arguments** – Optional extra arguments passed to `rigctld` on startup (e.g. `-v` for verbose logging).
+
+  The dialog also shows the connection settings that QLog passes to `rigctld` for this rig.
 
 When rig sharing is enabled and the rig is connected in QLog, `rigctld` is started automatically in the background. Other applications can then connect to `localhost:<port>` using the **Hamlib NET rigctl** (model 2) interface.
 
@@ -207,7 +200,7 @@ It is possible to choose the type of interface from these options.
 The operator can define user-defined button to pre-defined directions.
 
 ## Callbook
-<img src="https://foldynl.github.io/QLog/screens/callbook.png" width="40%" height="40%">
+<img src="https://foldynl.github.io/QLog/screens/callbook.png" width="50%" height="50%">
 
 QLog can use [HamQTH](https://www.hamqth.com/) and [QRZ.com](https://www.qrz.com) servers to obtain information about the entered Callsign like Operator Name, QTH, Locator, email, homepage URL, IOTA information etc.
 
@@ -227,20 +220,20 @@ QLog can present Callsign information through a web browser (by clicking the `We
 
 ## Clubs
 
-<img src="https://foldynl.github.io/QLog/screens/clubs.png" width="40%" height="40%">
+<img src="https://foldynl.github.io/QLog/screens/clubs.png" width="50%" height="50%">
 
 QLog can lookup a club membership. The operator can activate/deactivate clubs based on his/her interest. Enabled Club lists are regularly updated once a week if a new version of list is available. The list of available clubs is also updated on a weekly basis from [Github repository](https://github.com/foldynl/hamradio-membeship-lists). Contributions to this repository are welcome and appreciated! However, we only accept pull requests from the original sources of the membership lists. If you have membership lists that you would like to share with the ham radio community, please contact the repository maintainers to discuss your contribution.
 
 ## Sync
-<img src="https://foldynl.github.io/QLog/screens/sync.png" width="40%" height="40%">
+<img src="https://foldynl.github.io/QLog/screens/sync.png" width="50%" height="50%">
 
-Using this tab, it is possible to set services such as [LoTW](https://lotw.arrl.org/lotwuser/default), [ClubLog](https://clublog.org/loginform.php), [eQSL](https://www.eqsl.cc/QSLCard/Home4G.cfm), [QRZ.com](https://www.qrz.com/), [HRDLog](https://www.hrdlog.net/),  [Cloudlog](https://www.magicbug.co.uk/cloudlog/) / [Wavelog](https://www.wavelog.org/)
+Use `Sync & QSL` to configure [LoTW](https://lotw.arrl.org/lotwuser/default), [ClubLog](https://clublog.org/loginform.php), [eQSL](https://www.eqsl.cc/QSLCard/Home4G.cfm), [QRZ.com](https://www.qrz.com/), [HRDLog](https://www.hrdlog.net/) and [Cloudlog](https://www.magicbug.co.uk/cloudlog/) / [Wavelog](https://www.wavelog.org/).
 
 All passwords and QRZ.com LogBook API are stored in a secure store. No plain text password is stored in configuration file.
 
 It is possible to enable the On-AIR function for HRDLog. QLog sends the On-Air message to HRDLog every 1 minute if this feature is enabled and the Rig is connected.
 
-Last but not least, in the Other tab, it is possible to specify which QSL type (Paper, LoTW, eQSL) is considered by the operator as a Confirmed QSO.
+In **Others**, use **Status Confirmed By** to choose which confirmations count toward DXCC status and the Online Map's **Grid Status** layer. You can include LoTW, paper QSLs and eQSL.
 
 The **Startup ADI** tab can be used to load QSOs appended to selected ADI/ADIF files when QLog starts. This is useful for programs that write QSOs to a file while QLog is not running.
 
@@ -258,7 +251,7 @@ If **Missing QSL Sent** is set to **Custom**, the **Custom QSL Sent Defaults** s
 
 ## Chat
 
-<img src="https://foldynl.github.io/QLog/screens/chat_setting.png" width="40%" height="40%">
+<img src="https://foldynl.github.io/QLog/screens/chat_setting.png" width="50%" height="50%">
 
 QLog provides support for connecting to the Hamradio Chat server ON4KST. Within QLog, you can utilize a dedicated tab for configuring your username and password for this service (your account has to be created before configuration).
 
@@ -266,7 +259,7 @@ QLog provides support for connecting to the Hamradio Chat server ON4KST. Within 
 
 ## Bands
 
-<img src="https://foldynl.github.io/QLog/screens/bands.png" width="40%" height="40%">
+<img src="https://foldynl.github.io/QLog/screens/bands.png" width="50%" height="50%">
 
 Tab shows all supported bands. The user can selectively enable or disable certain bands that will not be used. The band can be enabled/disabled by double clicking on the State value.
 
@@ -275,7 +268,7 @@ The tab also contains the **Bandmap Guide** setting. The guide shows colored fre
 Use **Manage** to edit guide profiles. A guide profile contains frequency ranges with a color and optional label. The guide is only a visual help and does not change mode identification.
 
 ## Modes
-<img src="https://foldynl.github.io/QLog/screens/modes.png" width="40%" height="40%">
+<img src="https://foldynl.github.io/QLog/screens/modes.png" width="50%" height="50%">
 
 Tab show all supported modes. The same way as in case of Band, the Modes can be enabled/disabled by double-clicking  of the State value.
 
@@ -283,13 +276,13 @@ The default `Report` can be edited according to each operator’s preference. It
 
 ## Network
 
-<img src="https://foldynl.github.io/QLog/screens/network.png" width="40%" height="40%">
+<img src="https://foldynl.github.io/QLog/screens/network.png" width="50%" height="50%">
 
 Tab allows to defined a listen Port for WSJTX incoming messages or whether QLog should forward a **raw UDP messages** received from WSJTX to another IP.
 
 It is also possible to enable/disable Multicast type connection. In case of enabled **Multicast**, it is needed to specify a valid [Mutlicast address](https://en.wikipedia.org/wiki/Multicast_address) and Time-to-Live ([TTL](https://en.wikipedia.org/wiki/Time_to_live)) value. Multicast is sent/received via all available network multicast-capable interfaces. Keep in mind that on some Linux systems it may be necessary to enable multicast on the loop-back network interface.
 
-**Color CQ spots** option controls whether QLog sends callsign color highlighting back to WSJTX. When enabled, QLog sends color-coded status indicators back to WSJT-X for each callsign calling CQ, providing visual feedback about each station's status (e.g., new DXCC, needed band, worked before). 
+**Color CQ Spots** sends callsign colors back to WSJT-X for CQ spots that pass the QLog filter.
 
 To receive **ADIF QSOs over UDP** from fldigi, configure the port on which QLog listens for incoming records.
 
@@ -313,9 +306,9 @@ The following statuses can be configured:
 QLog has two groups of keyboard shortcuts:
 
 1. **Fixed Keyboard Shortcuts**: These keyboard shortcuts are statically assigned and cannot be changed (list of the fixed [[Shortcuts]]).
-2. **Changeable Keyboard Shortcuts**: These keyboard shortcuts can be modified in the Settings menu.
+2. **Changeable Keyboard Shortcuts**: These keyboard shortcuts can be modified under `Settings` → `GUI` → `Shortcuts`.
 
-<img src="https://foldynl.github.io/QLog/screens/guisettings.png" width="40%" height="40%">
+<img src="https://foldynl.github.io/QLog/screens/guisettings.png" width="50%" height="50%">
 
 The recording of the shortcut is initiated when the Shortcut column receives focus and ends one second after the user releases the last key. QLog checks if the new shortcut is not in conflict with an already used shortcut or fixed shortcuts. If a conflict is detected, the new shortcut is not applied.
 
@@ -323,7 +316,7 @@ The `DXCC Entity Flags` option can be disabled in countries where displaying cer
 
 ## Backup
 
-QLog automatically backs up QSOs in ADX format at startup when seven days have passed since the last backup, and before a database upgrade. ADX preserves accented characters. These backups contain QSOs, not all QLog settings.
+QLog automatically backs up QSOs in ADX format at startup when seven days have passed since the last backup. Before upgrading the database, QLog makes a safety copy and uses it to create an ADX backup. The ADX files contain QSOs and preserve accented characters. See [[Autobackup]] for details.
 
 - **Keep an additional copy in another folder** - enables extra copies while keeping the internal backups. Changes take effect at the next startup.
 - **Folder** - selects where the extra copies are saved. Use **Browse** to choose a folder.
@@ -335,7 +328,7 @@ The tab shows the date of the last successful internal backup and any backup err
 
 This tab is intended for non-standard operations that must be performed with caution, as they cannot be undone and will result in data loss. In other words, use these functions only if you truly know what you are doing.
 
-<img src="https://foldynl.github.io/QLog/screens/dangerzone.png" width="40%" height="40%">
+<img src="https://foldynl.github.io/QLog/screens/dangerzone.png" width="50%" height="50%">
 
 These two options are available:
 

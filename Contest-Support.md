@@ -1,6 +1,6 @@
 QLog includes basic support for contest operations, though it is not designed to meet the needs of a “professional” contest operator. Instead, it offers simpler, occasional contesting functionality.
 
-To start a new contest in QLog, the operator must have an active Contest ID with a value assigned to `Contest ID` and appropriate contest fields, such as `RcvExch`, `RcvNr`, `SentExch`, or `SendNr`. These fields can be added via the `Activity Manager`, located in the bottom-left corner of the main window.
+To set up a contest, open `Edit` in the Activity menu at the bottom left of the main window. Add `Contest ID` and the exchange fields you need, such as `RcvExch`, `RcvNr`, `SentExch` or `SentNr`. Select the activity and fill in the `Contest ID` before logging the first contact.
 
 When the first QSO containing the `Contest ID` field is logged, contest mode is activated, which initiates the following:
 
@@ -10,7 +10,7 @@ When the first QSO containing the `Contest ID` field is logged, contest mode is 
 
 ### Linking the Received Exchange
 
-During a contest, the operator can use a value from another QSO field as the received exchange. Select `Main Menu` → `Contest` → `Link Exchange With` and choose one of these options:
+During a contest, the operator can use a value from another QSO field as the received exchange. Select `Contest` → `Linking Exchange With` and choose one of these options:
 
 - **Standard Linking** keeps `RcvExch` and the selected field linked. A change to either field is copied to the other. The received exchange must also be valid for the selected field.
 - **Flexible Linking** is available for the CQ and ITU zone fields. `RcvExch` can contain any contest exchange, including text. If the entered value is a valid zone number, QLog also updates the linked zone field. If it is not a valid zone number, the zone field is left unchanged. A manually entered exchange is not replaced by a later callsign lookup.
@@ -21,7 +21,7 @@ At the end of the contest, the operator must stop contest mode by selecting `Mai
 
 ### **Important Notes:**
 
-1. Contest fields such as `Contest ID`, `SentNr`, `SendExch`, `RcvNr`, and `RcvExch` are only recorded in the QSO if they are active in the New Contact Window. If a field is not active, it will not be saved to the QSO.
+1. QLog saves the exchange fields shown in `New QSO` when `Contest ID` is filled in.
 2. The contest begins with the first QSO logged that includes a `Contest ID` field.
 3. While the `DUPE Check` setting can be changed during a contest, the `Sequence` type cannot. Therefore, it is crucial to confirm the correct sequence type before logging the first QSO in a contest.
 4. It is important, with regard to possible export to Cabrillo, to carefully consider which field will be used to store the Exchange. For example, in contests where a combination of Number and String is used, it is necessary to use `RcvExch`.
