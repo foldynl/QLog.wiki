@@ -3,15 +3,16 @@
 Use `Service` → `Download QSLs` to update QSL information for contacts already in your logbook.
 
 If QLog has no saved date for the current selection, it suggests January 1, 1900 to cover the full history. This can happen on the first download after upgrading to QLog 0.55.0. You can choose a later date.
+Large eQSL and LoTW downloads can fail, so QLog warns you when you select a long period. Use **QSO Date Range** to download confirmations for contacts made in shorter periods, one at a time.
 
 ## eQSL
 
 **Settings**: `File` → `Settings` → `Sync & QSL` → `eQSL`
 
-* **QSLs Since** selects confirmations added to eQSL on or after the chosen date. Use this for regular downloads. After a successful download, QLog suggests the date when that download started (UTC).
-* **QSOs Since** selects confirmations for contacts made on or after the chosen date. After a successful download, QLog remembers the date you entered. The next download can pick up late confirmations for contacts in the same period.
+* **QSLs Since** selects confirmations added to eQSL on or after the chosen date. Use this for regular downloads to include late confirmations for older contacts.
+* **QSOs Since** selects confirmations for contacts made on or after the chosen date.
 
-Each eQSL account, QTH profile and date option has its own saved date.
+For both options, QLog suggests the UTC date when the last successful download started. Each eQSL account, QTH profile and date option has its own saved date. **QSO Date Range** leaves these dates unchanged.
 
 When `eQSLr` is `Y` (Yes), double-click that cell in the logbook to open the eQSL image. QLog downloads it if needed and keeps a copy in the [[QSL Gallery]].
 
